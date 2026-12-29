@@ -21,4 +21,4 @@ I've fixed the price bug since. The fix needs its own fresh exam, because these 
 
 ## Limits
 
-AI wrote every caller. "I don't want to guess, want a person?" counts as right for the ten kinds the seller has no facts for, like parking or payment plans. These are single lines, not whole calls. The engine and the seller's script are private, so `python3 check.py` recounts the saved results in [exam.jsonl](exam.jsonl) but can't rerun the engine. The rules I locked first are in [RULES.md](RULES.md), and the kinds are in [labels.md](labels.md).
+AI wrote every caller. I blanked out a company name in one line after scoring. "I don't want to guess, want a person?" counts as right for the ten kinds the seller has no facts for, like parking or payment plans. These are single lines, not whole calls. The engine and the seller's script are private, so `python3 check.py` recounts the saved results in [exam.jsonl](exam.jsonl) but can't rerun the engine. The rules I locked first are in [RULES.md](RULES.md), and the kinds are in [labels.md](labels.md).
