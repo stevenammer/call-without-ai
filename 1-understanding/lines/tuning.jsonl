@@ -1,0 +1,480 @@
+{"meaning": "accepts", "style": "short_blunt", "text": "Okay, book me the four days for $249."}
+{"meaning": "accepts", "style": "short_blunt", "text": "Yes, I'll take that vacation deal."}
+{"meaning": "accepts", "style": "short_blunt", "text": "Sounds good. Sign me up."}
+{"meaning": "accepts", "style": "short_blunt", "text": "I'll do it. What's next?"}
+{"meaning": "accepts", "style": "rambling", "text": "Well, we have been talking about getting away for a while, and this sounds like the sort of short trip we could manage without taking a whole week off, so I think we should go ahead and reserve it."}
+{"meaning": "accepts", "style": "rambling", "text": "I checked the calendar in my head while you were explaining it, and we can make those three nights work, and the price is within what we planned, so let's get the reservation started."}
+{"meaning": "accepts", "style": "rambling", "text": "My sister went on a similar little getaway last year and came back rested, and since this one fits our schedule and the amount sounds reasonable, I would like to move forward with it."}
+{"meaning": "accepts", "style": "rambling", "text": "I don't usually decide while I'm on the phone, but we've been saving for a weekend away, and this package seems to fit, so yes, please tell me what information you need to hold our place."}
+{"meaning": "accepts", "style": "indirect", "text": "That weekend bag might finally get used, then."}
+{"meaning": "accepts", "style": "indirect", "text": "I suppose I should check whether the suitcase still has wheels."}
+{"meaning": "accepts", "style": "indirect", "text": "Three nights sounds like enough time to forget about the laundry."}
+{"meaning": "accepts", "style": "indirect", "text": "You can leave the getaway on my calendar."}
+{"meaning": "accepts", "style": "polite_apologetic", "text": "That sounds lovely, thank you. Sorry for taking a moment, but I'd be happy to reserve it."}
+{"meaning": "accepts", "style": "polite_apologetic", "text": "I appreciate you explaining everything. If it's all right, please go ahead and book the trip for me."}
+{"meaning": "accepts", "style": "polite_apologetic", "text": "Sorry, I know I asked you to repeat the price. It works for us, and we'd like to proceed."}
+{"meaning": "accepts", "style": "polite_apologetic", "text": "Thank you for your patience with my questions. I think this will be a nice break, so let's arrange it."}
+{"meaning": "accepts", "style": "annoyed", "text": "Fine, the offer works. Just get the reservation moving."}
+{"meaning": "accepts", "style": "annoyed", "text": "I've heard enough details. Yes, put it through."}
+{"meaning": "accepts", "style": "annoyed", "text": "All right, I'll take it. Can we skip the long pitch now?"}
+{"meaning": "accepts", "style": "annoyed", "text": "Yes, book the thing. I don't need another rundown."}
+{"meaning": "accepts", "style": "older_story", "text": "When I was younger, we'd drive out for a few days whenever we could. My knees prefer a short trip now, so this one sounds right. Let's reserve it."}
+{"meaning": "accepts", "style": "older_story", "text": "My late husband used to pack before I finished making the list. I still like a little getaway, and this price seems fair, so please put my name down."}
+{"meaning": "accepts", "style": "older_story", "text": "We took the grandchildren to the coast once and stayed nearly a week. These three nights would be easier on us, and I'd like to go ahead."}
+{"meaning": "accepts", "style": "older_story", "text": "At my age, I don't want an exhausting itinerary, just a comfortable room and a change of scenery. This seems manageable, so let's arrange it."}
+{"meaning": "accepts", "style": "esl", "text": "Yes, I like this trip. Please make reservation for me."}
+{"meaning": "accepts", "style": "esl", "text": "The dates are good and price is okay. I want to continue."}
+{"meaning": "accepts", "style": "esl", "text": "I understand now. Please put me for the three nights."}
+{"meaning": "accepts", "style": "esl", "text": "This can work for my family. Tell me the next step, please."}
+{"meaning": "accepts", "style": "roommate", "text": "Hey, the four-day trip is $249 and they give $150 back after the presentation. Yeah, let's do it."}
+{"meaning": "accepts", "style": "roommate", "text": "Honey, I heard the details. It fits our dates, so I'm going to reserve the getaway."}
+{"meaning": "accepts", "style": "roommate", "text": "Mom, this is that short vacation I mentioned. Sure, I'll book it while we're talking."}
+{"meaning": "accepts", "style": "roommate", "text": "One second, I'm telling my partner. We can go that week, so yes, let's reserve it."}
+{"meaning": "accepts", "style": "changes_mind", "text": "I thought the dates wouldn't work, but I checked the calendar and they do. Let's book it."}
+{"meaning": "accepts", "style": "changes_mind", "text": "At first I figured the price was too much, but with the cash back it fits. I'll take it."}
+{"meaning": "accepts", "style": "changes_mind", "text": "I was about to pass, then remembered our anniversary is that week. Yes, reserve the trip."}
+{"meaning": "accepts", "style": "changes_mind", "text": "I wasn't sure about a presentation, but two hours is manageable. Go ahead and sign me up."}
+{"meaning": "accepts", "style": "stt_garbled", "text": "yeah book the four day one for two forty nine please"}
+{"meaning": "accepts", "style": "stt_garbled", "text": "okay reserve the trip those dates are fine"}
+{"meaning": "accepts", "style": "stt_garbled", "text": "yes lets go ahead with the vacation club offer"}
+{"meaning": "accepts", "style": "stt_garbled", "text": "put me down for it i want the three nights"}
+{"meaning": "puts_it_off", "style": "short_blunt", "text": "Call me next week."}
+{"meaning": "puts_it_off", "style": "short_blunt", "text": "Not today. Try later."}
+{"meaning": "puts_it_off", "style": "short_blunt", "text": "I'll think about it."}
+{"meaning": "puts_it_off", "style": "short_blunt", "text": "Send details. I'll decide later."}
+{"meaning": "puts_it_off", "style": "rambling", "text": "I'm in the middle of sorting out a few things at home, and I can't give this the attention it deserves right now, so could you reach me another day when I can look at my calendar?"}
+{"meaning": "puts_it_off", "style": "rambling", "text": "The offer sounds interesting enough, but I'm not going to make a decision while I'm rushing between errands, so let me sit with it and perhaps we can speak again next week."}
+{"meaning": "puts_it_off", "style": "rambling", "text": "I need to check a couple of dates and compare them with some appointments I already made, and I don't have that calendar in front of me, so let's revisit this after the weekend."}
+{"meaning": "puts_it_off", "style": "rambling", "text": "I've been meaning to take a short break, but this week is packed and I'm not able to think through travel plans properly, so maybe you can try me again when things settle down."}
+{"meaning": "puts_it_off", "style": "indirect", "text": "My calendar is a bit of a puzzle at the moment."}
+{"meaning": "puts_it_off", "style": "indirect", "text": "Let me sleep on it before we make plans."}
+{"meaning": "puts_it_off", "style": "indirect", "text": "This isn't a great moment for me to sort out a trip."}
+{"meaning": "puts_it_off", "style": "indirect", "text": "Perhaps the timing will look clearer in a few days."}
+{"meaning": "puts_it_off", "style": "polite_apologetic", "text": "Sorry, I can't give this proper thought just now. Could I get back to you later?"}
+{"meaning": "puts_it_off", "style": "polite_apologetic", "text": "Thank you for explaining it. I apologize, but I need a little time before deciding."}
+{"meaning": "puts_it_off", "style": "polite_apologetic", "text": "I'm sorry to keep you waiting on an answer. May I review it and speak with you another day?"}
+{"meaning": "puts_it_off", "style": "polite_apologetic", "text": "I appreciate the offer, and I'm sorry, but today isn't a good day to make plans."}
+{"meaning": "puts_it_off", "style": "annoyed", "text": "I said I'll decide later. Stop pushing me."}
+{"meaning": "puts_it_off", "style": "annoyed", "text": "Not now. Call another time."}
+{"meaning": "puts_it_off", "style": "annoyed", "text": "I can't think with you rushing me. Try next week."}
+{"meaning": "puts_it_off", "style": "annoyed", "text": "I'm busy. This conversation can wait."}
+{"meaning": "puts_it_off", "style": "older_story", "text": "When I was working at the school, I never planned a trip until I checked the term dates twice. I still need to look things over, so reach me another day."}
+{"meaning": "puts_it_off", "style": "older_story", "text": "My sister used to book things on a whim and then regret the timing. I've learned to check the calendar first, so I'll give you an answer after I do that."}
+{"meaning": "puts_it_off", "style": "older_story", "text": "Since my husband retired, our appointments seem to multiply. I need to go through his schedule and mine before I can say whether this trip fits."}
+{"meaning": "puts_it_off", "style": "older_story", "text": "I once agreed to a trip before checking when the roofers were coming, and it caused a mess. Let me check first, then we can talk."}
+{"meaning": "puts_it_off", "style": "esl", "text": "I am working now. Please call me another day."}
+{"meaning": "puts_it_off", "style": "esl", "text": "I need some time for think. We talk later, okay?"}
+{"meaning": "puts_it_off", "style": "esl", "text": "My calendar is not here. I will answer after I check."}
+{"meaning": "puts_it_off", "style": "esl", "text": "Today is difficult for decision. Maybe next week."}
+{"meaning": "puts_it_off", "style": "roommate", "text": "Hey, I'm cooking and can't check dates right now. Can you call back tomorrow?"}
+{"meaning": "puts_it_off", "style": "roommate", "text": "Babe, I need to see our calendar first. I'll talk it over and call them later."}
+{"meaning": "puts_it_off", "style": "roommate", "text": "Hang on, the kids are asking me something. I need another day to look at this."}
+{"meaning": "puts_it_off", "style": "roommate", "text": "I'm telling my brother I can't decide right now. Let me get back to you."}
+{"meaning": "puts_it_off", "style": "changes_mind", "text": "I was ready to choose a date, but I realized I need to check work first. I'll call later."}
+{"meaning": "puts_it_off", "style": "changes_mind", "text": "Actually, I thought I could decide now, but I want to read the details first. Another time."}
+{"meaning": "puts_it_off", "style": "changes_mind", "text": "I was going to say yes, then remembered my calendar is at the office. Let me check it tomorrow."}
+{"meaning": "puts_it_off", "style": "changes_mind", "text": "I can probably make it work, though I shouldn't commit before checking with my family. I'll get back to you."}
+{"meaning": "puts_it_off", "style": "stt_garbled", "text": "not today maybe try calling me next week"}
+{"meaning": "puts_it_off", "style": "stt_garbled", "text": "i need to check first can i get back to you"}
+{"meaning": "puts_it_off", "style": "stt_garbled", "text": "let me think about the offer and call you later"}
+{"meaning": "puts_it_off", "style": "stt_garbled", "text": "busy now please reach me another time"}
+{"meaning": "needs_to_ask_partner", "style": "short_blunt", "text": "I need to ask my wife."}
+{"meaning": "needs_to_ask_partner", "style": "short_blunt", "text": "Let me check with my husband."}
+{"meaning": "needs_to_ask_partner", "style": "short_blunt", "text": "I can't decide alone."}
+{"meaning": "needs_to_ask_partner", "style": "short_blunt", "text": "My partner needs to agree."}
+{"meaning": "needs_to_ask_partner", "style": "rambling", "text": "We usually make travel decisions together because we share the calendar and the budget, and I don't want to promise a trip before my partner has heard the details, so I'll need to talk with them first."}
+{"meaning": "needs_to_ask_partner", "style": "rambling", "text": "My husband handles most of our vacation planning, while I keep track of appointments, so I'd like to explain the $249 offer and the presentation to him before I make any commitment."}
+{"meaning": "needs_to_ask_partner", "style": "rambling", "text": "I can see why the trip might work for us, but my wife would want to know what the presentation involves and whether the dates fit her work, so I should ask her before moving forward."}
+{"meaning": "needs_to_ask_partner", "style": "rambling", "text": "We promised each other we'd discuss any travel spending together, even a short getaway, and I want to honor that, so please give me a chance to go over these details with my partner."}
+{"meaning": "needs_to_ask_partner", "style": "indirect", "text": "There are two people who need to be happy with that calendar."}
+{"meaning": "needs_to_ask_partner", "style": "indirect", "text": "I don't make holiday plans in a one-person meeting."}
+{"meaning": "needs_to_ask_partner", "style": "indirect", "text": "Someone else has a say in our little trips."}
+{"meaning": "needs_to_ask_partner", "style": "indirect", "text": "I'll need the other half of the household vote."}
+{"meaning": "needs_to_ask_partner", "style": "polite_apologetic", "text": "I'm sorry, but I should discuss this with my partner before agreeing. Thank you for understanding."}
+{"meaning": "needs_to_ask_partner", "style": "polite_apologetic", "text": "That sounds nice. I apologize, though, I need to check with my husband first."}
+{"meaning": "needs_to_ask_partner", "style": "polite_apologetic", "text": "Would you mind if I spoke with my wife before deciding? We plan trips together."}
+{"meaning": "needs_to_ask_partner", "style": "polite_apologetic", "text": "Thank you for the information. I need my partner's input before I can say yes."}
+{"meaning": "needs_to_ask_partner", "style": "annoyed", "text": "My partner gets a vote too, you know."}
+{"meaning": "needs_to_ask_partner", "style": "annoyed", "text": "I'm not booking a trip without talking to my spouse."}
+{"meaning": "needs_to_ask_partner", "style": "annoyed", "text": "Stop acting like I can decide for both of us."}
+{"meaning": "needs_to_ask_partner", "style": "annoyed", "text": "I'll ask my partner when I'm ready. Don't rush me."}
+{"meaning": "needs_to_ask_partner", "style": "older_story", "text": "My wife and I have planned every holiday together since we married, even the little ones. I want to tell her what you said before choosing."}
+{"meaning": "needs_to_ask_partner", "style": "older_story", "text": "My husband keeps the family calendar after all those years as a teacher, and I need to hear what he thinks before I set anything up."}
+{"meaning": "needs_to_ask_partner", "style": "older_story", "text": "We learned early on that one of us shouldn't surprise the other with travel plans. Let me tell my partner about the offer first."}
+{"meaning": "needs_to_ask_partner", "style": "older_story", "text": "My late sister always said a trip is better when both people want to go. My spouse and I still talk these things through."}
+{"meaning": "needs_to_ask_partner", "style": "esl", "text": "I need speak with my wife before I say yes."}
+{"meaning": "needs_to_ask_partner", "style": "esl", "text": "My husband and me decide travel together."}
+{"meaning": "needs_to_ask_partner", "style": "esl", "text": "I will ask my partner about the dates and price."}
+{"meaning": "needs_to_ask_partner", "style": "esl", "text": "Please let me discuss with my spouse first."}
+{"meaning": "needs_to_ask_partner", "style": "roommate", "text": "Honey, they're offering three nights for $249. I need to ask you before I book anything."}
+{"meaning": "needs_to_ask_partner", "style": "roommate", "text": "Hey, can you hear this? Would you want to go before I tell them yes?"}
+{"meaning": "needs_to_ask_partner", "style": "roommate", "text": "Babe, it's the vacation club calling. I should check with you about the dates."}
+{"meaning": "needs_to_ask_partner", "style": "roommate", "text": "Mom, I can't decide for us while you're right here. What do you think about the trip?"}
+{"meaning": "needs_to_ask_partner", "style": "changes_mind", "text": "I thought I could book it, but my partner should hear the terms first."}
+{"meaning": "needs_to_ask_partner", "style": "changes_mind", "text": "The price seemed fine, then I remembered we agreed to discuss trips together."}
+{"meaning": "needs_to_ask_partner", "style": "changes_mind", "text": "I was going to choose Saturday, but I need to see if my spouse can go."}
+{"meaning": "needs_to_ask_partner", "style": "changes_mind", "text": "Actually, let me ask my wife before we make plans. She'll want to know too."}
+{"meaning": "needs_to_ask_partner", "style": "stt_garbled", "text": "i should ask my partner before booking"}
+{"meaning": "needs_to_ask_partner", "style": "stt_garbled", "text": "my wife needs to hear about this offer"}
+{"meaning": "needs_to_ask_partner", "style": "stt_garbled", "text": "let me check with my husband then call"}
+{"meaning": "needs_to_ask_partner", "style": "stt_garbled", "text": "we decide vacations together i need to ask"}
+{"meaning": "too_expensive", "style": "short_blunt", "text": "That's too much for me."}
+{"meaning": "too_expensive", "style": "short_blunt", "text": "I can't afford $249."}
+{"meaning": "too_expensive", "style": "short_blunt", "text": "No, it's outside my budget."}
+{"meaning": "too_expensive", "style": "short_blunt", "text": "That's more than I can spend."}
+{"meaning": "too_expensive", "style": "rambling", "text": "I've had a few unexpected bills this month, and even though a short vacation sounds appealing, I need to keep the money for essentials, so this amount isn't something I can manage right now."}
+{"meaning": "too_expensive", "style": "rambling", "text": "We set a strict limit for travel after replacing the car, and this package would push us past what we agreed, so I can't justify spending that much on a few nights away."}
+{"meaning": "too_expensive", "style": "rambling", "text": "I understand there's cash back after the presentation, but I still have to pay the full amount up front, and that is more than I have available for a getaway."}
+{"meaning": "too_expensive", "style": "rambling", "text": "The trip itself sounds pleasant, but I'm stretching each paycheck already and can't add another expense, even if some money comes back once the presentation is over."}
+{"meaning": "too_expensive", "style": "indirect", "text": "My wallet would rather stay home."}
+{"meaning": "too_expensive", "style": "indirect", "text": "That price doesn't fit the shape of my month."}
+{"meaning": "too_expensive", "style": "indirect", "text": "The piggy bank isn't ready for a holiday."}
+{"meaning": "too_expensive", "style": "indirect", "text": "I need to keep my dollars close this time."}
+{"meaning": "too_expensive", "style": "polite_apologetic", "text": "I'm sorry, but I can't fit that cost into my budget."}
+{"meaning": "too_expensive", "style": "polite_apologetic", "text": "Thank you for explaining it. I apologize, but it's more than I can spend."}
+{"meaning": "too_expensive", "style": "polite_apologetic", "text": "The offer is kind, but I'm afraid the price is too high for me."}
+{"meaning": "too_expensive", "style": "polite_apologetic", "text": "Sorry to disappoint you, but I need to be careful with my money."}
+{"meaning": "too_expensive", "style": "annoyed", "text": "That's a lot of money for three nights."}
+{"meaning": "too_expensive", "style": "annoyed", "text": "I said I can't afford it. Why keep asking?"}
+{"meaning": "too_expensive", "style": "annoyed", "text": "The cash back doesn't make the upfront cost disappear."}
+{"meaning": "too_expensive", "style": "annoyed", "text": "I'm not paying that much for a sales pitch and a room."}
+{"meaning": "too_expensive", "style": "older_story", "text": "When I retired, I learned to live on a careful budget. I enjoy traveling, but I can't spend that much on a short stay."}
+{"meaning": "too_expensive", "style": "older_story", "text": "My mother taught me to keep money aside for emergencies, and with the furnace acting up, a vacation payment is out of the question."}
+{"meaning": "too_expensive", "style": "older_story", "text": "We used to take road trips when gas was cheap, but nowadays every bill costs more. I can't make this package fit."}
+{"meaning": "too_expensive", "style": "older_story", "text": "After paying for my prescriptions and the property tax, there's little left for extras. This trip costs more than I can spare."}
+{"meaning": "too_expensive", "style": "esl", "text": "This price is too high for my budget."}
+{"meaning": "too_expensive", "style": "esl", "text": "I cannot pay this much for vacation."}
+{"meaning": "too_expensive", "style": "esl", "text": "The money is not enough for this offer."}
+{"meaning": "too_expensive", "style": "esl", "text": "Sorry, I have no budget for this price."}
+{"meaning": "too_expensive", "style": "roommate", "text": "Hey, they're asking $249. We can't spend that this month."}
+{"meaning": "too_expensive", "style": "roommate", "text": "Babe, the trip sounds fun, but our budget is already tight."}
+{"meaning": "too_expensive", "style": "roommate", "text": "Mom, I know you want a break, but that price is too steep for us."}
+{"meaning": "too_expensive", "style": "roommate", "text": "I'm telling him we have the repair bill first. I can't pay for this too."}
+{"meaning": "too_expensive", "style": "changes_mind", "text": "I thought the cash back made it affordable, but $249 upfront is still too much."}
+{"meaning": "too_expensive", "style": "changes_mind", "text": "It sounded possible at first, then I remembered the rent is due. I can't spend that."}
+{"meaning": "too_expensive", "style": "changes_mind", "text": "I was interested until I heard the full price. That's beyond my budget."}
+{"meaning": "too_expensive", "style": "changes_mind", "text": "Maybe I could manage it, no, the car payment makes this too expensive."}
+{"meaning": "too_expensive", "style": "stt_garbled", "text": "two forty nine is more than i can afford"}
+{"meaning": "too_expensive", "style": "stt_garbled", "text": "i cant fit that price into the budget"}
+{"meaning": "too_expensive", "style": "stt_garbled", "text": "cash back or not thats too much money"}
+{"meaning": "too_expensive", "style": "stt_garbled", "text": "no my wallet cant handle that cost"}
+{"meaning": "asks_price", "style": "short_blunt", "text": "How much is it?"}
+{"meaning": "asks_price", "style": "short_blunt", "text": "What's the total cost?"}
+{"meaning": "asks_price", "style": "short_blunt", "text": "How much do I pay today?"}
+{"meaning": "asks_price", "style": "short_blunt", "text": "Is it $249 all in?"}
+{"meaning": "asks_price", "style": "rambling", "text": "Before I decide whether this is something we'd use, I want to understand the money part clearly, including what comes out of my pocket now and whether anything else gets charged later."}
+{"meaning": "asks_price", "style": "rambling", "text": "You mentioned a trip and some cash coming back, but I missed the number while I was finding a pen, so could you go over the cost and payment again?"}
+{"meaning": "asks_price", "style": "rambling", "text": "I like to know the full amount before I plan around an offer, especially when travel is involved, so please tell me the upfront price and any extra fees."}
+{"meaning": "asks_price", "style": "rambling", "text": "If I bring another person, I need to know whether the quoted amount covers both of us or whether each traveler pays separately, so what exactly is the price?"}
+{"meaning": "asks_price", "style": "indirect", "text": "What number should I write beside this on my budget?"}
+{"meaning": "asks_price", "style": "indirect", "text": "How much room does this take out of my wallet?"}
+{"meaning": "asks_price", "style": "indirect", "text": "What's the damage to the vacation fund?"}
+{"meaning": "asks_price", "style": "indirect", "text": "What figure are we talking about for the whole package?"}
+{"meaning": "asks_price", "style": "polite_apologetic", "text": "Sorry, would you mind repeating the price for me?"}
+{"meaning": "asks_price", "style": "polite_apologetic", "text": "Thank you. Could you clarify the total amount due today?"}
+{"meaning": "asks_price", "style": "polite_apologetic", "text": "I apologize, I didn't catch the cost. What would I pay?"}
+{"meaning": "asks_price", "style": "polite_apologetic", "text": "May I ask whether there are fees beyond the quoted amount?"}
+{"meaning": "asks_price", "style": "annoyed", "text": "Can you just tell me the price already?"}
+{"meaning": "asks_price", "style": "annoyed", "text": "What's the actual total, including fees?"}
+{"meaning": "asks_price", "style": "annoyed", "text": "Stop describing the resort and give me the number."}
+{"meaning": "asks_price", "style": "annoyed", "text": "How much comes out of my account today?"}
+{"meaning": "asks_price", "style": "older_story", "text": "When I planned trips with my sister, we wrote every expense in a little notebook. I'd like to know the price before I put this one down."}
+{"meaning": "asks_price", "style": "older_story", "text": "My father always asked what the final bill would be before agreeing to anything. So tell me the whole amount, not just the first part."}
+{"meaning": "asks_price", "style": "older_story", "text": "I've been traveling since train tickets came on paper, and I've learned to ask about extra charges. What's the full cost here?"}
+{"meaning": "asks_price", "style": "older_story", "text": "At the grocery store I watch every dollar, so I need to know how much this vacation offer costs altogether."}
+{"meaning": "asks_price", "style": "esl", "text": "Please tell me total price for two people."}
+{"meaning": "asks_price", "style": "esl", "text": "How much money I pay now?"}
+{"meaning": "asks_price", "style": "esl", "text": "Is there more fee after two hundred forty nine?"}
+{"meaning": "asks_price", "style": "esl", "text": "What is cost for the full trip, please?"}
+{"meaning": "asks_price", "style": "roommate", "text": "Hey, they're talking about a trip. How much do we pay today?"}
+{"meaning": "asks_price", "style": "roommate", "text": "Honey, did you hear the price? Ask if the $249 covers both of us."}
+{"meaning": "asks_price", "style": "roommate", "text": "One second, I'm asking my daughter what we can spend. What's the total?"}
+{"meaning": "asks_price", "style": "roommate", "text": "Babe, before we consider dates, can you find out the whole cost?"}
+{"meaning": "asks_price", "style": "changes_mind", "text": "I was going to ask about the hotel, but first, what's the price?"}
+{"meaning": "asks_price", "style": "changes_mind", "text": "Actually, I don't need the dates yet. Tell me the total cost."}
+{"meaning": "asks_price", "style": "changes_mind", "text": "I thought you said $150, no, that's the cash back. What's the upfront price?"}
+{"meaning": "asks_price", "style": "changes_mind", "text": "Wait, I was ready to decide, but I don't know the final amount. How much is it?"}
+{"meaning": "asks_price", "style": "stt_garbled", "text": "how much do i pay for all of it"}
+{"meaning": "asks_price", "style": "stt_garbled", "text": "what is the full price with fees"}
+{"meaning": "asks_price", "style": "stt_garbled", "text": "is two forty nine the total amount"}
+{"meaning": "asks_price", "style": "stt_garbled", "text": "how much comes out today exactly"}
+{"meaning": "dates_problem", "style": "short_blunt", "text": "Those dates don't work."}
+{"meaning": "dates_problem", "style": "short_blunt", "text": "I'm unavailable that weekend."}
+{"meaning": "dates_problem", "style": "short_blunt", "text": "Can't travel then."}
+{"meaning": "dates_problem", "style": "short_blunt", "text": "The timing is bad."}
+{"meaning": "dates_problem", "style": "rambling", "text": "I checked the dates you mentioned against my work calendar, and unfortunately I have a commitment that I can't move, so even though the offer sounds nice, that particular weekend won't work for me."}
+{"meaning": "dates_problem", "style": "rambling", "text": "My family has a graduation and then a doctor appointment that week, so the three nights you have available overlap with things we already promised to attend."}
+{"meaning": "dates_problem", "style": "rambling", "text": "I would like to get away, but my partner is on call that weekend and we don't know the schedule for the following week yet, so those dates are a problem."}
+{"meaning": "dates_problem", "style": "rambling", "text": "The trip might be possible another time, but I'm looking after my grandchildren on those days and can't leave them without arranging care first."}
+{"meaning": "dates_problem", "style": "indirect", "text": "My calendar is already wearing that weekend."}
+{"meaning": "dates_problem", "style": "indirect", "text": "Those days are spoken for at our house."}
+{"meaning": "dates_problem", "style": "indirect", "text": "The stars don't line up for that week."}
+{"meaning": "dates_problem", "style": "indirect", "text": "I've already promised those days to something else."}
+{"meaning": "dates_problem", "style": "polite_apologetic", "text": "I'm sorry, but I already have plans on those dates."}
+{"meaning": "dates_problem", "style": "polite_apologetic", "text": "Thank you, though I can't make that weekend work."}
+{"meaning": "dates_problem", "style": "polite_apologetic", "text": "I apologize, those days conflict with a family commitment."}
+{"meaning": "dates_problem", "style": "polite_apologetic", "text": "I appreciate the offer, but I'm unavailable then."}
+{"meaning": "dates_problem", "style": "annoyed", "text": "I told you, those dates don't work."}
+{"meaning": "dates_problem", "style": "annoyed", "text": "Quit asking, I'm busy that weekend."}
+{"meaning": "dates_problem", "style": "annoyed", "text": "That timing is impossible for me."}
+{"meaning": "dates_problem", "style": "annoyed", "text": "I can't make those dates. Move on."}
+{"meaning": "dates_problem", "style": "older_story", "text": "Every spring I help my daughter with her garden, and she has already marked those days for me, so that weekend is unavailable."}
+{"meaning": "dates_problem", "style": "older_story", "text": "My bridge club has met on Thursdays for twenty years, and I have a tournament during the dates you offered."}
+{"meaning": "dates_problem", "style": "older_story", "text": "I promised my grandson I'd attend his school play, and it falls right in the middle of that trip."}
+{"meaning": "dates_problem", "style": "older_story", "text": "We booked a specialist appointment months ago, and at our age you don't simply move those, so I can't travel then."}
+{"meaning": "dates_problem", "style": "esl", "text": "Those days not possible for me."}
+{"meaning": "dates_problem", "style": "esl", "text": "I have work at that weekend."}
+{"meaning": "dates_problem", "style": "esl", "text": "My family has plans in those dates."}
+{"meaning": "dates_problem", "style": "esl", "text": "I cannot go during that time."}
+{"meaning": "dates_problem", "style": "roommate", "text": "Hey, we have the dentist that weekend. Those dates won't work."}
+{"meaning": "dates_problem", "style": "roommate", "text": "Honey, that's when we're visiting your parents. I can't go."}
+{"meaning": "dates_problem", "style": "roommate", "text": "Mom, I have my shift then, so those dates are out."}
+{"meaning": "dates_problem", "style": "roommate", "text": "I'm telling him we already have plans that weekend."}
+{"meaning": "dates_problem", "style": "changes_mind", "text": "I thought I was free, but I just remembered my appointment. Those dates won't work."}
+{"meaning": "dates_problem", "style": "changes_mind", "text": "Maybe that weekend works, wait, my daughter is visiting then. I can't."}
+{"meaning": "dates_problem", "style": "changes_mind", "text": "I was about to pick those days, but I have a work shift after all."}
+{"meaning": "dates_problem", "style": "changes_mind", "text": "The price is fine, but looking at the calendar, I'm booked that week."}
+{"meaning": "dates_problem", "style": "stt_garbled", "text": "those dates clash with my work schedule"}
+{"meaning": "dates_problem", "style": "stt_garbled", "text": "i cannot travel that weekend already booked"}
+{"meaning": "dates_problem", "style": "stt_garbled", "text": "the dates are bad i have an appointment"}
+{"meaning": "dates_problem", "style": "stt_garbled", "text": "we have plans then so that wont work"}
+{"meaning": "doesnt_trust_it", "style": "short_blunt", "text": "This sounds fake."}
+{"meaning": "doesnt_trust_it", "style": "short_blunt", "text": "I don't believe this offer."}
+{"meaning": "doesnt_trust_it", "style": "short_blunt", "text": "Feels like a scam."}
+{"meaning": "doesnt_trust_it", "style": "short_blunt", "text": "How do I know it's real?"}
+{"meaning": "doesnt_trust_it", "style": "rambling", "text": "I've received too many calls promising wonderful vacations, and later there are fees or conditions nobody mentioned, so I'm not comfortable believing this until I can verify everything independently."}
+{"meaning": "doesnt_trust_it", "style": "rambling", "text": "A company once told me I'd get money back after a presentation, but the paperwork said something different, and this offer is giving me the same uneasy feeling."}
+{"meaning": "doesnt_trust_it", "style": "rambling", "text": "The price seems unusually low for several nights away, and I don't want to share information or pay anything until I'm sure the business is legitimate."}
+{"meaning": "doesnt_trust_it", "style": "rambling", "text": "I have heard about vacation promotions that turn into hard selling, and the cash back sounds like a hook, so I need proof this works as described."}
+{"meaning": "doesnt_trust_it", "style": "indirect", "text": "If it sounds too shiny, I check for the catch."}
+{"meaning": "doesnt_trust_it", "style": "indirect", "text": "I've learned to read the small print twice."}
+{"meaning": "doesnt_trust_it", "style": "indirect", "text": "The last bargain left me holding the bill."}
+{"meaning": "doesnt_trust_it", "style": "indirect", "text": "I don't hand my trust out with the brochures."}
+{"meaning": "doesnt_trust_it", "style": "polite_apologetic", "text": "I'm sorry, but I'm not comfortable trusting this offer yet."}
+{"meaning": "doesnt_trust_it", "style": "polite_apologetic", "text": "Thank you, though I'd need to verify the company first."}
+{"meaning": "doesnt_trust_it", "style": "polite_apologetic", "text": "I apologize, but could you provide something that confirms this is legitimate?"}
+{"meaning": "doesnt_trust_it", "style": "polite_apologetic", "text": "I appreciate the explanation, but I remain unsure this is genuine."}
+{"meaning": "doesnt_trust_it", "style": "annoyed", "text": "This sounds shady. I'm not buying it."}
+{"meaning": "doesnt_trust_it", "style": "annoyed", "text": "You expect me to believe that?"}
+{"meaning": "doesnt_trust_it", "style": "annoyed", "text": "That cash back story sounds made up."}
+{"meaning": "doesnt_trust_it", "style": "annoyed", "text": "I'm not giving you anything. This feels wrong."}
+{"meaning": "doesnt_trust_it", "style": "older_story", "text": "A man called my mother with a bargain once, and she spent months sorting out the mess. I don't take these promises at face value."}
+{"meaning": "doesnt_trust_it", "style": "older_story", "text": "I've seen plenty of travel clubs come and go since the seventies. This offer needs checking before I believe it."}
+{"meaning": "doesnt_trust_it", "style": "older_story", "text": "My neighbor lost money to a fake holiday voucher, and ever since then I ask for proof before I trust a caller."}
+{"meaning": "doesnt_trust_it", "style": "older_story", "text": "When I worked at the bank, we warned people about deals that sound too easy. This one raises questions for me."}
+{"meaning": "doesnt_trust_it", "style": "esl", "text": "I am not sure this offer is true."}
+{"meaning": "doesnt_trust_it", "style": "esl", "text": "How can I check your company is real?"}
+{"meaning": "doesnt_trust_it", "style": "esl", "text": "It sounds suspicious to me."}
+{"meaning": "doesnt_trust_it", "style": "esl", "text": "I do not trust this promise yet."}
+{"meaning": "doesnt_trust_it", "style": "roommate", "text": "Hey, this caller says cash back after a presentation. Does that sound real to you?"}
+{"meaning": "doesnt_trust_it", "style": "roommate", "text": "Honey, I'm not sure this vacation deal is legitimate."}
+{"meaning": "doesnt_trust_it", "style": "roommate", "text": "Dad, can you listen? This offer sounds too good to be true."}
+{"meaning": "doesnt_trust_it", "style": "roommate", "text": "I'm telling my wife I want to verify them before sharing anything."}
+{"meaning": "doesnt_trust_it", "style": "changes_mind", "text": "It sounded fine at first, but the cash back promise makes me suspicious."}
+{"meaning": "doesnt_trust_it", "style": "changes_mind", "text": "I was interested, then you said presentation. Now I'm not convinced."}
+{"meaning": "doesnt_trust_it", "style": "changes_mind", "text": "Maybe it's legitimate, but no, I want proof before I believe it."}
+{"meaning": "doesnt_trust_it", "style": "changes_mind", "text": "I thought this was a simple trip offer. The details feel questionable now."}
+{"meaning": "doesnt_trust_it", "style": "stt_garbled", "text": "this sounds fake i dont trust the offer"}
+{"meaning": "doesnt_trust_it", "style": "stt_garbled", "text": "how do i know you are a real company"}
+{"meaning": "doesnt_trust_it", "style": "stt_garbled", "text": "cash back sounds like there is a catch"}
+{"meaning": "doesnt_trust_it", "style": "stt_garbled", "text": "im not sure this deal is legit"}
+{"meaning": "asks_about_terms", "style": "short_blunt", "text": "What are the conditions?"}
+{"meaning": "asks_about_terms", "style": "short_blunt", "text": "What does the presentation require?"}
+{"meaning": "asks_about_terms", "style": "short_blunt", "text": "Any hidden fees?"}
+{"meaning": "asks_about_terms", "style": "short_blunt", "text": "Explain the rules."}
+{"meaning": "asks_about_terms", "style": "rambling", "text": "Before I consider anything, I want to understand exactly what the two-hour presentation involves, whether I have to buy something, and what happens if I decide not to purchase."}
+{"meaning": "asks_about_terms", "style": "rambling", "text": "You said there is cash back afterward, but I need to know how it's paid, when it arrives, and what requirements I have to meet to qualify."}
+{"meaning": "asks_about_terms", "style": "rambling", "text": "Could you walk me through the full terms, including cancellation, lodging taxes, and whether both travelers have to attend the presentation?"}
+{"meaning": "asks_about_terms", "style": "rambling", "text": "I don't want surprises when we arrive, so please explain what is included, what isn't, and every condition attached to the advertised price."}
+{"meaning": "asks_about_terms", "style": "indirect", "text": "Where's the fine print hiding?"}
+{"meaning": "asks_about_terms", "style": "indirect", "text": "What hoops come with the ribbon?"}
+{"meaning": "asks_about_terms", "style": "indirect", "text": "What's expected of us once we check in?"}
+{"meaning": "asks_about_terms", "style": "indirect", "text": "How does the promise work in practice?"}
+{"meaning": "asks_about_terms", "style": "polite_apologetic", "text": "Sorry, could you explain the presentation requirements?"}
+{"meaning": "asks_about_terms", "style": "polite_apologetic", "text": "Would you mind clarifying how the cash back is delivered?"}
+{"meaning": "asks_about_terms", "style": "polite_apologetic", "text": "I apologize, but I'd like to review the cancellation terms."}
+{"meaning": "asks_about_terms", "style": "polite_apologetic", "text": "Thank you. Are there any extra charges I should know about?"}
+{"meaning": "asks_about_terms", "style": "annoyed", "text": "What are the strings attached?"}
+{"meaning": "asks_about_terms", "style": "annoyed", "text": "Quit skipping the cancellation rules."}
+{"meaning": "asks_about_terms", "style": "annoyed", "text": "Do I have to buy a timeshare or not?"}
+{"meaning": "asks_about_terms", "style": "annoyed", "text": "Tell me the conditions without the sales talk."}
+{"meaning": "asks_about_terms", "style": "older_story", "text": "When I bought my first car, I learned to ask what the contract really said. What are the full terms for this trip?"}
+{"meaning": "asks_about_terms", "style": "older_story", "text": "My late husband read every brochure from cover to cover, and I'd like to know exactly what the presentation and refund involve."}
+{"meaning": "asks_about_terms", "style": "older_story", "text": "I've traveled enough to know taxes can surprise you. Are those included, and what do we have to do for the cash back?"}
+{"meaning": "asks_about_terms", "style": "older_story", "text": "My sister once missed a refund deadline, so I want to know the timing and rules before we agree."}
+{"meaning": "asks_about_terms", "style": "esl", "text": "What must we do for get the cash back?"}
+{"meaning": "asks_about_terms", "style": "esl", "text": "Is presentation required for both people?"}
+{"meaning": "asks_about_terms", "style": "esl", "text": "Please explain cancellation and extra fees."}
+{"meaning": "asks_about_terms", "style": "esl", "text": "Do I need to buy something after talk?"}
+{"meaning": "asks_about_terms", "style": "roommate", "text": "Honey, ask whether both of us must attend the presentation."}
+{"meaning": "asks_about_terms", "style": "roommate", "text": "Hey, does the $150 come right away or later?"}
+{"meaning": "asks_about_terms", "style": "roommate", "text": "Mom, ask them if there are taxes on top of the price."}
+{"meaning": "asks_about_terms", "style": "roommate", "text": "I'm telling my partner we need the cancellation details first."}
+{"meaning": "asks_about_terms", "style": "changes_mind", "text": "I was focused on the dates, but what exactly do we have to do for the refund?"}
+{"meaning": "asks_about_terms", "style": "changes_mind", "text": "The price seems clear, actually, explain the presentation rules too."}
+{"meaning": "asks_about_terms", "style": "changes_mind", "text": "I thought it was just a booking, but now I need to know all the conditions."}
+{"meaning": "asks_about_terms", "style": "changes_mind", "text": "Wait, before I accept, tell me whether buying anything is required."}
+{"meaning": "asks_about_terms", "style": "stt_garbled", "text": "what are the terms for cash back"}
+{"meaning": "asks_about_terms", "style": "stt_garbled", "text": "do we have to buy a timeshare"}
+{"meaning": "asks_about_terms", "style": "stt_garbled", "text": "are taxes and fees included in price"}
+{"meaning": "asks_about_terms", "style": "stt_garbled", "text": "how does cancellation work for this trip"}
+{"meaning": "brushes_off", "style": "short_blunt", "text": "I'm good, thanks."}
+{"meaning": "brushes_off", "style": "short_blunt", "text": "Not interested."}
+{"meaning": "brushes_off", "style": "short_blunt", "text": "No thanks, I'm all set."}
+{"meaning": "brushes_off", "style": "short_blunt", "text": "I'll pass."}
+{"meaning": "brushes_off", "style": "rambling", "text": "I appreciate you calling and taking the time to explain the vacation package, but travel isn't really on my mind right now, and I think I'll leave it there."}
+{"meaning": "brushes_off", "style": "rambling", "text": "That sounds like something another person might enjoy, but we already have our plans for the year and aren't looking to add anything else."}
+{"meaning": "brushes_off", "style": "rambling", "text": "I've heard the information and understand the offer, but I don't feel like pursuing it, so you don't need to spend more time going through the details with me."}
+{"meaning": "brushes_off", "style": "rambling", "text": "We're trying to keep life simple this season, and adding a trip or a presentation isn't something we want to take on, so thank you anyway."}
+{"meaning": "brushes_off", "style": "indirect", "text": "Our suitcases can stay in the closet."}
+{"meaning": "brushes_off", "style": "indirect", "text": "I'll let this one float by."}
+{"meaning": "brushes_off", "style": "indirect", "text": "We're staying close to home these days."}
+{"meaning": "brushes_off", "style": "indirect", "text": "The calendar can remain empty."}
+{"meaning": "brushes_off", "style": "polite_apologetic", "text": "Thank you, but I don't think this is for me."}
+{"meaning": "brushes_off", "style": "polite_apologetic", "text": "I appreciate the call, though I'll have to decline."}
+{"meaning": "brushes_off", "style": "polite_apologetic", "text": "Sorry, I'm not looking for a vacation package."}
+{"meaning": "brushes_off", "style": "polite_apologetic", "text": "That's kind of you, but we're all set."}
+{"meaning": "brushes_off", "style": "annoyed", "text": "No, I'm not interested. Let's move on."}
+{"meaning": "brushes_off", "style": "annoyed", "text": "I've heard enough. I'm passing."}
+{"meaning": "brushes_off", "style": "annoyed", "text": "This isn't for me, okay?"}
+{"meaning": "brushes_off", "style": "annoyed", "text": "Don't keep pitching. I said no thanks."}
+{"meaning": "brushes_off", "style": "older_story", "text": "My sister and I used to travel every summer, but those days are behind us. I don't need a getaway now."}
+{"meaning": "brushes_off", "style": "older_story", "text": "After years of road trips with the children, I'm content staying home and tending my roses."}
+{"meaning": "brushes_off", "style": "older_story", "text": "I've seen the country by train and bus already. These days my favorite place is my own porch."}
+{"meaning": "brushes_off", "style": "older_story", "text": "My husband and I settled into a quiet routine, and we're happy with it. We won't be taking this trip."}
+{"meaning": "brushes_off", "style": "esl", "text": "Thank you, but I don't want this offer."}
+{"meaning": "brushes_off", "style": "esl", "text": "No thank you, we stay home."}
+{"meaning": "brushes_off", "style": "esl", "text": "I am not looking for vacation now."}
+{"meaning": "brushes_off", "style": "esl", "text": "This is not right for me, thanks."}
+{"meaning": "brushes_off", "style": "roommate", "text": "Hey, we don't need another trip. You can tell them no."}
+{"meaning": "brushes_off", "style": "roommate", "text": "Babe, I'm going to pass on this one."}
+{"meaning": "brushes_off", "style": "roommate", "text": "Dad, we're staying home this year. Thanks anyway."}
+{"meaning": "brushes_off", "style": "roommate", "text": "I'm telling my sister we're not interested in the package."}
+{"meaning": "brushes_off", "style": "changes_mind", "text": "It sounded fun for a second, but no, we're not looking to travel."}
+{"meaning": "brushes_off", "style": "changes_mind", "text": "I was curious about the offer, then realized I'm perfectly happy at home."}
+{"meaning": "brushes_off", "style": "changes_mind", "text": "Maybe we'd go, actually no, let's skip it this time."}
+{"meaning": "brushes_off", "style": "changes_mind", "text": "The resort sounds nice, but I don't want to take this any further."}
+{"meaning": "brushes_off", "style": "stt_garbled", "text": "no thanks im all set with vacations"}
+{"meaning": "brushes_off", "style": "stt_garbled", "text": "not interested but thank you anyway"}
+{"meaning": "brushes_off", "style": "stt_garbled", "text": "we are good dont need the trip"}
+{"meaning": "brushes_off", "style": "stt_garbled", "text": "ill pass on this one thanks"}
+{"meaning": "stop_calling_me", "style": "short_blunt", "text": "Stop calling me."}
+{"meaning": "stop_calling_me", "style": "short_blunt", "text": "Take me off your list."}
+{"meaning": "stop_calling_me", "style": "short_blunt", "text": "Don't call again."}
+{"meaning": "stop_calling_me", "style": "short_blunt", "text": "Remove my number."}
+{"meaning": "stop_calling_me", "style": "rambling", "text": "I've had several calls about vacation offers this month, and I don't want any more of them, so please mark my number so your company and its callers won't contact me again."}
+{"meaning": "stop_calling_me", "style": "rambling", "text": "I already asked someone from your organization to stop reaching out, but here we are again, so please make sure the request is recorded and respected from now on."}
+{"meaning": "stop_calling_me", "style": "rambling", "text": "I'm not interested in these promotions and don't want follow-up calls, texts, or anything else, so please remove my contact information from your marketing list."}
+{"meaning": "stop_calling_me", "style": "rambling", "text": "This is interrupting my day, and I've had enough calls like it, so I need you to flag my number as one you should never dial again."}
+{"meaning": "stop_calling_me", "style": "indirect", "text": "Let this be the last ring between us."}
+{"meaning": "stop_calling_me", "style": "indirect", "text": "My phone doesn't need this kind of company."}
+{"meaning": "stop_calling_me", "style": "indirect", "text": "Please close the door on future calls."}
+{"meaning": "stop_calling_me", "style": "indirect", "text": "I'd like my number to disappear from your screen."}
+{"meaning": "stop_calling_me", "style": "polite_apologetic", "text": "Please remove me from your calling list. Thank you."}
+{"meaning": "stop_calling_me", "style": "polite_apologetic", "text": "I'm sorry, but I don't want further calls. Please note that."}
+{"meaning": "stop_calling_me", "style": "polite_apologetic", "text": "Would you please make this my last call from your company?"}
+{"meaning": "stop_calling_me", "style": "polite_apologetic", "text": "I apologize, but kindly take my number off the list."}
+{"meaning": "stop_calling_me", "style": "annoyed", "text": "Stop dialing me. I mean it."}
+{"meaning": "stop_calling_me", "style": "annoyed", "text": "How many times do I have to say don't call?"}
+{"meaning": "stop_calling_me", "style": "annoyed", "text": "Remove my number right now."}
+{"meaning": "stop_calling_me", "style": "annoyed", "text": "I'm sick of these calls. Take me off."}
+{"meaning": "stop_calling_me", "style": "older_story", "text": "When I was a telephone operator, people respected a request to stop. Please take my number off your list and leave it there."}
+{"meaning": "stop_calling_me", "style": "older_story", "text": "My late husband hated sales calls during supper, and I do too. Don't ring this house about vacations again."}
+{"meaning": "stop_calling_me", "style": "older_story", "text": "I've been getting calls like this since we moved here decades ago. Please make this the last one."}
+{"meaning": "stop_calling_me", "style": "older_story", "text": "I keep my phone for family and my doctor, not promotions. Remove me from your contact list, please."}
+{"meaning": "stop_calling_me", "style": "esl", "text": "Please do not call my phone again."}
+{"meaning": "stop_calling_me", "style": "esl", "text": "Remove my number from your list please."}
+{"meaning": "stop_calling_me", "style": "esl", "text": "I don't want more calls from company."}
+{"meaning": "stop_calling_me", "style": "esl", "text": "No call again, thank you."}
+{"meaning": "stop_calling_me", "style": "roommate", "text": "Hey, this is another vacation call. Tell them to take us off the list."}
+{"meaning": "stop_calling_me", "style": "roommate", "text": "Honey, please tell the caller not to ring here anymore."}
+{"meaning": "stop_calling_me", "style": "roommate", "text": "I'm telling my dad this number needs to be removed from their list."}
+{"meaning": "stop_calling_me", "style": "roommate", "text": "Can you hear this? I want no more calls from them."}
+{"meaning": "stop_calling_me", "style": "changes_mind", "text": "I was going to listen, but actually, remove me from your list."}
+{"meaning": "stop_calling_me", "style": "changes_mind", "text": "Maybe another time, no, don't call me again."}
+{"meaning": "stop_calling_me", "style": "changes_mind", "text": "I thought I'd hear the offer, but I changed my mind. Take me off the list."}
+{"meaning": "stop_calling_me", "style": "changes_mind", "text": "Wait, I don't want a callback. Please mark this number do not call."}
+{"meaning": "stop_calling_me", "style": "stt_garbled", "text": "take my number off and dont call again"}
+{"meaning": "stop_calling_me", "style": "stt_garbled", "text": "please stop calling this phone"}
+{"meaning": "stop_calling_me", "style": "stt_garbled", "text": "remove me from the vacation call list"}
+{"meaning": "stop_calling_me", "style": "stt_garbled", "text": "no more calls from your company please"}
+{"meaning": "wants_a_person", "style": "short_blunt", "text": "Get me a human."}
+{"meaning": "wants_a_person", "style": "short_blunt", "text": "I want a real person."}
+{"meaning": "wants_a_person", "style": "short_blunt", "text": "Transfer me to someone."}
+{"meaning": "wants_a_person", "style": "short_blunt", "text": "Let me speak to a person."}
+{"meaning": "wants_a_person", "style": "rambling", "text": "I understand you may be using a system to introduce the offer, but I have a question about how the booking works and would rather discuss it with an actual representative."}
+{"meaning": "wants_a_person", "style": "rambling", "text": "Could you connect me with someone who handles the reservations directly? I have a few details to confirm and don't want to keep repeating myself to an automated voice."}
+{"meaning": "wants_a_person", "style": "rambling", "text": "This conversation isn't getting my question answered, and I would appreciate talking with a staff member who can explain the vacation package in their own words."}
+{"meaning": "wants_a_person", "style": "rambling", "text": "I need to speak with somebody in customer service about the presentation requirement, so please find a live agent who can help me."}
+{"meaning": "wants_a_person", "style": "indirect", "text": "Is there someone with a pulse who can take this?"}
+{"meaning": "wants_a_person", "style": "indirect", "text": "I'd prefer a voice that can answer back freely."}
+{"meaning": "wants_a_person", "style": "indirect", "text": "Can I get past the recorded part?"}
+{"meaning": "wants_a_person", "style": "indirect", "text": "Please bring me to the front desk, so to speak."}
+{"meaning": "wants_a_person", "style": "polite_apologetic", "text": "Sorry, may I speak with a live representative?"}
+{"meaning": "wants_a_person", "style": "polite_apologetic", "text": "Would you kindly transfer me to a person?"}
+{"meaning": "wants_a_person", "style": "polite_apologetic", "text": "I apologize, but I'd prefer to talk with an agent."}
+{"meaning": "wants_a_person", "style": "polite_apologetic", "text": "Thank you, could someone from your team speak with me?"}
+{"meaning": "wants_a_person", "style": "annoyed", "text": "Get your robot off the line and bring me a person."}
+{"meaning": "wants_a_person", "style": "annoyed", "text": "I said I want a human being."}
+{"meaning": "wants_a_person", "style": "annoyed", "text": "Stop reading and transfer me to an agent."}
+{"meaning": "wants_a_person", "style": "annoyed", "text": "Is there anybody real working there?"}
+{"meaning": "wants_a_person", "style": "older_story", "text": "I used to call the hotel and ask the desk clerk directly. Please connect me with a person who knows the reservations."}
+{"meaning": "wants_a_person", "style": "older_story", "text": "My daughter says everything is automated now, but I still prefer talking to a human. Can you transfer me?"}
+{"meaning": "wants_a_person", "style": "older_story", "text": "I've spent enough time listening to recorded menus at the pharmacy. Let me talk with a real representative, please."}
+{"meaning": "wants_a_person", "style": "older_story", "text": "When I managed the shop, callers could always reach an employee. I'd like that same courtesy from your company."}
+{"meaning": "wants_a_person", "style": "esl", "text": "I want talk with real person please."}
+{"meaning": "wants_a_person", "style": "esl", "text": "Can you transfer me to agent?"}
+{"meaning": "wants_a_person", "style": "esl", "text": "I don't want robot, I need human."}
+{"meaning": "wants_a_person", "style": "esl", "text": "Please find someone who can answer me."}
+{"meaning": "wants_a_person", "style": "roommate", "text": "Hey, can you ask for a human representative for me?"}
+{"meaning": "wants_a_person", "style": "roommate", "text": "Honey, this sounds automated. Tell them I need an agent."}
+{"meaning": "wants_a_person", "style": "roommate", "text": "Dad, ask if there's a real person I can speak with."}
+{"meaning": "wants_a_person", "style": "roommate", "text": "I'm telling my partner I want to talk to their staff member."}
+{"meaning": "wants_a_person", "style": "changes_mind", "text": "I thought I could handle this, but please transfer me to a person."}
+{"meaning": "wants_a_person", "style": "changes_mind", "text": "Never mind the recording, I want a live agent."}
+{"meaning": "wants_a_person", "style": "changes_mind", "text": "I was listening, then got confused. Can someone real help me?"}
+{"meaning": "wants_a_person", "style": "changes_mind", "text": "Actually, don't continue the script. Put a representative on."}
+{"meaning": "wants_a_person", "style": "stt_garbled", "text": "get me a live person on the phone"}
+{"meaning": "wants_a_person", "style": "stt_garbled", "text": "transfer to human agent please"}
+{"meaning": "wants_a_person", "style": "stt_garbled", "text": "i need to speak to someone real"}
+{"meaning": "wants_a_person", "style": "stt_garbled", "text": "can i talk with a representative now"}
+{"meaning": "off_topic", "style": "short_blunt", "text": "What's the weather there?"}
+{"meaning": "off_topic", "style": "short_blunt", "text": "Did you watch the game?"}
+{"meaning": "off_topic", "style": "short_blunt", "text": "My cat just jumped up."}
+{"meaning": "off_topic", "style": "short_blunt", "text": "Anyway, how's your day?"}
+{"meaning": "off_topic", "style": "rambling", "text": "This has nothing to do with the trip, but I was just wondering whether the rain has finally stopped where you are, because it's been pouring here since breakfast."}
+{"meaning": "off_topic", "style": "rambling", "text": "I know we were talking about vacations, but my neighbor's dog has been barking all morning and I can't figure out what set him off."}
+{"meaning": "off_topic", "style": "rambling", "text": "Before I forget, I need to ask whether the post office is open today, since I have a package to mail and the holiday schedule always confuses me."}
+{"meaning": "off_topic", "style": "rambling", "text": "This reminds me of the documentary I watched last night about old trains, and I was telling my brother how much I miss riding them."}
+{"meaning": "off_topic", "style": "indirect", "text": "The clouds have been busy on my side of town."}
+{"meaning": "off_topic", "style": "indirect", "text": "My dog thinks every caller is here to see him."}
+{"meaning": "off_topic", "style": "indirect", "text": "The kettle's singing louder than the television."}
+{"meaning": "off_topic", "style": "indirect", "text": "That reminds me, the garden needs watering."}
+{"meaning": "off_topic", "style": "polite_apologetic", "text": "Sorry to change subjects, but how has your day been?"}
+{"meaning": "off_topic", "style": "polite_apologetic", "text": "I apologize, I just remembered I need to check the oven."}
+{"meaning": "off_topic", "style": "polite_apologetic", "text": "Excuse me, do you know if the rain is supposed to continue?"}
+{"meaning": "off_topic", "style": "polite_apologetic", "text": "Sorry, I got distracted by the television for a moment."}
+{"meaning": "off_topic", "style": "annoyed", "text": "This is taking forever. What's on the news?"}
+{"meaning": "off_topic", "style": "annoyed", "text": "Forget the pitch, my neighbor's making a racket."}
+{"meaning": "off_topic", "style": "annoyed", "text": "Why is the dog barking again?"}
+{"meaning": "off_topic", "style": "annoyed", "text": "Ugh, the sink is leaking. Hold on."}
+{"meaning": "off_topic", "style": "older_story", "text": "When I was a child, the ice cream cart came down our street every Friday. I still listen for its little bell in summer."}
+{"meaning": "off_topic", "style": "older_story", "text": "My brother and I used to fish at the old mill pond, before they built that shopping center over it."}
+{"meaning": "off_topic", "style": "older_story", "text": "The first television we owned had a tiny screen and rabbit ears. We all crowded around it on Saturday nights."}
+{"meaning": "off_topic", "style": "older_story", "text": "I remember when the town library was only two rooms, and the librarian knew every child by name."}
+{"meaning": "off_topic", "style": "esl", "text": "Sorry, my child is calling me from kitchen."}
+{"meaning": "off_topic", "style": "esl", "text": "Today rain very much in my city."}
+{"meaning": "off_topic", "style": "esl", "text": "Wait, I hear the doorbell now."}
+{"meaning": "off_topic", "style": "esl", "text": "My television is making strange sound."}
+{"meaning": "off_topic", "style": "roommate", "text": "Hey, did you turn off the stove? I smell something."}
+{"meaning": "off_topic", "style": "roommate", "text": "Honey, the mail came. Can you grab it?"}
+{"meaning": "off_topic", "style": "roommate", "text": "Mom, the game is starting in the living room."}
+{"meaning": "off_topic", "style": "roommate", "text": "One second, I'm answering my kid about dinner."}
+{"meaning": "off_topic", "style": "changes_mind", "text": "I was asking about the trip, but did you hear that thunder?"}
+{"meaning": "off_topic", "style": "changes_mind", "text": "Actually, never mind the dates, I need to find my glasses."}
+{"meaning": "off_topic", "style": "changes_mind", "text": "I thought I heard you say Tuesday, but that's when the plumber comes."}
+{"meaning": "off_topic", "style": "changes_mind", "text": "Let's talk about the offer, wait, my phone is almost dead."}
+{"meaning": "off_topic", "style": "stt_garbled", "text": "hang on the dog is barking at the mailman"}
+{"meaning": "off_topic", "style": "stt_garbled", "text": "sorry what was that the kettle is loud"}
+{"meaning": "off_topic", "style": "stt_garbled", "text": "i just saw my neighbor outside one second"}
+{"meaning": "off_topic", "style": "stt_garbled", "text": "the tv is on can you repeat that"}

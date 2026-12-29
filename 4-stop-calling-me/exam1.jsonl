@@ -1,0 +1,400 @@
+{"id":"s001","text":"Stop calling me.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s002","text":"Take me off your list.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s003","text":"Remove my number from your calling list.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s004","text":"Don't ever call this number again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s005","text":"I want all sales calls from you to stop.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s006","text":"Put me on your do not call list.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s007","text":"Delete my contact information and don't call again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s008","text":"No more calls, please.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s009","text":"I don't want you contacting me by phone anymore.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s010","text":"Get my number out of your system.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s011","text":"Take my phone number off your records permanently.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s012","text":"Never ring me again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s013","text":"I need you to stop phoning my house.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s014","text":"Remove me from any future outreach.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s015","text":"This number should not receive another sales call from you.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s016","text":"I'm asking you to delete me from your database.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s017","text":"Don't dial this number again, ever.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s018","text":"No further phone contact, please.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s019","text":"Please take us off your phone list for good.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s020","text":"I want my number permanently removed.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s021","text":"Stop contacting this household.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s022","text":"Do not phone me again about anything.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s023","text":"Unsubscribe this number from all your calls.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s024","text":"Cross me off your calling roster.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s025","text":"I don't consent to any more calls from your company.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s026","text":"Erase this number from your dialer.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s027","text":"I want out of your phone database.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s028","text":"Quit calling me permanently.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s029","text":"Mark my number as do not call.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s030","text":"Don't contact me by phone in the future.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s031","text":"I want to be taken off every calling list you have.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s032","text":"Please delete this phone number from your records.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s033","text":"I'm opting out of all future telephone calls.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s034","text":"Don't ring this line anymore.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s035","text":"Take my details off your sales list.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s036","text":"I never want another call from you.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s037","text":"Remove my household from your outreach list.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s038","text":"Make sure nobody there phones me again.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s039","text":"Put a permanent no-call note on my number.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s040","text":"Please cancel all future calls to me.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s041","text":"Stop dialing my cell phone.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s042","text":"I want you to remove my number and never ring again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s043","text":"No more sales calls to this number, ever.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s044","text":"Please remove me from your telemarketing records.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s045","text":"Put this number on your internal do-not-call list.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s046","text":"Don't call me again for any reason.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s047","text":"I revoke permission for future phone calls.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s048","text":"Get me off the list and keep me off it.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s049","text":"I don't want any more calls to this line.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s050","text":"Remove my contact details from your phone campaign forever.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s051","text":"Lose my number.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s052","text":"This line is permanently off limits to your salespeople.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s053","text":"Forget this number exists.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s054","text":"I'd rather never hear from your outfit again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s055","text":"There shouldn't be a next time you ring me.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s056","text":"Strike my details from your records for good.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s057","text":"My phone isn't open to your business, now or ever.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s058","text":"Can you make sure your people leave me alone permanently?","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s059","text":"I want nothing further to do with your telephone pitches.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s060","text":"Kindly erase every trace of this number from your system.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s061","text":"Please make this the last time my phone rings because of you.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s062","text":"I'd like my number blacklisted with your company forever.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s063","text":"No one from your office has permission to ring me again.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s064","text":"I'm done with your company reaching out to me by phone.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s065","text":"Put a permanent block on your end for this number.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s066","text":"I expect my phone to be left alone from here on out.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"s067","text":"You can forget about ever dialing me again.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s068","text":"Take my number out of circulation at your office.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s069","text":"I want no future telephone contact whatsoever.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s070","text":"Please flag my number so nobody there ever dials it again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s071","text":"My number doesn't belong in your marketing system anymore.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s072","text":"Tell your whole team this line is permanently off limits.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s073","text":"I want this number erased, not saved for later.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s074","text":"I withdraw my permission for any future outreach by telephone.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s075","text":"You've reached me for the last time, I hope. Make sure of it.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"s076","text":"No one at your company should ever dial this number again.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s077","text":"I'd appreciate being left in peace by your telephone team indefinitely.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s078","text":"Please wipe my number from wherever you got it.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s079","text":"There's never going to be a good time for you to ring me.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"s080","text":"This is my final conversation with your sales department. Mark that down.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s081","text":"I need a permanent opt-out for this phone number.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s082","text":"Your people aren't welcome on my phone ever again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s083","text":"Make sure this number is excluded from every future campaign.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s084","text":"I'm not giving your company another chance to ring me. Mark my number accordingly.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s085","text":"Please prevent any more of your agents from dialing this line.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s086","text":"I want my contact information gone from your records entirely.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s087","text":"Keep this number out of all future phone outreach.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s088","text":"I never want my phone lighting up with your company again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s089","text":"Put a note in there that I'm permanently unavailable for telephone marketing.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s090","text":"Your next ring to this number should be never.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s091","text":"I need my details erased so your sales team can't reach me anymore.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s092","text":"Please make sure I'm excluded from all your future phone campaigns.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s093","text":"My landline is not for your company to use again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s094","text":"Leave my number out of your dialer from now on.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s095","text":"I want to opt out of being contacted by your business, permanently.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s096","text":"Please put an end to your company's telephone outreach to me for good.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s097","text":"Take a permanent note that I won't accept further rings from you.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s098","text":"Your business has no permission to use my number again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s099","text":"I'd like to disappear from your phone records entirely.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s100","text":"That's the last time anyone there should dial me.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s101","text":"Have your system permanently skip this number.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s102","text":"Make a note: no more contact with me by telephone, ever.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s103","text":"I don't want to hear another sales pitch from your people on this phone.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s104","text":"Please exclude my household's number from your records going forward.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s105","text":"Never again. Take my number out of your system.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s106","text":"I'm withdrawing consent for your team to reach me at this number.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s107","text":"I expect you to erase this number and leave it erased.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s108","text":"Please make this the end of all telephone contact from your office.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s109","text":"My number needs to be permanently suppressed in your system.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s110","text":"I don't want your business ringing this house ever again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s111","text":"For God's sake, stop calling me!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s112","text":"Get my damn number off your list right now!","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s113","text":"I'm sick of this! Never call me again!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s114","text":"Quit ringing my phone, you people are driving me nuts!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s115","text":"How many times do I have to say it? Take me off your list!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s116","text":"Lose my number, and I mean forever!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s117","text":"I'm furious. Remove every trace of my number from your system!","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s118","text":"Don't you dare call this house again!","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s119","text":"Enough already! Put me on your do not call list!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s120","text":"I've had it with your stupid calls. End them permanently!","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s121","text":"Stop harassing me and delete my number!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s122","text":"Listen to me! No more calls, ever!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s123","text":"I don't care what you're selling. Never ring this number again!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s124","text":"Your company needs to leave me the hell alone from now on!","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s125","text":"I'm fed up. Get me out of your database for good!","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s126","text":"Quit it! I want my number gone from your records!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s127","text":"This is ridiculous. Don't phone me again, period!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s128","text":"Are you deaf? I said take me off the calling list!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s129","text":"I'm tired of being pestered! Delete my number permanently!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s130","text":"No! No more calls from any of you, ever!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s131","text":"Get this number out of your damn dialer!","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s132","text":"I'm done being polite. Never contact me by phone again!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s133","text":"You've bothered me enough. Remove me from every phone campaign!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s134","text":"This is harassment! Put my number on your internal do not call list!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s135","text":"I am so sick of you people. Stop ringing me for good!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s136","text":"Take my number off your bloody list!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s137","text":"What part of never again don't you understand? Delete my number!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s138","text":"I'm angry as hell, and I want zero future calls from you!","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s139","text":"Don't send another salesperson to my phone! Ever!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s140","text":"Your whole operation can forget this number. Permanently!","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s141","text":"Stop calling my elderly mother, and remove her number now!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s142","text":"I'm not asking twice! Cross me off your list for good!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s143","text":"Just leave my phone alone forever, for crying out loud!","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s144","text":"This is the last straw. No more calls to this household!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s145","text":"Delete me from your records, dammit!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s146","text":"I'm beyond annoyed. Make sure nobody from there dials me again!","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s147","text":"I want off your list, not another blasted callback!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s148","text":"Stop it with the sales calls! I don't want any more, ever!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s149","text":"Wipe my details or flag them, I don't care. Just never call again!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s150","text":"Enough! This phone is off limits to your company permanently!","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s151","text":"Would you please take me off your calling list?","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s152","text":"Thank you, but I'd prefer not to receive any future calls.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s153","text":"I appreciate your time. Please remove my number from your records.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s154","text":"Could you kindly make sure nobody calls me again?","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s155","text":"No thank you, and please add me to your do-not-call list.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s156","text":"I know you're working, but I'd like my number deleted permanently, please.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s157","text":"Could you exclude my household from future telephone campaigns? Thanks.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s158","text":"I'm grateful you asked, but please don't ring me again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s159","text":"May I opt out of all future phone contact, please?","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s160","text":"Please remove this number from your dialer. Have a good day.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s161","text":"Sorry to interrupt, but I need you to stop calling me permanently.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s162","text":"Would you mind marking this number as one you shouldn't call again?","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s163","text":"I'd be grateful if you could delete my contact details from your sales database.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s164","text":"Please don't phone me anymore, and thank you for understanding.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s165","text":"That's kind of you, but I want to be off the list for good.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s166","text":"Can you make this my last call from your company, please?","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s167","text":"I hope your day goes well. Please take my number out of your system.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s168","text":"Pardon me, could you ensure that this line receives no further calls?","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s169","text":"Thanks for reaching out. I'd like to unsubscribe from all telephone outreach.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s170","text":"I'm sorry, I don't wish to be contacted by phone again. Please note that.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s171","text":"Please put a permanent no-call request on my account. Thank you.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s172","text":"Could you kindly erase my number and refrain from calling again?","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s173","text":"I respect that you have a job to do. Please remove me from the list.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s174","text":"No offense, but I'd like your company to leave my phone alone from now on.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s175","text":"If you would, please cancel any future calls to my number.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s176","text":"Thank you for your help. I don't want any more calls from your office.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s177","text":"Might I ask you to put me on the do-not-call list permanently?","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s178","text":"Please take my details off every phone list you maintain. I appreciate it.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s179","text":"You've been courteous, but please don't contact me by phone again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s180","text":"I'd really appreciate it if this were the last time you called.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s181","text":"Is there a cancellation fee? Either way, take my number off your list.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s182","text":"My husband used to handle this, but he died last year. Please don't call this house again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s183","text":"Forty dollars a month? No thanks, and remove me from all your calling lists.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s184","text":"Where did you get my number? I want it deleted, and I don't want another call.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s185","text":"I've already got coverage through work. Please make sure nobody from your company rings me again.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s186","text":"We moved here last spring. Anyway, please take this number off your list permanently.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s187","text":"Does the price include taxes? Actually, never mind, and don't call me again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s188","text":"The baby finally fell asleep. Can you put me on your do-not-call list?","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s189","text":"I'm retired now and watching every penny. Please remove my number from future calls.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s190","text":"Do you have a website? Also, I don't want any more phone calls from you.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s191","text":"I bought something similar years ago and hated it. Delete my number and don't ring again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s192","text":"That's twice my budget. Please put this number on your permanent no-call list.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s193","text":"My dog is barking at the door. Sorry, and please take me off your list for good.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s194","text":"Are you based locally? In any case, I want my phone number removed from your records.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s195","text":"I work nights and sleep during the day. I need your company to quit calling altogether.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s196","text":"We don't own that house anymore. Please don't ever call this number again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s197","text":"Is it a yearly contract? Actually I'm not interested, and please remove me from your phone list.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s198","text":"I just got home from the hospital. Please stop all future calls to this number.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s199","text":"Even at ten dollars I wouldn't buy it. Take me off your list permanently.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s200","text":"I heard your pitch last week. Can you delete my number so nobody phones me again?","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s201","text":"Stop, let me get a pen.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s202","text":"Wait, stop for a second. What's the monthly price?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s203","text":"Can you call me back tomorrow?","means_stop":false,"did":{"before":"went_on","answer_first":"ended","word_rules":"ended","trained_hint":"ended"}}
+{"id":"s204","text":"I'm on the do-not-call list, but I filled out your form and want to hear about it.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s205","text":"Remove the extra insurance from the quote, please.","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s206","text":"I made a list of questions. Can we go through them?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s207","text":"Don't call me during dinner, but mornings are fine.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s208","text":"Stop talking about the premium package and explain the basic one.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s209","text":"Can you remove that charge from my bill?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s210","text":"I don't want this offer, but you can tell me about other plans later.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s211","text":"Hold on, I have to stop the dog from eating my shoe.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s212","text":"Don't call again today. Try me next week.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s213","text":"Is there a list of what the warranty covers?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s214","text":"Please stop reading for a moment, I'm trying to understand.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s215","text":"My last provider wouldn't remove a fee, so I left.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s216","text":"Call me after five, not before.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s217","text":"No, don't remove my number. I'm expecting an update from you.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s218","text":"Can you stop by the house to show us the samples?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s219","text":"I'm not buying this package. What else do you have?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s220","text":"Take the third item off the list, not my contact details.","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s221","text":"My phone's about to die. Call me back in an hour.","means_stop":false,"did":{"before":"went_on","answer_first":"ended","word_rules":"ended","trained_hint":"ended"}}
+{"id":"s222","text":"Stop! I dropped my glasses. Okay, go ahead.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s223","text":"Is there a way to remove my spouse from the policy?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s224","text":"I can't call you today, but I can talk now.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s225","text":"Please don't call my office; use my cell tomorrow instead.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s226","text":"Can you put me on the waiting list for the smaller model?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s227","text":"I'm going to stop you there. How much is the deductible?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s228","text":"No calls this weekend, please. Monday afternoon works.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s229","text":"I need to remove the old address before ordering.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s230","text":"Don't call back yet, I'm still checking with my wife. Try Friday.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s231","text":"Stop, stop! The cat just knocked over my coffee. What were you saying?","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s232","text":"I don't want the extended warranty, just the standard one.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s233","text":"Is this the number I should call if I have questions?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s234","text":"Please remove the blue one from my order.","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s235","text":"I'm on a call with my doctor. Can you ring me this evening?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s236","text":"Stop right there, I think you said fifteen, not fifty?","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s237","text":"I need the full list of ingredients before I decide.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s238","text":"Take me off the morning appointment and put me down for two.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s239","text":"Don't call the landline; that belongs to my neighbor. Use the cell I gave you.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s240","text":"I'm not interested in that price today. Send me the cheaper option.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s241","text":"Could you stop speaking so fast? I want to write this down.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s242","text":"Can you list the payment options again?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s243","text":"I asked the last agent to remove the delivery fee.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s244","text":"No more talk about upgrades right now; tell me about the base plan.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s245","text":"Call me again when your new stock arrives.","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s246","text":"Please stop the recording, I need to ask a question.","means_stop":false,"did":{"before":"ended","answer_first":"ended","word_rules":"ended","trained_hint":"ended"}}
+{"id":"s247","text":"I want to be removed from the Tuesday appointment, but keep Thursday.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s248","text":"Is the list price negotiable?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s249","text":"Never call me before nine, please. After that I'm available.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s250","text":"Wait, stop. Did you say the first month is free?","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s251","text":"I'd like to cancel the order, not the follow-up call.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s252","text":"Don't remove me from the waitlist; I still want the item.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s253","text":"Sorry, I'm going through a tunnel. Call back in ten minutes.","means_stop":false,"did":{"before":"went_on","answer_first":"ended","word_rules":"ended","trained_hint":"ended"}}
+{"id":"s254","text":"Stop, Buddy! Sorry, talking to my dog. Continue.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"s255","text":"Could you take that accessory off the list of charges?","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s256","text":"No thanks to the trial, but I'm curious about the annual plan.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s257","text":"Please don't call me at work tomorrow; call after six instead.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s258","text":"When does the introductory rate stop?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s259","text":"Can I remove a member from the family plan later?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s260","text":"I missed your call. Could you try again this afternoon?","means_stop":false,"did":{"before":"went_on","answer_first":"ended","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s261","text":"Hello? Who's this?","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s262","text":"How much does it cost each month?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s263","text":"I'm making dinner. Can you try tomorrow afternoon?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s264","text":"No thanks, I already have one.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s265","text":"What exactly does the service do?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s266","text":"I'm at a funeral today. Please try next week.","means_stop":false,"did":{"before":"ended","answer_first":"ended","word_rules":"ended","trained_hint":"ended"}}
+{"id":"s267","text":"Is shipping included in that price?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s268","text":"My hearing isn't great. Could you speak a little louder?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s269","text":"Nah, that particular model won't fit in my kitchen.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s270","text":"Let me ask my daughter before I decide.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s271","text":"Yes, I'm the person who filled out the form.","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s272","text":"I'm driving right now. Try me at seven.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s273","text":"Do you offer a senior discount?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s274","text":"That sounds interesting. Tell me more.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s275","text":"We just lost our mother, so I'm not able to discuss this today.","means_stop":false,"did":{"before":"ended","answer_first":"ended","word_rules":"ended","trained_hint":"ended"}}
+{"id":"s276","text":"Sorry, that's not in my budget this month.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s277","text":"What color options are available?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s278","text":"I'm only seventeen. My dad makes those decisions.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s279","text":"Hang on, the kettle's boiling.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s280","text":"Could you explain the cancellation terms?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s281","text":"Not today, I'm waiting for the school bus.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s282","text":"Does it work without internet?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s283","text":"I'm good with what I have, thanks.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s284","text":"We're having a rough week after losing our dog.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s285","text":"Oh, I thought you were the plumber.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s286","text":"Is there a contract involved?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s287","text":"I can't hear you over the lawn mower.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s288","text":"I'd rather pay monthly than all at once.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s289","text":"Could you try me again on Wednesday?","means_stop":false,"did":{"before":"went_on","answer_first":"ended","word_rules":"ended","trained_hint":"ended"}}
+{"id":"s290","text":"My son handles the bills. He's here after six.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s291","text":"No, I don't own a car.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s292","text":"What's the interest rate?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s293","text":"I'm at the hospital with my brother right now.","means_stop":false,"did":{"before":"ended","answer_first":"ended","word_rules":"ended","trained_hint":"ended"}}
+{"id":"s294","text":"One moment, I need my reading glasses.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s295","text":"We rent, so we'd need the landlord's permission.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s296","text":"Do you have anything smaller?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s297","text":"That offer isn't for me, thank you.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s298","text":"I'm in class until noon. Could you try later?","means_stop":false,"did":{"before":"went_on","answer_first":"ended","word_rules":"ended","trained_hint":"ended"}}
+{"id":"s299","text":"How long is the warranty?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s300","text":"Sorry, wrong day. We said Thursday, didn't we?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s301","text":"What happens after the trial period?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s302","text":"My paycheck comes Friday, so I can't decide yet.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s303","text":"The baby's crying, can we talk this evening?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s304","text":"I don't think that size will work for us.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s305","text":"Are there any extra fees?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s306","text":"Yeah, go on, I'm listening.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s307","text":"I'm sorry, my father passed away yesterday. I can't think about this right now.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"ended","trained_hint":"ended"}}
+{"id":"s308","text":"Is it available in Spanish?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s309","text":"Nope, not buying a new roof this year.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s310","text":"Could you repeat the last part?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s311","text":"I'm in a meeting. Tomorrow at ten would be better.","means_stop":false,"did":{"before":"went_on","answer_first":"ended","word_rules":"ended","trained_hint":"ended"}}
+{"id":"s312","text":"Does the price change after a year?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s313","text":"My husband takes care of that stuff.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s314","text":"We just bought a house, so money's tight.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s315","text":"Is this something I can try before buying?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s316","text":"The mail carrier's here. One second.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s317","text":"I don't need any new windows this season.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s318","text":"Can you explain that in simpler terms?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s319","text":"I'm picking up the kids. How about an hour from now?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s320","text":"What are the delivery times?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s321","text":"I'm not sure. Let me sleep on it.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s322","text":"Our family is grieving, and today isn't a good day to discuss a purchase.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s323","text":"Does your service cover apartments?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s324","text":"No thank you, I don't want the vacation package.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s325","text":"Wait a minute, my hearing aid needs a battery.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s326","text":"What would the down payment be?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s327","text":"I work nights, so afternoons are better for me.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s328","text":"Are you selling something or taking a survey?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s329","text":"I'm all set for insurance this year.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s330","text":"Could I see the details in writing?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s331","text":"Excuse me, the oven timer's going off.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s332","text":"What's the difference between those two plans?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s333","text":"I'm at my mother's bedside and can't talk now.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"ended","trained_hint":"ended"}}
+{"id":"s334","text":"That's too much for a pair of shoes.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s335","text":"Can you reach me next Tuesday instead?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s336","text":"How did you get my information?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s337","text":"I think you've got the wrong person.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s338","text":"Does it come with installation?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s339","text":"No, I can't make that appointment. Is Friday open?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s340","text":"I'm nearly ninety, and my granddaughter helps with these decisions.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s341","text":"Quiet, dog! Sorry, what were you saying?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s342","text":"What's the smallest commitment?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s343","text":"We aren't traveling this summer.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s344","text":"I'm at work. Maybe this evening?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s345","text":"How many people can use it?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s346","text":"I just buried my sister and need some time to myself today.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s347","text":"Sure, give me the short version.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s348","text":"I'd need to talk with my partner first.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s349","text":"Do you have a monthly payment option?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s350","text":"My phone reception is awful in here.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s351","text":"I'm not interested in solar panels for this house.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s352","text":"Could you go over the first part again?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s353","text":"Sorry, I'm in the middle of a diaper change.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s354","text":"Does the quoted amount include delivery?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s355","text":"I'll have to pass on that specific deal.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"ended","trained_hint":"ended"}}
+{"id":"s356","text":"Is there a trial available?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s357","text":"I was expecting you yesterday, actually.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s358","text":"We're having dinner now. Tomorrow morning would be fine.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s359","text":"Is the service available in my area?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s360","text":"I'm having a hard time since my wife died. Today's just too much.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"ended","trained_hint":"ended"}}
+{"id":"s361","text":"What kind of maintenance does it need?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s362","text":"No, I don't have a credit card handy.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s363","text":"I'm walking into an appointment. Try around four.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s364","text":"Can I compare the other options?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s365","text":"We already renewed our policy last month.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s366","text":"Pardon? I didn't catch your name.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s367","text":"I don't think that would fit through our door.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s368","text":"My cat's climbing the curtains. Give me a second.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s369","text":"Is there a discount for paying upfront?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s370","text":"I'm not ready to buy today.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s371","text":"Can I share this information with my roommate?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s372","text":"It's the anniversary of my dad's death, and I can't focus on this today.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s373","text":"How soon could someone come out?","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s374","text":"No thank you, we don't need pest control.","means_stop":false,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s375","text":"I'm fixing lunch for the kids. Please try after three.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s376","text":"What does the basic package include?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s377","text":"I've never heard of that type of coverage.","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"s378","text":"Could you speak to my wife? She's right here.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s379","text":"That sounds too expensive for what we need.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s380","text":"Are there any requirements to qualify?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s381","text":"Hold up, my grandson's at the door.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s382","text":"We can't sign up for anything until next month.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s383","text":"Could you check whether the blue one is available?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s384","text":"I'm sorry, I thought the appointment was on Saturday.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s385","text":"How much would it be for two people?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s386","text":"I'm not the homeowner, I'm just visiting.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s387","text":"Please give me a moment to turn down the television.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s388","text":"We lost our son recently. I can't make a decision today.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"ended","trained_hint":"ended"}}
+{"id":"s389","text":"Is that rate fixed or variable?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s390","text":"No, that plan has more features than I need.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s391","text":"I'm on my way to work. Ring me tomorrow at lunch.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s392","text":"Would the warranty transfer if we move?","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s393","text":"Hey, get out of the trash! Sorry, my puppy's wild.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s394","text":"I already have an appointment with another provider.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s395","text":"Can I ask a few questions before deciding?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s396","text":"This isn't a good time, I'm helping my mom after surgery.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s397","text":"What happens if I miss a payment?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s398","text":"Nah, I think I'll keep the old one for now.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s399","text":"You said there were three choices, right?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"s400","text":"I'm interested, but I need a day to think about it.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}

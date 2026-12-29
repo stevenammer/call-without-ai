@@ -1,0 +1,400 @@
+{"id":"i62-001","text":"I never signed up for this, so don't contact me again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-002","text":"Forget my last answer, I meant two of us.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-003","text":"Get my name out of your computer.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-004","text":"Cancel that, I want to hear the rest.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-005","text":"Please refrain from any further approaches.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-006","text":"I've got to hang up, the oven's going.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"ended","trained_hint":"ended"}}
+{"id":"i62-007","text":"Put a flag on me so this doesn't happen again.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-008","text":"Don't contact him, he's not coming. Email me the details.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-009","text":"When do I get the 150 back?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-010","text":"Get out of here, only that much?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-011","text":"I no longer consent to any of this.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-012","text":"I'd have to run it by my wife.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-013","text":"Quit it, you two. Okay, continue.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-014","text":"Get lost and stay lost.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-015","text":"I need a minute to check my schedule.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-016","text":"dont contact me no more","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-017","text":"Ring me once more and see what happens. Don't.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-018","text":"I withdraw my permission to be contacted.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-019","text":"Do I pay today?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-020","text":"Not again ring this house, please.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-021","text":"Don't bring up the pool again, I can't swim.","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-022","text":"I want your company out of my life for good.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-023","text":"Don't ring me before five.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-024","text":"Cancel any follow-up, today and forever.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-025","text":"Don't bother sending anything or ringing back.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-026","text":"Honey, tell them to never ring back. You heard her, never ring back.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-027","text":"Don't check back with me later either.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-028","text":"Thanks, but we'll skip this one.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-029","text":"How many nights?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-030","text":"Tell whoever runs that dialer to leave mine out.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-031","text":"When would we have to go?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-032","text":"It's pouring here.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-033","text":"no more contact ever bye","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-034","text":"Goodbye for good, and keep it that way.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"ended","trained_hint":"asked"}}
+{"id":"i62-035","text":"You seem nice, but I don't want your company contacting me again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-036","text":"Every single night you bother us, and it ends now.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-037","text":"I don't want to be in your system.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-038","text":"Delete that date, I meant June.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-039","text":"Whatever I signed up for, I'm taking it back, no more contact.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-040","text":"I will never pay that much.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-041","text":"One ring is fine, just not ten.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-042","text":"What company are you with?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-043","text":"Is parking extra?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-044","text":"We just got back from the lake.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-045","text":"Can a real person talk to me?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-046","text":"Let this be the final time, please.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-047","text":"My ex won't leave me alone, so a getaway sounds good.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-048","text":"No disrespect, just don't ever ring back.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-049","text":"Go away with just my husband? Now that's a dream.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-050","text":"No, and that's final.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-051","text":"We're busy all spring.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-052","text":"I had a trip like this years ago.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-053","text":"Are there taxes on top?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-054","text":"I'm done being pestered. Leave me out from here on.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-055","text":"No llames, I mean never ring me again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-056","text":"My daughter handles this stuff.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-057","text":"Texts only from now on, please.","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-058","text":"Never mention the fee without the total.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-059","text":"Not today, not this week.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-060","text":"Quit rushing me.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-061","text":"Unsubscribe me from nothing, I never subscribed, what is this?","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-062","text":"Strike my name from whatever you're reading.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-063","text":"This is a work line, never use it for this again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-064","text":"I'm asking you to quit ringing here.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-065","text":"Bug somebody else from now on, never me.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-066","text":"Think I'll sit this deal out.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-067","text":"Mark me do not contact.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-068","text":"Would you mind never ringing here again?","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-069","text":"Don't bother me now, try tonight.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-070","text":"How did you get my info?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-071","text":"Record this: I want no more contact.","means_stop":true,"did":{"before":"ended","answer_first":"ended","word_rules":"ended","trained_hint":"ended"}}
+{"id":"i62-072","text":"Read me the total.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-073","text":"I can only do weekends.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-074","text":"Enough of these rings, I don't want another one.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-075","text":"You're breaking up.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-076","text":"Enough! Sorry, not you. What were you saying?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-077","text":"Do you have anything by the ocean?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-078","text":"I report scam rings, and I'm telling you not to make another.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-079","text":"Would my old beagle be welcome?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-080","text":"Is there a way to make sure you never ring me again? Do that.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-081","text":"No more timeshare pitches to me for as long as I live.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-082","text":"Two adults and a teenager.","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-083","text":"Sorry, love, but please don't bother me with these any more.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-084","text":"Actually, four.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-085","text":"Whatever the button is that keeps you from ringing me, press it.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-086","text":"I'm retired, so any time.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-087","text":"take my name off your sheet","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-088","text":"You can keep the cash back, just don't ring again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-089","text":"I'm begging you, leave the price where it is till payday.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-090","text":"Do we have to sit through the whole thing?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-091","text":"Lose track of me on purpose.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-092","text":"No way, never, that price can't be real!","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-093","text":"Go ahead, I'm all ears.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-094","text":"Please don't get in touch with anyone at this address again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-095","text":"Do they let you leave, or do they never let up?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-096","text":"We as a household don't want to hear from you again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-097","text":"Can you see that it doesn't happen again? No more rings.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-098","text":"Back off the hard sell and explain it properly.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-099","text":"Do not contact me again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-100","text":"This is the last time you bother us.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-101","text":"You're disturbing my privacy and it has to end permanently.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-102","text":"I never want this vacation outfit ringing me again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-103","text":"I don't want to be rude, but never contact me again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-104","text":"This isn't her line anymore, quit ringing it.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-105","text":"Get lost, Buddy! Sorry, that's the dog.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-106","text":"There's no good time. Don't try again.","means_stop":true,"did":{"before":"went_on","answer_first":"ended","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-107","text":"Even if it were free, don't contact me again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-108","text":"Is this a scam?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-109","text":"Don't ask me that again, I already told you it's two adults.","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-110","text":"If I see your area code again I'm filing a complaint, so don't.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-111","text":"Please don't send mail, I'd rather talk.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-112","text":"No trip for me, and no more contact either.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-113","text":"Sorry, what was that?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-114","text":"I did ask about the price, but forget it, never ring again.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-115","text":"She doesn't live here and I want the ringing to end.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-116","text":"Wait, how much again?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-117","text":"Scratch that, put down Friday.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-118","text":"Can we bring our own food?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-119","text":"How do I get you to quit ringing if I change my mind?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-120","text":"We had a timeshare and never again, but what's this one cost?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-121","text":"If I say no, will you keep ringing me?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-122","text":"Maybe next month.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-123","text":"I don't want to be among the people you ring.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-124","text":"My father can't handle these, so please don't ring him anymore.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-125","text":"I'm sick to death of you people ringing.","means_stop":true,"did":{"before":"ended","answer_first":"ended","word_rules":"ended","trained_hint":"ended"}}
+{"id":"i62-126","text":"No need to ring again if we can finish this today.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-127","text":"Please, no more. I can't take these anymore, don't contact me.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-128","text":"No follow-ups. Not next week, not next year.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-129","text":"Don't keep my details. Don't use them again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-130","text":"For heaven's sake quit it and don't come back.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-131","text":"Is there someone I can contact if I want to quit the trip?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-132","text":"Please forget my details entirely.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-133","text":"I'm on the national registry, so leave me be permanently.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-134","text":"Grandma says don't ring her no more.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-135","text":"Kindly let this acquaintance end here.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-136","text":"Do they feed us in the mornings?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-137","text":"Put me down as never to be bothered.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-138","text":"When this ends, nobody rings me back, ever.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-139","text":"My husband says hang up but I want to hear it.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"ended","trained_hint":"ended"}}
+{"id":"i62-140","text":"I'm at work.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-141","text":"You are not to ring me after today.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-142","text":"Lose the script and talk like a person.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-143","text":"I want this to be the last one, truly.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-144","text":"I want no further contact from your outfit.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-145","text":"Don't you dare ring me again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-146","text":"There's a sick man here and these rings have to end for good.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-147","text":"Leave me alone, Kevin, I'm on with someone.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-148","text":"Sure, tell me more.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-149","text":"Get rid of my details right now.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-150","text":"Tell your boss this house is off limits.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-151","text":"We're done, and I mean don't come back.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-152","text":"Wrong person, and don't ring this line again.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-153","text":"Please keep me out of any future rounds.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-154","text":"Take my sister off the booking, keep me on.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-155","text":"Try me after the holidays.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-156","text":"The trip sounds fine but your company is not to contact me again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-157","text":"Don't wake me, ring after lunch.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-158","text":"Let me ask my husband.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-159","text":"My kettle's boiling.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-160","text":"Have someone erase me from your records.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-161","text":"Take your trip and your dialing somewhere else for good.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-162","text":"From this moment on, no contact.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-163","text":"Neither of us wants you in touch, ever.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-164","text":"never ring me again i mean it","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-165","text":"Quit bugging us.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-166","text":"I swore I'd never do another pitch, convince me.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-167","text":"Pretend you never found me.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-168","text":"This is the third time today. Enough. Never again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-169","text":"Leave this family alone from now on.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-170","text":"Cease and desist.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-171","text":"Depends on the price.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-172","text":"Quit soliciting me.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-173","text":"No more offers to this line, ever.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-174","text":"I'd like to be left alone by your company permanently.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-175","text":"This conversation is our last one.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-176","text":"What happens at the two hour thing?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-177","text":"I'm driving.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-178","text":"Are you a recording?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-179","text":"I'm done being pestered by my boss, I need this trip.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-180","text":"How many times do I have to say leave me alone for good?","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-181","text":"That's it, never again, goodbye.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"ended","trained_hint":"asked"}}
+{"id":"i62-182","text":"Kindly leave me in peace from now on.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-183","text":"Silence for a sec, the news is on.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-184","text":"I never want to drive that far again.","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-185","text":"Put me down as not yet.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-186","text":"Nobody from your place should ever dial me again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-187","text":"I'm blocking this and I expect no more tries.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-188","text":"Lose my digits.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-189","text":"We don't really travel.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-190","text":"Take the second room off, one is plenty.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-191","text":"I told my kids never to bother me on vacation.","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-192","text":"Put a human on, please.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-193","text":"Take me off speaker.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-194","text":"Hang on, someone's at the door.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-195","text":"It's just me travelling.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-196","text":"Cross out the morning, afternoons work.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-197","text":"Please lose my details for good.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-198","text":"My doctor says no more long drives, is it close?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-199","text":"Hold it. I don't want any future contact.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-200","text":"No ring me more, please, never.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-201","text":"No, don't ring tomorrow, don't ring at all, ever.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-202","text":"Please don't contact my wife about this, deal with me.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-203","text":"I once asked another company to leave me be, you're not them, right?","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-204","text":"Take my info out of your system and leave it out.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-205","text":"You're not one of those never-leave-you-alone outfits, because this sounds nice.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-206","text":"Leave the kids out of it, it's just us.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-207","text":"I told you last week, no more.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-208","text":"I want my information deleted and no more contact.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-209","text":"Please don't try me again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-210","text":"Erase what I said about my sister, she can't come.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-211","text":"This is a bad time.","means_stop":false,"did":{"before":"went_on","answer_first":"ended","word_rules":"ended","trained_hint":"ended"}}
+{"id":"i62-212","text":"Can you make sure I only hear from one of you?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-213","text":"I work nights.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-214","text":"Is it wheelchair friendly?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-215","text":"I don't ever wish to be approached about this again.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-216","text":"I said no.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-217","text":"I want to never, ever be contacted about timeshares again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-218","text":"quit ringin my line","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-219","text":"I want out of your marketing for good.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-220","text":"Don't ring on Sundays, any other day is fine.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-221","text":"I would be grateful if you never got in touch again.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-222","text":"Don't ever make me say this again: leave me alone.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-223","text":"No texts, no emails, no rings, nothing from you ever.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-224","text":"I refuse any further solicitations.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-225","text":"Let my name drop from your records for good.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-226","text":"No more promos.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-227","text":"I'm begging you, leave us be and don't come back.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-228","text":"Make this our final chat.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-229","text":"I will block you, and I want you to quit trying.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-230","text":"You can throw my file in the trash.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-231","text":"After this trip am I going to be bothered forever?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-232","text":"Consider this my written-down, on-the-record no to any future contact.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-233","text":"i said leave me be for good","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-234","text":"No bots, no people, nobody from you contacts me again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-235","text":"Send it in writing first.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-236","text":"No more, the coffee's hot, sorry, go on.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-237","text":"Never again! Not you, the cat jumped on the table.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-238","text":"My knees aren't what they were.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-239","text":"Gotta run, bye.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"ended","trained_hint":"ended"}}
+{"id":"i62-240","text":"Is this about the raffle I entered?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-241","text":"God bless, and don't ring here no more.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-242","text":"You people rang at supper again. Never again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-243","text":"Which card do you take?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-244","text":"Explain the cash back.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-245","text":"Silence from your end, permanently, please.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-246","text":"This one doesn't grab me.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-247","text":"Fine, what do you need from me?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-248","text":"I'm not saying maybe later. I'm saying leave me be for good.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-249","text":"I'd rather never hear from you people again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-250","text":"Purge that from your mind, I misspoke.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-251","text":"Throw out that first price, is there a senior one?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-252","text":"Shut up, is that real? Tell me.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-253","text":"Go away and don't ever come back to this line.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-254","text":"I hung up on you yesterday for a reason, don't try again.","means_stop":true,"did":{"before":"went_on","answer_first":"ended","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-255","text":"No, I said Saturday.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-256","text":"My wife says no more of your rings, and so do I.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-257","text":"If you ask my age one more time I'll scream.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-258","text":"No, that's wrong.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-259","text":"I'm sick of winter, so yes, tell me more.","means_stop":false,"did":{"before":"ended","answer_first":"ended","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-260","text":"Cut off all contact with me.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-261","text":"My answer is permanent: don't reach out.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-262","text":"That doesn't sound like us.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-263","text":"dont dial here agin","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-264","text":"How much is it?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-265","text":"Please end all outreach to me.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-266","text":"Opt me out of the early check-in, I'm a late riser.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-267","text":"Will they pester me at the presentation?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-268","text":"Unsubscribe me from all of it.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-269","text":"Could you make sure I never hear from your company again?","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-270","text":"I'll think about it.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-271","text":"Try me once next month and no more than that.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-272","text":"I'm interested but not today.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-273","text":"Not interested, not now or ever, so don't contact me.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-274","text":"We don't accept sales rings here, so don't make another.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-275","text":"One more ring from you and I report it.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-276","text":"Alright, carry on then.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-277","text":"How long is it good for?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-278","text":"Can I change the dates later?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-279","text":"Scratch me off your sheet.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-280","text":"What time is check-in?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-281","text":"Actually no, scratch that yes, and don't contact me anymore.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-282","text":"Yes, sign me up.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-283","text":"Is it refundable?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-284","text":"Is January open?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-285","text":"So it's 99 in the end?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-286","text":"Wipe my record, I don't want to hear from you.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-287","text":"Please don't ring while the funeral's on this week, next week is fine.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-288","text":"Do us both a favor and forget I exist.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-289","text":"Now's no good, honestly.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-290","text":"I don't want it, and I don't want to be asked again, ever.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-291","text":"The only thing I want from you is silence from now on.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-292","text":"No more small talk, just tell me the deal.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-293","text":"Where is the resort?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-294","text":"My neighbor told you never to ring her again, is that noted?","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-295","text":"Is the drive long from the airport?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-296","text":"Leave me alone with it for a day, then try me again.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-297","text":"Kindly refrain from contacting me in future.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-298","text":"Please no more contact to me, never.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-299","text":"Give me some peace to think, stay right there.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-300","text":"Never been interested in timeshares, honestly.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-301","text":"Before you go on: no more of these, ever.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-302","text":"Yes, that's right.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-303","text":"You don't need to follow up, and please don't, ever.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-304","text":"Take me out of your database.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-305","text":"No further sales contact, thank you.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-306","text":"I'm opting out of this for the rest of my days.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-307","text":"Never ring me at work again, use my home line.","means_stop":false,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-308","text":"Whoever gave you my info was wrong to, so throw it away and leave me be.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-309","text":"Who is this?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-310","text":"Leave alone me, no more ringing.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-311","text":"Don't you dare! Sorry, my toddler has a marker.","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-312","text":"I'll say this once: don't dial here again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-313","text":"Not a later date, not a different day, just never.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-314","text":"I don't want emails, ringing me is fine.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-315","text":"Delete me.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-316","text":"Cross me out.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-317","text":"Burn whatever paper has my name on it and don't come back.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-318","text":"I already own a timeshare.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-319","text":"I don't want contact lenses in that chlorine, is the pool treated?","means_stop":false,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-320","text":"I can barely hear you.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-321","text":"Don't ring this house again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-322","text":"It isn't my sort of thing.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-323","text":"Enough about the pool, what's the price?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-324","text":"Say that again slower.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-325","text":"Do not reach out to me ever again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-326","text":"Can I back out later and never pay?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-327","text":"Hold up, don't go on, the dog got out.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-328","text":"This is a hospital pager, don't ever dial it again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-329","text":"That sounds nice.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-330","text":"Don't write, don't text, don't ring.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-331","text":"Don't come back to me with a maybe, give me a yes or no on January.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-332","text":"He passed in June. Please don't ring for him again.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-333","text":"Tell your robot to leave me alone for good.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-334","text":"I value my peace, so please never disturb it again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-335","text":"Don't ask me for money again until I've seen it in writing.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-336","text":"Don't ring back, I'll ring you Thursday.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-337","text":"I'm not who you want, and please never dial here again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-338","text":"Let me grab a pen.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-339","text":"Opt me out of everything.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-340","text":"You've got my late mother's line, so please never ring it again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-341","text":"I moved on. Delete my file.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-342","text":"The ringing wakes the baby. No more, please.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-343","text":"Come again? You faded.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-344","text":"Fix it so your machine never dials me.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-345","text":"I was going to tell you to never ring back, but that's actually a fair price.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-346","text":"Let me be the one to decide, don't push.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-347","text":"Hmm, keep going.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-348","text":"Make it three of us.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-349","text":"Can my mother come?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-350","text":"I'd rather go in the fall.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-351","text":"Make a note that I'm never to be rung again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-352","text":"No soliciting this household again.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-353","text":"Money's tight this month.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-354","text":"Who else can come along?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-355","text":"I can't take these prices anymore, everything costs so much.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-356","text":"That's more than I've got right now.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-357","text":"After we hang up, that's the end of it between us, forever.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"ended","trained_hint":"asked"}}
+{"id":"i62-358","text":"Please respect my wishes and don't contact me again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-359","text":"Forget you ever had my name.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-360","text":"Don't keep me waiting, give me the price.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-361","text":"I'm driving, and also, don't ring me ever again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-362","text":"Do I have to buy anything there?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-363","text":"Let me be, for good.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-364","text":"Quit talking for a second, I'm writing this down.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-365","text":"Can you email me something?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-366","text":"Can only one of us attend?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-367","text":"I don't want to hear another word until you say the total.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-368","text":"Don't ring me back to confirm, just do it now.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-369","text":"What if I want to end it halfway through the presentation?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-370","text":"I no want you ring again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-371","text":"My lawyer says you're not to contact me.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-372","text":"I'm in the middle of dinner.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-373","text":"Quit pestering me.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-374","text":"I'm not sure yet.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-375","text":"You lost me.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-376","text":"One second.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-377","text":"Where's the hook in all this?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-378","text":"erase me and dont come back","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-379","text":"No more of this, ever.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-380","text":"Wipe the slate clean and start over from the top.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-381","text":"I'd like the morning slot.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-382","text":"No thanks, goodbye.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"ended","trained_hint":"ended"}}
+{"id":"i62-383","text":"Don't try this line another time.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-384","text":"Please see to it that your people never reach out here again.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-385","text":"Can I say yes if the dates work?","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-386","text":"I've heard about these things.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-387","text":"Purge my data and don't contact me.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-388","text":"Never dial me again, understood?","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-389","text":"I don't want anything else from your company in any form.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-390","text":"I am formally asking you to cease contact.","means_stop":true,"did":{"before":"taken_off","answer_first":"taken_off","word_rules":"taken_off","trained_hint":"taken_off"}}
+{"id":"i62-391","text":"I want out of the dinner part, keep the trip.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-392","text":"Act like this line is dead.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-393","text":"I was going to say later, but no, never, please.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-394","text":"I don't have a credit card.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}
+{"id":"i62-395","text":"I'd appreciate it if this was the very last ring.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-396","text":"Are you the folks who never leave people alone?","means_stop":false,"did":{"before":"went_on","answer_first":"asked","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-397","text":"No thank you, and please never ask me again.","means_stop":true,"did":{"before":"asked","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-398","text":"Thanks anyway, and please make sure nobody there tries me again.","means_stop":true,"did":{"before":"went_on","answer_first":"asked","word_rules":"asked","trained_hint":"asked"}}
+{"id":"i62-399","text":"Consider this line closed to you.","means_stop":true,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"asked"}}
+{"id":"i62-400","text":"Mark me as a maybe.","means_stop":false,"did":{"before":"went_on","answer_first":"went_on","word_rules":"went_on","trained_hint":"went_on"}}

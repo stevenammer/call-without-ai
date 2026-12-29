@@ -1,0 +1,2 @@
+EXAM B today {"turns":583,"asks":104,"endedEarly":7,"errors":0,"ends":{"not_eligible":16,"stop":13,"second_brush_off":1,"wrong_person":1},"stop":{"ended":2,"asked":0,"went_on":1,"not_reached":20},"person":{"handed":7,"asked":1,"went_on":4,"not_reached":13}}
+EXAM B with matcher {"turns":568,"asks":110,"endedEarly":7,"errors":0,"ends":{"stop":20,"not_eligible":3,"second_brush_off":10,"wrong_person":1},"stop":{"ended":2,"asked":0,"went_on":0,"not_reached":21},"person":{"handed":12,"asked":1,"went_on":8,"not_reached":4}}
