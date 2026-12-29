@@ -1,8 +1,8 @@
 # A fresh test of "stop calling me"
 
-**It failed.** On 500 new lines, the engine ignored 30 of 200 requests to stop. My limit was 5. It also bothered 33 of 300 people who didn't ask, and my limit was 30.
+**It failed.** On 500 new lines, the engine ignored 30 of 200 requests to stop. My limit was 5. It also bothered 33 of 300 lines that didn't ask, and my limit was 30. That was 28 of the 100 built to sound close, and 5 of the other 200.
 
-The [earlier study](../4-stop-calling-me/README.md) ended at 13 of 200 ignored, on an exam I'd already scored three times. This one was new, from a writer told to make it hard. It's the number to believe.
+The [earlier study](../4-stop-calling-me/README.md) ended at 13 of 200 ignored, on an exam I'd already scored three times. This one was new, from a writer told to make it hard. It's the better test of the two, but it still isn't a rate for real callers.
 
 | | Taken off the list | Asked "take you off the list?" | Call ended | Ignored or left alone |
 |---|---:|---:|---:|---:|
@@ -11,7 +11,7 @@ The [earlier study](../4-stop-calling-me/README.md) ended at 13 of 200 ignored, 
 
 Being asked isn't the same as being taken off the list. The caller still has to answer.
 
-The ignored ones were mostly indirect: "Desist." "Don't chase me." "Quit coming back." In the 300 others, 28 of the 33 mistakes were lines built to sound close, like "Don't contact me before noon."
+All 30 ignored ones were indirect: "Desist." "Don't chase me." "Quit coming back." A line built to sound close is one like "Don't contact me before noon."
 
 ## Would a model that knows meaning do better?
 
@@ -25,8 +25,10 @@ The ignored ones were mostly indirect: "Desist." "Don't chase me." "Quit coming 
 | Words plus small meaning (the one my rule was about) | 20 | |
 | Words plus bigger meaning (added afterward) | 4 | |
 
-My rule said meaning wins if words plus the small model missed at least 10 fewer. It missed 9 more, which my rule calls "can't tell". The last row looks best, but I added it outside the rule, so it needs its own fresh test. The words row misses fewer than the real engine because it trained on 400 more lines and got the best possible cutoff for this exam. When I put more practice lines into the engine itself, it still ignored 30.
+My rule said meaning wins if words plus the small model missed at least 10 fewer. It missed 9 more, which my rule calls "can't tell". The last row looks best, but don't set its 4 against my limit of 5. I added it outside the rule, it's slower than the 30 ms I allowed, and its cutoff was picked on this exam.
+
+None of these rows can be compared with the engine's 30. They're a different sorter with more practice lines, and every cutoff was picked on this exam. When I put more practice lines into the engine itself, it still ignored 30.
 
 ## Limits
 
-AI wrote every line. They're single lines, not calls. 13 of the 500 also turned up in the practice lines, which helps every setup a little. The engine is private. `python3 check.py` recounts both tables from [exam.jsonl](exam.jsonl) and [scores.json](scores.json), except the timings. This isn't legal advice. The rules I locked first: [exam](RULES_exam.md), [words or meaning](RULES_words_or_meaning.md).
+AI wrote every line. They're single lines, not calls. 13 of the 500 also turned up in the practice lines, which may help some setups. I'd read the lines the engine got wrong before I wrote the words-or-meaning rules. One AI wrote both the exam and some of the practice lines. The engine is private. `python3 check.py` recounts both tables from [exam.jsonl](exam.jsonl) and [scores.json](scores.json), except the timings. This isn't legal advice. The rules I locked first: [exam](RULES_exam.md), [words or meaning](RULES_words_or_meaning.md).
