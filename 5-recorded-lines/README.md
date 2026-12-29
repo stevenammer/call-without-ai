@@ -1,5 +1,23 @@
 # Recorded lines
 
+**In whole calls, recorded lines were ready in well under a second every time, once every greeting was recorded.** The callers were made up and typed, and nobody has judged how the joins sound.
+
+| Run on one cheap laptop | Replies | Ready within 600 ms | Middle | Slowest |
+|---|---:|---:|---:|---:|
+| Recorded, first five calls | 41 | 40 | 131 ms | 8.8 s |
+| Made live, same five calls | 41 | 24 | 71 ms | 15.8 s |
+| Recorded, eight other calls | 71 | 71 | 168 ms | 0.5 s |
+
+- **The first run failed my rule.** I'd said no reply could take over 3 seconds. The opening line took 8.8, because I had recorded the greetings for a seller with a different name.
+- **The retest passed**, on eight calls that version hasn't played, with the greetings recorded and three talking mistakes fixed. The rules for it were written before it ran.
+- **Why live has a lower middle:** it saves each line after making it once, so repeats are quick. The wait lands on every new line instead.
+- **What this leaves out:** hearing the caller, a real phone line, and more than one caller at a time. One AI wrote all 13 callers.
+- **Not blind the first time.** My script had a fault, so I'd already seen timings from a spoiled run before the first scored one. The pass marks didn't change.
+
+Rules: [RULES-WHOLE-CALLS.md](RULES-WHOLE-CALLS.md). Data: [whole-calls.jsonl](whole-calls.jsonl).
+
+## The joining step by itself
+
 Joining recorded sentences took 0.2 to 0.7 milliseconds for every line these calls used. The slowest of all 79 lines timed, one no call used, took 11. Making and checking the whole reply took a middle value of about 3,065 ms and about 5,061 ms at the 95th percentile.
 
 | Measure | Result |

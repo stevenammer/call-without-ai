@@ -8,3 +8,10 @@ print('records',len(r),'used',len(used),'replies',len(v),'whole median',statisti
 assert (len(r),len(used),len(v))==(79,28,217)
 assert round(statistics.median(v))==3065 and round(v[min(len(v)-1,int(.95*len(v)))])==5061
 assert min(j)>=0 and max(j)<1.5
+
+w=[json.loads(x) for x in (Path(__file__).resolve().parent/'whole-calls.jsonl').read_text().splitlines() if x.strip()]
+for name,want in (('recorded, first five calls',(41,40,131,8841)),('made live, same five calls',(41,24,71,15772)),('recorded, eight other calls',(71,71,168,488))):
+    t=[x['ms'] for x in w if x['run']==name]
+    got=(len(t),sum(x<=600 for x in t),round(statistics.median(t)),max(t))
+    print(name,got); assert got==want
+assert all(x['heard_to_the_end'] for x in w)

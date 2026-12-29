@@ -1,0 +1,153 @@
+{"run": "recorded, first five calls", "call": 0, "reply": 0, "ms": 8841, "sound_from": "live", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 0, "reply": 1, "ms": 159, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 0, "reply": 2, "ms": 149, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 0, "reply": 3, "ms": 167, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 0, "reply": 4, "ms": 160, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 0, "reply": 5, "ms": 175, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 0, "reply": 6, "ms": 143, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 0, "reply": 7, "ms": 142, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 0, "reply": 8, "ms": 108, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 0, "reply": 9, "ms": 153, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 0, "reply": 10, "ms": 143, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 0, "reply": 11, "ms": 147, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 1, "reply": 0, "ms": 134, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 1, "reply": 1, "ms": 131, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 1, "reply": 2, "ms": 103, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 1, "reply": 3, "ms": 105, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 2, "reply": 0, "ms": 125, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 2, "reply": 1, "ms": 122, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 2, "reply": 2, "ms": 181, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 2, "reply": 3, "ms": 118, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 2, "reply": 4, "ms": 106, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 2, "reply": 5, "ms": 116, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 2, "reply": 6, "ms": 100, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 2, "reply": 7, "ms": 164, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 2, "reply": 8, "ms": 106, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 2, "reply": 9, "ms": 144, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 2, "reply": 10, "ms": 136, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 2, "reply": 11, "ms": 118, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 3, "reply": 0, "ms": 150, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 3, "reply": 1, "ms": 138, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 3, "reply": 2, "ms": 190, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 3, "reply": 3, "ms": 128, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 3, "reply": 4, "ms": 158, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 3, "reply": 5, "ms": 131, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 3, "reply": 6, "ms": 115, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 3, "reply": 7, "ms": 105, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 3, "reply": 8, "ms": 115, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 4, "reply": 0, "ms": 128, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 4, "reply": 1, "ms": 120, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 4, "reply": 2, "ms": 131, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, first five calls", "call": 4, "reply": 3, "ms": 102, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 0, "reply": 0, "ms": 8706, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 0, "reply": 1, "ms": 5208, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 0, "reply": 2, "ms": 5745, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 0, "reply": 3, "ms": 7183, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 0, "reply": 4, "ms": 5975, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 0, "reply": 5, "ms": 8263, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 0, "reply": 6, "ms": 8952, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 0, "reply": 7, "ms": 10272, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 0, "reply": 8, "ms": 63, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 0, "reply": 9, "ms": 10328, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 0, "reply": 10, "ms": 71, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 0, "reply": 11, "ms": 10229, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 1, "reply": 0, "ms": 71, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 1, "reply": 1, "ms": 50, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 1, "reply": 2, "ms": 52, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 1, "reply": 3, "ms": 56, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 2, "reply": 0, "ms": 67, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 2, "reply": 1, "ms": 65, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 2, "reply": 2, "ms": 13755, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 2, "reply": 3, "ms": 88, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 2, "reply": 4, "ms": 63, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 2, "reply": 5, "ms": 57, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 2, "reply": 6, "ms": 57, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 2, "reply": 7, "ms": 11569, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 2, "reply": 8, "ms": 70, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 2, "reply": 9, "ms": 12327, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 2, "reply": 10, "ms": 9464, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 2, "reply": 11, "ms": 59, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 3, "reply": 0, "ms": 74, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 3, "reply": 1, "ms": 53, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 3, "reply": 2, "ms": 15772, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 3, "reply": 3, "ms": 96, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 3, "reply": 4, "ms": 12118, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 3, "reply": 5, "ms": 11488, "sound_from": "live", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 3, "reply": 6, "ms": 61, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 3, "reply": 7, "ms": 61, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 3, "reply": 8, "ms": 52, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 4, "reply": 0, "ms": 67, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 4, "reply": 1, "ms": 68, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 4, "reply": 2, "ms": 54, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "made live, same five calls", "call": 4, "reply": 3, "ms": 47, "sound_from": "cache", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 0, "reply": 0, "ms": 488, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 0, "reply": 1, "ms": 209, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 0, "reply": 2, "ms": 190, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 0, "reply": 3, "ms": 214, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 0, "reply": 4, "ms": 187, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 0, "reply": 5, "ms": 193, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 1, "reply": 0, "ms": 178, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 1, "reply": 1, "ms": 174, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 1, "reply": 2, "ms": 180, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 1, "reply": 3, "ms": 186, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 1, "reply": 4, "ms": 182, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 1, "reply": 5, "ms": 171, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 1, "reply": 6, "ms": 171, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 1, "reply": 7, "ms": 151, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 1, "reply": 8, "ms": 137, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 1, "reply": 9, "ms": 205, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 1, "reply": 10, "ms": 174, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 1, "reply": 11, "ms": 181, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 2, "reply": 0, "ms": 167, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 2, "reply": 1, "ms": 173, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 2, "reply": 2, "ms": 189, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 2, "reply": 3, "ms": 172, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 2, "reply": 4, "ms": 180, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 2, "reply": 5, "ms": 168, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 3, "reply": 0, "ms": 181, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 3, "reply": 1, "ms": 146, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 3, "reply": 2, "ms": 163, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 3, "reply": 3, "ms": 145, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 3, "reply": 4, "ms": 228, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 3, "reply": 5, "ms": 226, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 3, "reply": 6, "ms": 212, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 3, "reply": 7, "ms": 192, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 3, "reply": 8, "ms": 178, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 3, "reply": 9, "ms": 231, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 3, "reply": 10, "ms": 158, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 4, "reply": 0, "ms": 184, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 4, "reply": 1, "ms": 155, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 4, "reply": 2, "ms": 158, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 4, "reply": 3, "ms": 159, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 4, "reply": 4, "ms": 198, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 4, "reply": 5, "ms": 164, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 4, "reply": 6, "ms": 146, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 4, "reply": 7, "ms": 174, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 4, "reply": 8, "ms": 160, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 4, "reply": 9, "ms": 160, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 4, "reply": 10, "ms": 160, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 5, "reply": 0, "ms": 146, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 5, "reply": 1, "ms": 157, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 5, "reply": 2, "ms": 153, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 5, "reply": 3, "ms": 151, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 5, "reply": 4, "ms": 181, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 5, "reply": 5, "ms": 142, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 5, "reply": 6, "ms": 173, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 5, "reply": 7, "ms": 149, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 5, "reply": 8, "ms": 147, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 5, "reply": 9, "ms": 168, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 5, "reply": 10, "ms": 174, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 6, "reply": 0, "ms": 167, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 6, "reply": 1, "ms": 161, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 6, "reply": 2, "ms": 157, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 6, "reply": 3, "ms": 164, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 6, "reply": 4, "ms": 192, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 6, "reply": 5, "ms": 158, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 6, "reply": 6, "ms": 155, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 7, "reply": 0, "ms": 189, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 7, "reply": 1, "ms": 150, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 7, "reply": 2, "ms": 141, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 7, "reply": 3, "ms": 156, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 7, "reply": 4, "ms": 165, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 7, "reply": 5, "ms": 149, "sound_from": "assembled", "heard_to_the_end": true}
+{"run": "recorded, eight other calls", "call": 7, "reply": 6, "ms": 163, "sound_from": "assembled", "heard_to_the_end": true}
