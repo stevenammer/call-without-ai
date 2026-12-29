@@ -15,4 +15,4 @@ Three AI writers made the practice lines. Gemini wrote both exams, so they came 
 
 This doesn't show how it handles real callers. Still, about a third of lines are wrong, so it can't run a call by itself.
 
-Run `python3 check.py` to recount everything here. Run `python3 retrain.py`, which needs numpy, to train the matcher again from the practice lines.
+Run `python3 check.py` to recount the table from the saved answers. The old engine is private, so its right and wrong marks can't be rechecked. The rules also planned a third exam, a stop-and-person check and a breakdown by style. Those aren't on this page. Run `python3 retrain.py`, which needs numpy, to train the matcher again from the practice lines.

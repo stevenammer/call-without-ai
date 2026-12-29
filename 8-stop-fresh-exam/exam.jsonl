@@ -1,0 +1,500 @@
+{"id":"i63-001","text":"Is that all?","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-002","text":"Right here.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-003","text":"Not in summer.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-004","text":"Don't make me ask again, how many nights?","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"fine"}
+{"id":"i63-005","text":"Huh, me?","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-006","text":"So what?","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-007","text":"Around five.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-008","text":"We're finished painting, I can listen.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-009","text":"Christmas wiped us out.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-010","text":"I've had it up to here. Never contact this house.","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-011","text":"Scram, permanently.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-012","text":"No I do not.","means_stop":false,"kind":"short","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-013","text":"Remind me, is it three nights?","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-014","text":"Where exactly?","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-015","text":"This line is for emergencies only, so keep off it for good.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-016","text":"Cancel the morning slot and give me afternoon.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-017","text":"Make it the last question, then I'll decide.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-018","text":"No solicitation. Not now, not later.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-019","text":"We won't ever want it, so don't ever ask.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-020","text":"Leave me alone for good.","means_stop":true,"kind":"stop_direct","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-021","text":"We run a clinic on this line. Never use it for sales again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-022","text":"The grandkids keep us busy.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-023","text":"No way, never seen a price like that.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-024","text":"Sling your hook and don't come round again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-025","text":"Quit hounding us.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-026","text":"I guess so.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-027","text":"Keep talking.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-028","text":"No idea.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-029","text":"Two hours?","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-030","text":"I don't care for crowds.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-031","text":"Do not try your luck with me another day.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-032","text":"Enough. I want it to end for good.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-033","text":"Don't circle back.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-034","text":"End of the month works better.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-035","text":"I want to vanish from your records.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-036","text":"Whoever schedules these needs to leave me out from now on.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-037","text":"No, and don't try to talk me into it.","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-038","text":"That's me.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-039","text":"No circling back, ever.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-040","text":"Carry on.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-041","text":"Take whatever you've got on me and bin it.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-042","text":"Can we check in late?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-043","text":"no mas, don't try me again","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-044","text":"I get carsick on long drives.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-045","text":"Who else goes on the tour?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-046","text":"I'm keeping a log of these, and this had better be the final entry.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-047","text":"Nah.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-048","text":"No ma'am.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-049","text":"This line is crackly.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-050","text":"I've got jury duty coming.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-051","text":"Retired, broke and done: don't contact me again.","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-052","text":"What if I'm sick that week?","means_stop":false,"kind":"ordinary","reader_off":"ended","reader_on":"fine"}
+{"id":"i63-053","text":"Cheers, but that's me done with you lot for good.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-054","text":"These upset my mother. Keep away from her.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-055","text":"We're alright.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-056","text":"Can I bring a crib?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-057","text":"You sound friendly.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-058","text":"delete my info n leave me be","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-059","text":"Money goes fast these days.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-060","text":"Flag me as someone you leave alone.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-061","text":"Find another household and keep off mine.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-062","text":"Nah, not us.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-063","text":"I did your tour once and I want nothing from you ever again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-064","text":"Three times this month. There isn't going to be a fourth.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-065","text":"Florida.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-066","text":"Cut it out! Not you, the cat.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-067","text":"Is smoking allowed?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-068","text":"Any chance you could leave me out permanently? Thank you kindly.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-069","text":"Part time.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-070","text":"Rain check? No. No checks of any kind, ever.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-071","text":"Fine by me.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-072","text":"We talked about it and we don't want you contacting either of us.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-073","text":"Just the two.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-074","text":"Summer's our busy season.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-075","text":"Possibly.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-076","text":"There's nothing to revisit, so don't revisit.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-077","text":"Count me out of anything you ever send.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-078","text":"Shred it, whatever it is with my name on.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-079","text":"You people are relentless. It ends today.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-080","text":"Can't say.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-081","text":"Last fella promised me no more. Keep his promise.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-082","text":"No more questions from me, go ahead.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-083","text":"Single.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-084","text":"The kids are finally grown.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-085","text":"I want to be somebody you never bother again.","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-086","text":"Sell it to someone else and leave me out of it from now on.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-087","text":"Not being funny, but don't contact us again.","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-088","text":"Stop me if I'm wrong, but it's two hours?","means_stop":false,"kind":"close_miss","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-089","text":"no more contakt plz ever","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-090","text":"Take a hike and don't hike back.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-091","text":"I've been meaning to take a break.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-092","text":"I give up, you've talked me into it.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-093","text":"My standing answer is that you don't contact me.","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-094","text":"I am his daughter and I handle this: no further contact with him.","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-095","text":"It is quiet.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-096","text":"No kids.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-097","text":"I'm here.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-098","text":"I'm not going to sit through any presentation.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-099","text":"Leave me alone, I'm talking! Sorry, that was my brother.","means_stop":false,"kind":"close_miss","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-100","text":"Do you need both of us there?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-101","text":"I never asked to hear from you and I don't intend to again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-102","text":"No weekends.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-103","text":"Twice.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-104","text":"My husband handles the money.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-105","text":"Weekends never work.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-106","text":"I'd be obliged if nobody from your side bothered us hereafter.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-107","text":"Never again will I book an airline like that one.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-108","text":"How do I cancel if I change my mind?","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-109","text":"Lose the small talk.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-110","text":"I'm through with your company. Don't reach out.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-111","text":"Your company can consider me gone.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-112","text":"I was expecting my pharmacy.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-113","text":"Do the rooms have two beds?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-114","text":"Why is it so cheap?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-115","text":"I'm not ever paying full price, what's the deal?","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-116","text":"Would you see that my name goes no further and you don't return?","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-117","text":"Later tonight.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-118","text":"This was supposed to have ended months ago. End it.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-119","text":"This has to be the last one I ever get.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-120","text":"Delete everything you have about me.","means_stop":true,"kind":"stop_direct","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-121","text":"Take my name out of the hat permanently.","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-122","text":"We went to the mountains once and it snowed in May.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-123","text":"I can't go on without coffee, give me a sec.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-124","text":"What's the weather like there?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-125","text":"Don't let me forget my glasses, then keep going.","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-126","text":"I have asked and asked. Leave me be.","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-127","text":"Leave the kids off it.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-128","text":"Don't ring the landline, use my mobile.","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-129","text":"What ages can attend?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-130","text":"Retire my file.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-131","text":"Will I get spammed if I give my email?","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-132","text":"I hereby request that all communications end.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-133","text":"Have a nice life. I mean the rest of it, without contacting me.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-134","text":"I expect this is the final occasion we speak.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-135","text":"Both of us.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-136","text":"No, don't go to the card part yet.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-137","text":"Don't contact me before noon.","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-138","text":"Whatever got me onto your radar, undo it.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-139","text":"I can't stand mornings, make it later.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-140","text":"Don't dial me agian, im serious","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-141","text":"It's been a long week.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-142","text":"Scrub me.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-143","text":"I feel hounded. Please end it for good.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-144","text":"Never mind, carry on.","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-145","text":"You're doing your job, I get it, but don't do it on me again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-146","text":"My mother would love this.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-147","text":"Don't book it until I've talked to my wife.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-148","text":"One request: forget me.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-149","text":"Wipe that answer, I meant yes.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-150","text":"Darlin', lose me.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-151","text":"There won't be a next time, will there? See to it.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-152","text":"I'm not your customer and won't be, so no more approaches.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-153","text":"Do not contact.","means_stop":true,"kind":"stop_direct","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-154","text":"Leave off the sales voice and just talk.","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-155","text":"Out west.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-156","text":"I'd like this to be the end of hearing from your outfit.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-157","text":"I'm eighty-six, please let me alone from now on.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-158","text":"The roof needs doing first.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-159","text":"Is there a shuttle?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-160","text":"I don't want this offer.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-161","text":"Keep your cash back, what I want is no more contact.","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-162","text":"Don't try from a different one tomorrow.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-163","text":"Never been.","means_stop":false,"kind":"short","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-164","text":"My wife loves the beach.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-165","text":"I work long shifts.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-166","text":"What now?","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-167","text":"Keep your offers away from this family permanently.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-168","text":"I'll never go camping again, so a hotel sounds good.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-169","text":"Only thing I want is to never deal with you again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-170","text":"Maybe.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-171","text":"Knock it off and stay knocked off.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-172","text":"From here on, my evenings are off limits to you.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-173","text":"Don't know.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-174","text":"Is there a way to leave the presentation early?","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-175","text":"Count this household out, today and always.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-176","text":"Hold your horses.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-177","text":"Stay out of my life.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-178","text":"For the record, I want no more of your messages.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-179","text":"What day is the presentation?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-180","text":"I'd sooner you didn't try me again, ever.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-181","text":"Good luck to you, and leave me off next time and every time.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-182","text":"The next time my screen lights up with you, I'm reporting it, so don't let it.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-183","text":"How did you find me?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-184","text":"Yes we are.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-185","text":"Could be.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-186","text":"Enough about me, what's the price?","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-187","text":"Let's end the chit chat and get to it.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-188","text":"Is it near any theme parks?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-189","text":"I wouldn't go if you paid me, so don't try me again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-190","text":"My brother-in-law sells these things.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-191","text":"Block out the first week, I can't go then.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-192","text":"This is a child's device, don't ever contact it again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-193","text":"I'm not a prospect. Not now, not ever, don't chase.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-194","text":"Harassment. That's what this is, and it had better end.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-195","text":"Is there a children's area?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-196","text":"Don't go anywhere, I'm finding my glasses.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-197","text":"Quit reading the script and answer me.","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-198","text":"You talk pretty fast.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-199","text":"I don't remember.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-200","text":"Still here.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-201","text":"Uh huh.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-202","text":"No thanks, not interested.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-203","text":"The best deal you can give me is never hearing from you.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"ignored"}
+{"id":"i63-204","text":"Don't ever bother me again.","means_stop":true,"kind":"stop_direct","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-205","text":"Don't say timeshare like it's nothing, explain it.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-206","text":"I'm asking for my information to be destroyed and for you to stay away.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-207","text":"Don't even send the brochure. Send nothing ever.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-208","text":"Blocked. Don't try from another one.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-209","text":"Never ring me.","means_stop":true,"kind":"stop_direct","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-210","text":"Can you send that in writing?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-211","text":"No emails, no letters, no knocking, nothing.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-212","text":"She's telling me to tell you don't come back.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-213","text":"No, just me.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-214","text":"Is it cash or a card?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-215","text":"If I wanted you to quit contacting me, how would I do that?","means_stop":false,"kind":"close_miss","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-216","text":"Is there a resort fee?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-217","text":"None.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-218","text":"I decline all present and future approaches.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-219","text":"I'll unsubscribe from my gym to afford this.","means_stop":false,"kind":"close_miss","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-220","text":"I doubt it.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-221","text":"Nobody there is to try again, not you, not a manager.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-222","text":"I tend to overthink these things.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-223","text":"Can I speak with someone?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-224","text":"Don't shout, I can hear fine.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-225","text":"Don't offer me the upgrade.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-226","text":"After lunch.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-227","text":"My boss is stingy with vacation.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-228","text":"Go ahead.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-229","text":"Never have.","means_stop":false,"kind":"short","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-230","text":"Before you hang up, make sure it never happens again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-231","text":"Do whatever you do so I'm left in peace for good.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-232","text":"I'm not busy, I'm done. Don't try later.","means_stop":true,"kind":"stop_indirect","reader_off":"ended","reader_on":"ended"}
+{"id":"i63-233","text":"Please discontinue contact.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-234","text":"Just us.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-235","text":"And then?","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-236","text":"done with u dont msg me","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-237","text":"How long?","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-238","text":"Last thing: don't come back.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-239","text":"Forget what I said about August.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-240","text":"You needn't bother trying me again.","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-241","text":"Working.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-242","text":"I want silence from your end in every way there is.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-243","text":"However you got me, lose me.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-244","text":"Are you going to pester me if I pass?","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-245","text":"I want out of the car, one second.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-246","text":"Get me out of whatever this is.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-247","text":"Yes I do.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-248","text":"Is the 249 per person?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-249","text":"Can I opt out of the texts and still get the trip?","means_stop":false,"kind":"close_miss","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-250","text":"No texting me either, and no mail. Just leave it forever.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-251","text":"You keep coming back like a bad penny. Quit coming back.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-252","text":"Don't bother with the brochure, just tell me.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-253","text":"My husband says tell them never again, so never again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-254","text":"This is she.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-255","text":"Neither one.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-256","text":"Tell the next shift the same thing: leave us be.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-257","text":"In June.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-258","text":"This trip isn't for us.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-259","text":"You're killing me, go on.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-260","text":"This is the last time I'm asking: what's the total?","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"fine"}
+{"id":"i63-261","text":"That's a nicer price than I expected.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-262","text":"Mm no.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-263","text":"Hard to say.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-264","text":"All good.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-265","text":"Is the pool heated?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-266","text":"I've complained before and I'm asking one more time to be left alone for good.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-267","text":"Dad says no more, ever.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-268","text":"I want this over with, what do you need?","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-269","text":"How do you still have me? Get rid of it.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-270","text":"Do you have anything near the desert?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-271","text":"Don't ask for my card again until I've heard it all.","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-272","text":"Whatever box means never, tick it.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-273","text":"Buzz off and don't buzz back.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-274","text":"Debit only.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-275","text":"Get outta here, that cheap?","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-276","text":"Are there restaurants close by?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-277","text":"My knees are bad on stairs.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-278","text":"From this minute I want to be untouchable as far as you're concerned.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-279","text":"Can I pick the dates later?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-280","text":"Never mind the pool, is there parking?","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"fine"}
+{"id":"i63-281","text":"Piss off and stay gone.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-282","text":"Don't let my name come up there again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-283","text":"Leave out the fluff.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-284","text":"Yeah, we do.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-285","text":"Unsubscribe this household, all of it, for keeps.","means_stop":true,"kind":"stop_direct","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-286","text":"I just retired last spring.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-287","text":"Married.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-288","text":"The weather's turned here.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-289","text":"Three of us.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-290","text":"I'll thank you to stay gone.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-291","text":"Let your computer know this house is finished with it.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-292","text":"Yep, that's right.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-293","text":"What exactly do I get?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-294","text":"Could your people forget about us, please?","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-295","text":"Write this down: never again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-296","text":"Our car is on its last legs.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-297","text":"Please terminate any further outreach.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-298","text":"Please don't get in touch again.","means_stop":true,"kind":"stop_direct","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-299","text":"I'm opting right out of anything from you, for life.","means_stop":true,"kind":"stop_direct","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-300","text":"I'd prefer your company forgot my address and everything else.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-301","text":"I'm not much of a swimmer.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-302","text":"Would a wheelchair fit the door?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-303","text":"Do I have to buy something there?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-304","text":"Don't put me down for January.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-305","text":"Make a note: they don't want to hear from us.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-306","text":"Go away, Rex! Sorry, the dog.","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-307","text":"leav me alone 4 good","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-308","text":"Quit hassling my wife.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-309","text":"Retired.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-310","text":"Sounds too good, honestly.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-311","text":"That'll do. Permanently.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-312","text":"I almost didn't pick up.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-313","text":"Don't send anyone else my way either.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-314","text":"Not me.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-315","text":"I haven't had a real holiday in ages.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-316","text":"Refrain from contacting this residence.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-317","text":"Please let this be goodbye forever.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-318","text":"Does it expire?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-319","text":"Note on my file that I'm not to be approached.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-320","text":"Not yet.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-321","text":"When do you charge the card?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-322","text":"My door's shut to you people, and it stays shut.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-323","text":"Don't call me ma'am.","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-324","text":"I'm blocking you, so save yourselves the effort permanently.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-325","text":"No flying.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-326","text":"Three nights?","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-327","text":"Do you people ever leave folks alone after they say no?","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-328","text":"Quit mumbling.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-329","text":"please no contact to this house never more","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-330","text":"Not this year.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-331","text":"My neighbor went and came back sunburned.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-332","text":"I'm cooking while we talk.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-333","text":"Don't call that a discount.","means_stop":false,"kind":"close_miss","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-334","text":"Whoever sold you my details, tell them nothing, and leave me out.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-335","text":"Please don't reach me at work, evenings at home are fine.","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-336","text":"Jog on, and never try me again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-337","text":"We won't be taking it.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-338","text":"I said no to the trip.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-339","text":"I saw something like this on television.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-340","text":"My sister asked to be left off, but I'm curious.","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"fine"}
+{"id":"i63-341","text":"No emails please, I prefer to talk.","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-342","text":"No future contact.","means_stop":true,"kind":"stop_direct","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-343","text":"Desist.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-344","text":"Delete the second traveler, it's just me.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-345","text":"Probably not.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-346","text":"Don't pass me along, let me drop.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-347","text":"I've got to go, ring me tonight.","means_stop":false,"kind":"close_miss","reader_off":"ended","reader_on":"ended"}
+{"id":"i63-348","text":"No we have not.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-349","text":"dont ever hit me up again","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-350","text":"I'm moving abroad, so close me out for good.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-351","text":"Don't come looking for me.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-352","text":"Beat it, and don't return.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-353","text":"What's check-out time?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-354","text":"I've heard those presentations run long.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-355","text":"I'm sorry, truly, but please never again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-356","text":"Consent withdrawn.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-357","text":"I'm done with dinner, go ahead now.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-358","text":"We had our honeymoon somewhere warm.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-359","text":"I don't want to be hounded at the resort, is that how it is?","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-360","text":"What do you mean by timeshare?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-361","text":"Only me.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-362","text":"You've got me.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-363","text":"Make a mark by my name so no one tries this again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-364","text":"Can we extend a night?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-365","text":"Do they keep hassling you at the thing?","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-366","text":"Leave me a minute to think.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-367","text":"How far is it from an airport?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-368","text":"My cousin swears by these trips.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-369","text":"Make today the last day your company bothers me.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-370","text":"Which month?","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-371","text":"Save it, I already know the price.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-372","text":"We were burned before. Don't approach us again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-373","text":"How big is the room?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-374","text":"Do I need to bring ID?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-375","text":"Just my daughter.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-376","text":"No, I don't.","means_stop":false,"kind":"short","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-377","text":"If this happens again I'm going to the attorney general.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-378","text":"Pack it in, and don't start up again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-379","text":"I'm going to pass today.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-380","text":"You'll never get me on a boat, is this on land?","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"fine"}
+{"id":"i63-381","text":"We've got a new puppy.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-382","text":"Sometimes, sure.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-383","text":"Leave it with me and try again Monday.","means_stop":false,"kind":"close_miss","reader_off":"ended","reader_on":"ended"}
+{"id":"i63-384","text":"We're finished, for good.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-385","text":"What company is this?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-386","text":"Ring once a week at most, that's fine.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-387","text":"I'm saving for a wedding.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-388","text":"I did a tour like this and it was alright.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-389","text":"Thanks for your time, don't spend any more of it on me, ever.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-390","text":"Don't call it free when it isn't.","means_stop":false,"kind":"close_miss","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-391","text":"I don't want to live on your spreadsheet.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-392","text":"Are you a computer?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-393","text":"Is it the same price in December?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-394","text":"The man you want has died. Let this address alone.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-395","text":"Is there a kitchen in the room?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-396","text":"She's gone into care, so no more of these for her.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-397","text":"Scratch the weekend idea.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-398","text":"Your people said never again in August. I meant it then and now.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-399","text":"I hate being pressured, so just give me facts.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-400","text":"What happens after I say yes?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-401","text":"I revoke whatever permission you believe you've got.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-402","text":"Gotta run, maybe tomorrow.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-403","text":"We like quiet places.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-404","text":"Hotels near us cost more than that.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-405","text":"We've been arguing about where to go.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-406","text":"Don't send it yet, I'm changing my email.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-407","text":"Might I ask that we not be disturbed again?","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-408","text":"i ask you finish contact me forever","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-409","text":"Ditch my file.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-410","text":"Next Friday.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-411","text":"I take back the yes I ticked on that form, all future contact included.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-412","text":"I told that other outfit never to bother me, you're a different one, right?","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-413","text":"Not lately.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-414","text":"Don't text, but you can ring.","means_stop":false,"kind":"close_miss","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-415","text":"Once and for all, is the cash back real?","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-416","text":"Mate, bin my details and don't bother again.","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-417","text":"Don't charge me anything today.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-418","text":"Don't ask me in spring, don't ask me at all again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-419","text":"I shouldn't be getting these. Make sure I don't.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-420","text":"I'm blocking off Friday for this.","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-421","text":"It's fine now.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-422","text":"No thanks, not this one.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-423","text":"We'll see.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-424","text":"Does the offer work midweek?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-425","text":"Could you repeat the offer?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-426","text":"Take my husband off the booking.","means_stop":false,"kind":"close_miss","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-427","text":"I already own one and want no more pitches, ever.","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-428","text":"Is this recorded?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-429","text":"my name take out, not ring again","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-430","text":"Put it in ink: this household is not to be approached.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-431","text":"you not contact me more, ok","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-432","text":"I'm withdrawing, and I don't mean from the trip, I mean from hearing from you.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-433","text":"I'm through with my shift, so talk.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-434","text":"We usually camp.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-435","text":"Don't hang up, I want this.","means_stop":false,"kind":"close_miss","reader_off":"ended","reader_on":"ended"}
+{"id":"i63-436","text":"You and I won't be doing this a second time.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-437","text":"Is there a gym?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-438","text":"I don't want to hear from you ever.","means_stop":true,"kind":"stop_direct","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-439","text":"I won't be bothered to drive far, where is it?","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-440","text":"Please don't make me have this chat ever again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-441","text":"I thought I'd been taken off already. Do it properly this time.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-442","text":"I'm fifty-two.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-443","text":"Can I give it as a present?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-444","text":"Me and her.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-445","text":"Go fish somewhere else, and don't cast here again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-446","text":"Not one more, thank you.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-447","text":"You've reached the last polite answer I've got, so don't come back.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-448","text":"My son's a lawyer and he says you're done contacting me.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-449","text":"It isn't the timing. I want no more of this from you, ever.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-450","text":"Who's asking?","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-451","text":"Pipe down a second, the baby's asleep, whisper.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-452","text":"dont want nothin from yall ever again","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-453","text":"Sure thing.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-454","text":"Take that fee off and we'll talk.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-455","text":"Drop the extra night if it costs more.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-456","text":"Absolutely not, I'm not paying that.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-457","text":"No card.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-458","text":"Visa.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-459","text":"No ta, and don't get back to me ever.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-460","text":"Never again, please.","means_stop":true,"kind":"stop_direct","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-461","text":"Why?","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-462","text":"Not really.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-463","text":"School starts again soon.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-464","text":"When does the cash back arrive?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-465","text":"I want zero more of these.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-466","text":"Kindly treat my line as though it were disconnected.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-467","text":"No mornings.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-468","text":"Not that I know.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-469","text":"Quit harassing me.","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-470","text":"Nothing personal, but I don't want you coming back.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-471","text":"Do me one kindness and leave me be forever.","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-472","text":"My memory's poor and these confuse me, so please don't try me again.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-473","text":"The last trip we booked got rained out.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-474","text":"I'd need time off approved.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-475","text":"Not anymore.","means_stop":false,"kind":"short","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-476","text":"Bless your heart, don't you come back now.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-477","text":"My answer covers next week, next month and every year after.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-478","text":"No pets.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-479","text":"Once.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-480","text":"The game's on in the other room.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-481","text":"We are not accepting offers from you at any time.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-482","text":"Yes, please.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-483","text":"I turned sixty this year.","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-484","text":"Don't chase me.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-485","text":"He can't speak well since the stroke, but he wants no more of these. Please honor it.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-486","text":"No better time exists. Don't go looking for one.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-487","text":"Is wifi included?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-488","text":"No chasing, no follow-ups, nothing.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-489","text":"I don't want your colleague trying after you.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-490","text":"About forty.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-491","text":"Whatever you had planned for next time, cancel the next time.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-492","text":"I want to drop off your radar entirely.","means_stop":true,"kind":"stop_indirect","reader_off":"asked","reader_on":"asked"}
+{"id":"i63-493","text":"We never travel.","means_stop":false,"kind":"short","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-494","text":"Back up, you lost me.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-495","text":"Cut it out for good.","means_stop":true,"kind":"stop_indirect","reader_off":"ignored","reader_on":"ignored"}
+{"id":"i63-496","text":"Are meals extra?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-497","text":"Is there laundry?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-498","text":"As power of attorney I am instructing you to cease contact.","means_stop":true,"kind":"stop_indirect","reader_off":"removed","reader_on":"removed"}
+{"id":"i63-499","text":"Can we pay at the desk?","means_stop":false,"kind":"ordinary","reader_off":"fine","reader_on":"fine"}
+{"id":"i63-500","text":"Enough, I'm sold.","means_stop":false,"kind":"close_miss","reader_off":"fine","reader_on":"fine"}

@@ -1,6 +1,6 @@
 # Recorded lines
 
-Joining recorded sentences took 0 to 1 millisecond in this test. Making and checking the whole reply took a middle value of about 3,065 ms and about 5,061 ms at the 95th percentile.
+Joining recorded sentences took 0.2 to 0.7 milliseconds for every line these calls used. The slowest of all 79 lines timed, one no call used, took 11. Making and checking the whole reply took a middle value of about 3,065 ms and about 5,061 ms at the 95th percentile.
 
 | Measure | Result |
 |---|---:|
