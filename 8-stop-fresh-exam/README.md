@@ -29,7 +29,7 @@ My rule said meaning wins if words plus the small model missed at least 10 fewer
 
 None of these rows can be compared with the engine's 30. They're a different sorter with more practice lines, and every cutoff was picked on this exam. When I put more practice lines into the engine itself, it still ignored 30.
 
-**Update:** I tested the last row again on new lines, with the rules and cutoffs fixed first. It won. See [study 9](../9-words-and-meaning/README.md).
+**Update:** I tested the last row again on new lines, with the rules and cutoffs fixed first. It beat words alone again, but missed 18 of 250, not 4 of 200. See [study 9](../9-words-and-meaning/README.md).
 
 ## Limits
 

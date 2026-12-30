@@ -10,7 +10,7 @@
 
 ## The third exam: people who don't talk in neat sentences
 
-It works a lot less well on people who talk in scraps. This exam had 150 lines from each of four kinds of caller. A script dropped 4 lines that matched practice.
+It works a lot less well on very short lines: 42% right on questions of three words or fewer, 69% on longer ones. Here nearly all the short ones (88 of 91) are the lines written as fragments, so I can't tell the two apart. This exam had 150 lines from each of four kinds of caller. A script dropped 4 lines that matched practice.
 
 | Caller | Questions | Right before | Right after |
 |---|---:|---:|---:|
@@ -19,7 +19,7 @@ It works a lot less well on people who talk in scraps. This exam had 150 lines f
 | Over 75 | 119 | 48.2% | 68.6% |
 | Talks in fragments | 117 | 27.6% | 46.4% |
 
-- **I'd just tried to fix the "take you off the list?" problem, and it didn't work.** I trained on the second exam's mistakes and made the word rules stricter. New lines found new ways to trip it, like "Destinations. The list." and "Will somebody be telephoning me again?"
+- **I'd just tried to fix the "take you off the list?" problem, and it's still over my limit on new lines.** I didn't run the version from before the fix, so I can't say how much it helped. I trained on the second exam's mistakes and made the word rules stricter. New lines found new ways to trip it, like "Destinations. The list." and "Will somebody be telephoning me again?"
 - **This writer also wrote the second exam**, which the reader had trained on by then. So it had some help, and a brand-new writer could do worse.
 - **I guessed 70% right and 1.5% bothered.** Both were too hopeful.
 
@@ -28,7 +28,7 @@ It works a lot less well on people who talk in scraps. This exam had 150 lines f
 **Each exam ran on a newer version.** The second version had been trained on the first exam's lines and had some fixes to the engine, so the rows aren't the same test done over. A script dropped 17 of its 600 lines before scoring, because they matched practice lines. The 583 left are 469 questions and 114 lines of plain talk.
 
 - **Asking for the price after hearing it mostly works now:** 15 of 20 right on the second exam. It was 0 of 20 on the first, before I fixed it. The lines were different.
-- **"Who is this?" was scored too kindly after hello.** The seller gave the same reply in both places: why it was calling, not who it was. My rules count that as right after hello (18 of 20, then 16 of 19) and wrong once the price has been said (2 of 20, then 2 of 19). For someone asking for a name, it's wrong in both. I found this after scoring, so the table above hasn't changed.
+- **"Who is this?" was scored too kindly after hello.** The seller gave the same reply in both places: why it was calling, not who it was. My rules count that as right after hello (18 of 20, then 16 of 19) and wrong once the price has been said (2 of 20, then 2 of 19). For someone asking for a name, it's wrong in both. I found this after scoring, so the table above hasn't changed. The same rule scored the third exam, so its 63.7% is a little kind too.
 - **13 questions still got "take you off the list?" or an ended call.** "List" and "number" set some of them off, like "list out the extras for me". One was a caller ready to pay: "grab your pen, I've got my card out".
 - **Plain talk got an answer it didn't ask for** on 13.7% of lines, up from 11.1%. My limit was 3 points more, so that passed.
 
@@ -42,7 +42,7 @@ It works a lot less well on people who talk in scraps. This exam had 150 lines f
 | Questions that got the list question or an ended call | 6.5% | 3.8% | at most 2%: **failed** |
 | Plain talk given an answer it didn't ask for (120) | 6.7% | 6.7% | up by at most 3 points: **passed** |
 
-**Some of those right replies are "I don't know".** For ten of the 24 kinds of question, like parking or payment plans, the seller has no facts, so the right reply is to say so and offer a person. Those ten went from 56% to 74%. The other 14, where there's an answer to give, went from 25% to 61%.
+**Some of those right replies are "I don't know".** For ten of the 24 kinds of question, like parking or payment plans, the seller has no facts, so the right reply is to say so and offer a person. Those ten went from 56% to 74%. The other 14, where there's an answer to give, went from 25% to 61%. On the third exam those same 14 went from 30% to 59%, and the ten went from 56% to 71%.
 
 The idea is a small trained matcher that sorts a question into 24 kinds, like price, dates or "how did you get my number?" It works by adding up scores for pieces of words, so there's no AI call while the caller waits. Each line was tried at three places in a call.
 

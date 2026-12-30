@@ -10,9 +10,9 @@ More than I expected, but not a call you'd put a real person on. Ordinary code c
 | [4. Stop calling me](4-stop-calling-me/) | Does it hear “don't call again” in unusual words? | From 118 of 200 ignored to 13, on an exam I'd reused | **not good enough**, see study 8 |
 | [5. Recorded lines](5-recorded-lines/) | Can recorded sentences be joined fast enough? | In eight whole calls, all 71 replies were ready within half a second. Made live, 17 of 41 took 5 to 16 seconds | **yes** for speed, nobody has judged the sound |
 | [6. Getting ready early](6-getting-ready-early/) | Does following the caller's words beat five guesses? | Up 3.0 and 0.1 points. Doing both got the most ready | **no** by itself |
-| [7. What are they asking?](7-what-are-they-asking/) | Can it tell which question a caller is asking? | 22 to 29 points better on three fresh exams, but only 46% right for people who talk in fragments, and 3.8% of questions on the last one got "take you off the list?" or an ended call | **not yet**, my limit was 2% |
+| [7. What are they asking?](7-what-are-they-asking/) | Can it tell which question a caller is asking? | 22 to 29 points better on three fresh exams, but only 46% right on made-up fragment lines, and 3.8% of questions on the last one got "take you off the list?" or an ended call | **not yet**, my limit was 2% |
 | [8. A fresh stop exam](8-stop-fresh-exam/) | Does "stop calling me" hold up on new lines? | Ignored 30 of 200, and my limit was 5 | **no** |
-| [9. Words plus meaning](9-words-and-meaning/) | Does a small model that knows meaning hear more of them? | Missed 18 of 250 instead of 47, and bothered fewer others | **yes**, but still too many missed, and it isn't in the engine yet |
+| [9. Words plus meaning](9-words-and-meaning/) | Does a small model that knows meaning hear more of them? | Missed 18 of 250 instead of 47, on an exam that favored it. A faster copy missed 21 | **yes**, but still too many missed, and it's switched off in the engine |
 
 I had this idea about ten years ago. AI wrote the made-up callers and marked replies. In the call itself, ordinary code picks what to say. No real callers, recordings or customer data were used.
 
