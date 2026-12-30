@@ -44,7 +44,7 @@ They made the same choice on 487 of 498 lines. The slowest twentieth of lines to
 | 30% | 603 | 46 |
 | 50% | 584 | 40 |
 
-Going from 5% to 30% spares 17 harmless lines and loses 27 people who said stop. An extra "want off our list?" costs a caller three seconds. I looked at this after the fact, with no rules written first, so take it as a map, not a test. The check script doesn't cover it.
+Going from 5% to 30% spares 17 harmless lines and loses 27 real stop lines. An extra "want off our list?" costs a caller three seconds. I looked at this after the fact, with no rules written first, so take it as a map, not a test. The check script doesn't cover it.
 
 ## What it still misses
 

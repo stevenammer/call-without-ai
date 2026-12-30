@@ -35,9 +35,11 @@ It failed on the second row, by one call.
 | Stop requests heard, of those it got to | 15 of 15 | 14 of 14 | miss 1 at most |
 | Asked for a person and heard, of those it got to | 14 of 15 | 15 of 16 | 8 in 10 |
 
-**Employees got worse, and I did that on purpose.** Between the two sets I found that the small model was wrongly turning away 7 of 220 practice callers. "I'm in the dentist's lobby" scored 99% for "works here". So one guess now only makes the seller ask, and it takes two to turn somebody away. In this test the caller never answers what the seller asks, so asking can't help. It may on a real call. I don't know yet.
+**Fewer employees were stopped, and I haven't traced why.** Only 2 were turned away, up from 1. Another 4 reached a person, down from 7, and 2 of those 4 had asked for one.
 
-**The needless question is a different reader's fault.** The one that listens for "stop calling me" has never practiced on hoses and leaky pipes. That's next.
+I did make the engine more careful. Between the two sets I found that the small model was wrongly turning away 7 of 220 practice callers. "I'm in the dentist's lobby" scored 99% for "works here". So one guess now only makes the seller ask, and it takes two to turn somebody away. In this test the caller never answers what the seller asks, so asking can't help. It may on a real call. I don't know yet.
+
+**Hoses and leaky pipes were only part of the needless questions.** 8 of the 23 were on those lines. Most of the rest were ordinary answers, several of them saying "I don't work for you."
 
 ## Single lines
 
@@ -66,4 +68,4 @@ It caught about three to six times as many answers as my rules, and still fell s
 - The caller never reacts to what the seller says. Typed lines, made-up people, two AIs.
 - The engine is private, and all of this is switched off in it. The small model runs on the laptop's processor and only gives out numbers. It never writes a word.
 
-`python3 check.py` recounts all three tables from [lines.json](lines.json), [calls.json](calls.json) and [calls-2.json](calls-2.json). The rules were written before I opened each file: [lines](RULES-LINES.md), [first calls](RULES-CALLS.md), [second calls](RULES-CALLS-2.md). Another AI, Instinct, wrote these exams and also recounted this page. Several of its corrections are in it.
+`python3 check.py` recounts all three tables from [lines.json](lines.json), [calls.json](calls.json) and [calls-2.json](calls-2.json). The rules were written before I opened each file: [lines](RULES-LINES.md), [first calls](RULES-CALLS.md), [second calls](RULES-CALLS-2.md). The rules file for the second calls first gave a scoring time that came before the rules. That was my typo, and it's corrected there. Another AI, Instinct, wrote these exams and also recounted this page. Several of its corrections are in it.
