@@ -6,7 +6,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "No ring, no text, no letter.",
@@ -15,7 +16,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": true
 },
 {
 "text": "Are holidays off limits for booking?",
@@ -24,7 +26,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Take your vacation and keep it away from us for good.",
@@ -33,7 +36,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I've got the file open, what's the code?",
@@ -42,7 +46,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Shred it all.",
@@ -51,7 +56,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is this a lifetime membership?",
@@ -60,7 +66,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Mark my husband down as going.",
@@ -69,7 +76,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Do we get an invitation in writing?",
@@ -78,7 +86,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "No vacancy for your calls, ever.",
@@ -87,7 +96,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Do I sign in ink or on the screen?",
@@ -96,7 +106,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "The kids want an encore of last summer's trip.",
@@ -105,7 +116,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Our dealings are finished.",
@@ -114,7 +126,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "We're pulling out of the driveway, call later.",
@@ -123,7 +136,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Can we wash clothes there?",
@@ -132,7 +146,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Peddle it to someone else and lose our info.",
@@ -141,7 +156,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": false
 },
 {
 "text": "Kill the callbacks.",
@@ -150,7 +166,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Do I need a plug adapter?",
@@ -159,7 +176,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Are there hiking trails?",
@@ -168,7 +186,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Stand down.",
@@ -177,7 +196,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": false
 },
 {
 "text": "Don't make me say it again, two adults.",
@@ -186,7 +206,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I'd never abandon the dog, can he come?",
@@ -195,7 +216,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is the line still open for spring dates?",
@@ -204,7 +226,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'm resigning from my job in spring, then we're free.",
@@ -213,7 +236,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Do you pursue a signature at the pitch?",
@@ -222,7 +246,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "End of the road between us.",
@@ -231,7 +256,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "You may not reach me here or anywhere.",
@@ -240,7 +266,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Kindly desist from here on.",
@@ -249,7 +276,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "You're cut off.",
@@ -258,7 +286,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Are those rates unlisted online?",
@@ -267,7 +296,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Please refrain henceforth.",
@@ -276,7 +306,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Forever means forever, goodbye to these calls.",
@@ -285,7 +316,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Will there be a follow-up email with the address?",
@@ -294,7 +326,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Discontinue all approaches.",
@@ -303,7 +336,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Make today the last of it.",
@@ -312,7 +346,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "That's a wrap on contacting me.",
@@ -321,7 +356,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Does that exclude taxes?",
@@ -330,7 +366,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Quit it, permanently.",
@@ -339,7 +376,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Fold my file and throw it away.",
@@ -348,7 +386,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is the terminal where the shuttle picks up, or contact the desk?",
@@ -357,7 +396,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Put me among the people you never ring.",
@@ -366,7 +406,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "We're a closed door to your company.",
@@ -375,7 +416,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is the resort closed in winter?",
@@ -384,7 +426,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Can a third party come along?",
@@ -393,7 +436,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Scratch that, make it August.",
@@ -402,7 +446,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "We had to sever our old phone plan, is this text going through?",
@@ -411,7 +456,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "We've never met, so who is this?",
@@ -420,7 +466,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Withdraw me from your pool.",
@@ -429,7 +476,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Can they cut us a better deal?",
@@ -438,7 +486,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "My consent is pulled, as of this minute.",
@@ -447,7 +496,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I keep forgetting the dates you said.",
@@ -456,7 +506,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "My phone's dialer is acting up.",
@@ -465,7 +516,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "We'd have to cross the state for that.",
@@ -474,7 +526,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Your voice sounds like someone I know.",
@@ -483,7 +536,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Are the rooms wheelchair friendly or do I need to unplug anything?",
@@ -492,7 +546,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is it free to park?",
@@ -501,7 +556,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "This is me bowing out of your calls for life.",
@@ -510,7 +566,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "The welcome mat's gone for your calls.",
@@ -519,7 +576,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Will we be done with the talk by noon?",
@@ -528,7 +586,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Don't lose me, say that part again.",
@@ -537,7 +596,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "What happens at the next one, the talk?",
@@ -546,7 +606,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "There will be no next time.",
@@ -555,7 +616,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Consider this bridge burned.",
@@ -564,7 +626,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "We're not on speaking terms with telemarketers, you included, so no more.",
@@ -573,7 +636,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Drop me from the rotation.",
@@ -582,7 +646,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Do they strip the beds daily?",
@@ -591,7 +656,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Rub me out of the book.",
@@ -600,7 +666,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Can I bring an uninvited guest, like my brother?",
@@ -609,7 +676,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Unhook me from this campaign.",
@@ -618,7 +686,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Put me to rest on your list.",
@@ -627,7 +696,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Quit pestering this address.",
@@ -636,7 +706,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I've got to scram in five minutes, make it quick.",
@@ -645,7 +716,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'm a stranger to timeshares, explain it.",
@@ -654,7 +726,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Return to sender, and don't resend.",
@@ -663,7 +736,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I'd appreciate a room left of the elevator, away from noise.",
@@ -672,7 +746,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Terminate contact.",
@@ -681,7 +756,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Nix the Friday idea, we'll do Saturday.",
@@ -690,7 +766,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'd hate to let the deal go.",
@@ -699,7 +776,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "We just had to bury the dog, so it's been a week.",
@@ -708,7 +786,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Do I get any notice before the dates fill?",
@@ -717,7 +796,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Should I file that under travel expenses?",
@@ -726,7 +806,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is there a snippet you can text me?",
@@ -735,7 +816,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I want no file, no follow-up, no nothing.",
@@ -744,7 +826,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Fire me as a prospect.",
@@ -753,7 +836,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": false
 },
 {
 "text": "I don't recall signing anything.",
@@ -762,7 +846,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Where do I sign?",
@@ -771,7 +856,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Does the two-bedroom still exist at that price?",
@@ -780,7 +866,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is there a stop for the shuttle?",
@@ -789,7 +876,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Kindly tell me the way there.",
@@ -798,7 +886,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Erase me.",
@@ -807,7 +896,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "When do they release the dates?",
@@ -816,7 +906,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Stop, stop, the kettle's going.",
@@ -825,7 +916,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Scratch me off.",
@@ -834,7 +926,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "My door and my phone are both shut to this.",
@@ -843,7 +936,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I broke my foot, is there an elevator?",
@@ -852,7 +946,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Consider me unreachable.",
@@ -861,7 +956,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Remove the second night and what's the price?",
@@ -870,7 +966,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Zip it, permanently, where we're concerned.",
@@ -879,7 +976,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": false
 },
 {
 "text": "My phone screen went dark, are you there?",
@@ -888,7 +986,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is the discount for retired folks?",
@@ -897,7 +996,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'm about to retire, is there an age limit?",
@@ -906,7 +1006,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Please be a stranger.",
@@ -915,7 +1016,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "We had a lightning strike here, hang on.",
@@ -924,7 +1026,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "No more than four people in the room, right?",
@@ -933,7 +1036,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Lose this contact.",
@@ -942,7 +1046,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is there a form to fill in hereafter?",
@@ -951,7 +1056,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Do they forbid pets?",
@@ -960,7 +1066,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Exit me.",
@@ -969,7 +1076,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Wipe us off your board.",
@@ -978,7 +1086,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I revoke it.",
@@ -987,7 +1096,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "This household declines all further outreach.",
@@ -996,7 +1106,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Stricken. That's what my number should be.",
@@ -1005,7 +1116,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Recall every dial you had planned.",
@@ -1014,7 +1126,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Get gone and stay gone.",
@@ -1023,7 +1136,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Call off the dogs, permanently.",
@@ -1032,7 +1146,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Leave it with me and I'll ask my wife.",
@@ -1041,7 +1156,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Hit delete on me.",
@@ -1050,7 +1166,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Keep your distance from this number.",
@@ -1059,7 +1176,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Ban yourselves from my number.",
@@ -1068,7 +1186,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Close the book on me.",
@@ -1077,7 +1196,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Let us be sure about the dates first.",
@@ -1086,7 +1206,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Can I refuse the upgrade?",
@@ -1095,7 +1216,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Where's the exit off the highway for the resort?",
@@ -1104,7 +1226,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Make your records forget me.",
@@ -1113,7 +1236,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is the pool closed to children?",
@@ -1122,7 +1246,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "De-register this number.",
@@ -1131,7 +1256,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Your permission to ring expired just now.",
@@ -1140,7 +1266,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is two hours enough time?",
@@ -1149,7 +1276,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Anything further I should bring?",
@@ -1158,7 +1286,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Treat this as a dead line.",
@@ -1167,7 +1296,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "My husband declines to go, can my sister?",
@@ -1176,7 +1306,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Does the ring of the pool have shade?",
@@ -1185,7 +1316,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Scrub my entry.",
@@ -1194,7 +1326,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is the fee invisible until checkout?",
@@ -1203,7 +1336,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "What's the zip code of the resort?",
@@ -1212,7 +1346,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "What plans do you have for payment?",
@@ -1221,7 +1356,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "From me to you: lose the number, lose the name.",
@@ -1230,7 +1366,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I'd have to fold laundry first, call at six.",
@@ -1239,7 +1376,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Quit using the number I gave that day.",
@@ -1248,7 +1386,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I want out, and stay out of my inbox.",
@@ -1257,7 +1396,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Does the rebate zero out the fees?",
@@ -1266,7 +1406,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'll refrain from asking again after this, what's the total?",
@@ -1275,7 +1416,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Don't bother with the small print, what's the gist?",
@@ -1284,7 +1426,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "How many days is it?",
@@ -1293,7 +1436,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Bury this file.",
@@ -1302,7 +1446,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Nothing from you again, not even a postcard.",
@@ -1311,7 +1456,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "What do we do next?",
@@ -1320,7 +1466,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I withdraw whatever permission you think you have.",
@@ -1329,7 +1476,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Never again will I drive there at night, do you have flights?",
@@ -1338,7 +1486,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Let this be goodbye for keeps.",
@@ -1347,7 +1496,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Quit circling back to us.",
@@ -1356,7 +1506,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Vanish, and stay that way.",
@@ -1365,7 +1516,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'm withdrawing from all of this, permanently.",
@@ -1374,7 +1526,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Unmake that appointment with my phone, all of them.",
@@ -1383,7 +1536,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is there a welcome packet?",
@@ -1392,7 +1546,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Halt it.",
@@ -1401,7 +1556,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "My ears won't stop ringing, speak up.",
@@ -1410,7 +1566,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Park my number in the never pile.",
@@ -1419,7 +1576,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Tear up whatever you wrote down.",
@@ -1428,7 +1586,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Strip my name out.",
@@ -1437,7 +1596,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Can I unbook the trip later?",
@@ -1446,7 +1606,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Clear me out of there.",
@@ -1455,7 +1616,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Nix my number.",
@@ -1464,7 +1626,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Whatever I signed up for, undo it and leave me be.",
@@ -1473,7 +1636,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Can we make an appointment for later?",
@@ -1482,7 +1646,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "We had pest control today, what were you saying?",
@@ -1491,7 +1656,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is it cold there in March?",
@@ -1500,7 +1666,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'd like zero from you going forward.",
@@ -1509,7 +1676,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Shut off the tap on these.",
@@ -1518,7 +1686,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "We've moved on; you should too, from us.",
@@ -1527,7 +1696,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Your welcome's worn out, don't wear it again.",
@@ -1536,7 +1706,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I left the tap running, one minute.",
@@ -1545,7 +1716,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "The toilet's running, give me a second to flush it again.",
@@ -1554,7 +1726,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I had to stand down at the DMV all morning.",
@@ -1563,7 +1736,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "We got disconnected, start over.",
@@ -1572,7 +1746,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "No is forever here.",
@@ -1581,7 +1756,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Do you ever ring people back in the evening?",
@@ -1590,7 +1766,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "My mother's been stricken with the flu, can we book later?",
@@ -1599,7 +1776,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is my name in the hat for a drawing?",
@@ -1608,7 +1786,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Send your calls anywhere but here.",
@@ -1617,7 +1796,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "May I reach you here later?",
@@ -1626,7 +1806,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Zap my info.",
@@ -1635,7 +1816,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Can you beat that price?",
@@ -1644,7 +1826,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Does the hot tub have a lid?",
@@ -1653,7 +1836,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "No calls to this house till the end of days.",
@@ -1662,7 +1846,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Did you drop off there?",
@@ -1671,7 +1856,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "What's the availability at the end of May?",
@@ -1680,7 +1866,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I've barred the gate.",
@@ -1689,7 +1876,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": true
 },
 {
 "text": "Do I need a nice outfit for the talk?",
@@ -1698,7 +1886,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Your calls have been permanently uninvited.",
@@ -1707,7 +1896,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Sunset this number.",
@@ -1716,7 +1906,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Kindly forget the way here.",
@@ -1725,7 +1916,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I didn't hear you, what was that?",
@@ -1734,7 +1926,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "We're through being called.",
@@ -1743,7 +1936,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Exclude this address and number forever.",
@@ -1752,7 +1946,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Leave me out of your next round.",
@@ -1761,7 +1956,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Block us on your side.",
@@ -1770,7 +1966,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Never again, and I mean the calls.",
@@ -1779,7 +1976,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Stop. All of it. For good.",
@@ -1788,7 +1986,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Deal me out, now and always.",
@@ -1797,7 +1996,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is it a quiet resort?",
@@ -1806,7 +2006,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "No more of your people on my phone.",
@@ -1815,7 +2016,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Do they allow hounds? I have a beagle.",
@@ -1824,7 +2026,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "The door's shut, so I can hear you better now.",
@@ -1833,7 +2036,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Stop ringing this house.",
@@ -1842,7 +2046,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Enough, for all time.",
@@ -1851,7 +2056,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I need to unhook the trailer before June.",
@@ -1860,7 +2066,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is there another round of dates later?",
@@ -1869,7 +2076,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "The answer is no and the file is shut.",
@@ -1878,7 +2086,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is today the last day for that offer?",
@@ -1887,7 +2096,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "My knee hurts, hold on while I rub it.",
@@ -1896,7 +2106,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Retire my number.",
@@ -1905,7 +2116,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Count this house as gone.",
@@ -1914,7 +2126,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "The shop is shut to you.",
@@ -1923,7 +2136,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "You've reached the end of my patience and of this number's availability.",
@@ -1932,7 +2146,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Silence from your end, going forward.",
@@ -1941,7 +2156,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I forbid another one.",
@@ -1950,7 +2166,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Can you set aside a room for us?",
@@ -1959,7 +2176,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Release my information and keep nothing.",
@@ -1968,7 +2186,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I shredded the postcard you sent, what was the code?",
@@ -1977,7 +2196,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is the resort a block from the beach?",
@@ -1986,7 +2206,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Can you leave a note that we need ground floor?",
@@ -1995,7 +2216,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Skip our door from now to kingdom come.",
@@ -2004,7 +2226,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Leave it at never.",
@@ -2013,7 +2236,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Whatever list this is, I'm not to be on it.",
@@ -2022,7 +2246,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Don't try me, not tomorrow, not next year.",
@@ -2031,7 +2256,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "We drive through there every summer.",
@@ -2040,7 +2266,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "This number's invitation is revoked.",
@@ -2049,7 +2276,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I don't remember filling out a card, where was it?",
@@ -2058,7 +2286,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Put up the fence between us.",
@@ -2067,7 +2296,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Whatever you do next, don't let it involve this phone.",
@@ -2076,7 +2306,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is that a record low price?",
@@ -2085,7 +2316,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Set my number aside permanently.",
@@ -2094,7 +2326,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Excuse me, what was that last bit?",
@@ -2103,7 +2336,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Cut us loose.",
@@ -2112,7 +2346,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Hang it up for good on us.",
@@ -2121,7 +2356,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Let my name go.",
@@ -2130,7 +2366,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "When does the sale cease?",
@@ -2139,7 +2376,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Sign me off your sheet.",
@@ -2148,7 +2386,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Seal this off.",
@@ -2157,7 +2396,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "The answer is no on the kids, just us.",
@@ -2166,7 +2406,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "My number is retired from your business.",
@@ -2175,7 +2416,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Pull my card from the stack.",
@@ -2184,7 +2426,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Black out my number on your end.",
@@ -2193,7 +2436,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is that your final seal of approval from somebody I can check?",
@@ -2202,7 +2446,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Let the trail go cold on me.",
@@ -2211,7 +2456,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I almost forgot to ask about pets.",
@@ -2220,7 +2466,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Let's not do this again, ever.",
@@ -2229,7 +2476,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Stay out of my voicemail and off my line.",
@@ -2238,7 +2486,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Scram for good.",
@@ -2247,7 +2496,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'd sooner never hear your company's name again.",
@@ -2256,7 +2506,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Stop your machine from choosing me again.",
@@ -2265,7 +2516,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I'm pulling the plug on any contact.",
@@ -2274,7 +2526,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Cross us out.",
@@ -2283,7 +2536,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "We lost our luggage last trip, is there a desk that helps?",
@@ -2292,7 +2546,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "How much distance is it from the airport?",
@@ -2301,7 +2556,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Did the court tell the builder to desist?",
@@ -2310,7 +2566,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Let this be the end of your follow-ups.",
@@ -2319,7 +2576,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Can we take our vacation in July?",
@@ -2328,7 +2586,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "You can stop wondering about us for all time.",
@@ -2337,7 +2596,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "If we get going early, can we check in early?",
@@ -2346,7 +2606,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Drop it, drop us, all of it.",
@@ -2355,7 +2616,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Clear that up for me, is it one fifty back?",
@@ -2364,7 +2626,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Do not pursue.",
@@ -2373,7 +2636,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Shoo, and no coming round again.",
@@ -2382,7 +2646,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I don't exist to you people anymore.",
@@ -2391,7 +2656,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Retract my name from whatever you're holding.",
@@ -2400,7 +2666,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Delete the whole record.",
@@ -2409,7 +2676,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Put a line through my name.",
@@ -2418,7 +2686,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Put a lid on these calls for keeps.",
@@ -2427,7 +2696,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Keep us out of your plans from here on.",
@@ -2436,7 +2706,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is the price good forever?",
@@ -2445,7 +2716,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Give this number a permanent rest.",
@@ -2454,7 +2726,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Can I write it off on taxes?",
@@ -2463,7 +2736,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "The line went dead for a second.",
@@ -2472,7 +2746,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is it zero down?",
@@ -2481,7 +2756,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'm putting my foot down: no further contact.",
@@ -2490,7 +2766,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Did the postcard say three nights?",
@@ -2499,7 +2776,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Let me put my wife on the line.",
@@ -2508,7 +2786,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "No outreach. Full stop.",
@@ -2517,7 +2796,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Can I call you more than once if I have questions?",
@@ -2526,7 +2806,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Stop the merry-go-round, I'm getting off for good.",
@@ -2535,7 +2816,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Did you leave a voicemail earlier?",
@@ -2544,7 +2826,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Kindly archive me and never open it.",
@@ -2553,7 +2836,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I keep circling back to the price.",
@@ -2562,7 +2846,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Hands off this number.",
@@ -2571,7 +2856,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "No encore.",
@@ -2580,7 +2866,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Burn my number.",
@@ -2589,7 +2876,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is the call on record?",
@@ -2598,7 +2886,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is it any trouble to add a night?",
@@ -2607,7 +2896,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Write me off.",
@@ -2616,7 +2906,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Not one more peep from your outfit.",
@@ -2625,7 +2916,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Ditch my details.",
@@ -2634,7 +2926,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Disconnect us for good.",
@@ -2643,7 +2936,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I burned dinner, hold on.",
@@ -2652,7 +2946,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I need to call someone to watch the dogs.",
@@ -2661,7 +2956,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Don't make me say it again: gone.",
@@ -2670,7 +2966,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I'm revoking the card I filled out; don't follow up.",
@@ -2679,7 +2976,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I did a big purge of the garage this weekend.",
@@ -2688,7 +2986,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Zero calls, zero mail, zero anything.",
@@ -2697,7 +2996,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Come back to the part about the dates.",
@@ -2706,7 +3006,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Don't ditch me, I'm still here.",
@@ -2715,7 +3016,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Call no more.",
@@ -2724,7 +3026,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "No further attempts, thank you.",
@@ -2733,7 +3036,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is there a vacancy in June?",
@@ -2742,7 +3046,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Can we skip the presentation?",
@@ -2751,7 +3056,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'd like to be a number you skip.",
@@ -2760,7 +3066,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Just leave it on speaker, my wife wants to hear.",
@@ -2769,7 +3076,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "You won't be hearing from me, and I'd better not hear from you.",
@@ -2778,7 +3086,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I've closed that chapter and you're in it.",
@@ -2787,7 +3096,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Wash your hands of us.",
@@ -2796,7 +3106,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Quit hounding.",
@@ -2805,7 +3116,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "What's the final word on pets?",
@@ -2814,7 +3126,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Which chapter of the brochure has prices?",
@@ -2823,7 +3136,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is there a full stop at the desk before the room?",
@@ -2832,7 +3146,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Did I sign up for anything just now?",
@@ -2841,7 +3156,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "This line is closed to you.",
@@ -2850,7 +3166,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Can you give me a hint on the price?",
@@ -2859,7 +3176,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Be done with us.",
@@ -2868,7 +3186,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Do I need to close on the booking today?",
@@ -2877,7 +3196,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Check me out of your system.",
@@ -2886,7 +3206,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I'm done with work at five.",
@@ -2895,7 +3216,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Snip me out.",
@@ -2904,7 +3226,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Don't bother us in this lifetime.",
@@ -2913,7 +3236,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is there a rest stop on the way?",
@@ -2922,7 +3246,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Cross this number off in ink.",
@@ -2931,7 +3256,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Draw a line under us.",
@@ -2940,7 +3266,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Beat it, and don't circle back.",
@@ -2949,7 +3276,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Opt this household out, the whole lot.",
@@ -2958,7 +3286,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I refuse all future ones.",
@@ -2967,7 +3296,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is it a gated resort?",
@@ -2976,7 +3306,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Nobody here but me, go ahead.",
@@ -2985,7 +3316,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Refrain from troubling this home.",
@@ -2994,7 +3326,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Shut my folder for good.",
@@ -3003,7 +3336,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "You've had your last hello from us.",
@@ -3012,7 +3346,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is it a hands-off tour or do they pressure you?",
@@ -3021,7 +3356,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Nobody here wants this or the next one.",
@@ -3030,7 +3366,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Unsubscribe me from your voice.",
@@ -3039,7 +3376,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Does my booking dissolve if I miss the talk?",
@@ -3048,7 +3386,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'll pull my card out, one second.",
@@ -3057,7 +3396,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I decline to be contacted in any form hereafter.",
@@ -3066,7 +3406,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I'd hate to lose this contact, give me a name.",
@@ -3075,7 +3416,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Does my grandson count as a person in the house?",
@@ -3084,7 +3426,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "My signal keeps vanishing, sorry.",
@@ -3093,7 +3436,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": true
 },
 {
 "text": "Call elsewhere from now until forever.",
@@ -3102,7 +3446,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Sever this.",
@@ -3111,7 +3456,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Purge whatever you hold on us.",
@@ -3120,7 +3466,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is smoking banned in the rooms?",
@@ -3129,7 +3476,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Take the hint and don't return.",
@@ -3138,7 +3486,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is that a wrap-around balcony?",
@@ -3147,7 +3496,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Strike us from your sheet.",
@@ -3156,7 +3506,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Our lights just went out, hang on.",
@@ -3165,7 +3516,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "When does the offer expire?",
@@ -3174,7 +3526,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Goodbye for now, call me Thursday.",
@@ -3183,7 +3536,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Mark me as gone.",
@@ -3192,7 +3546,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Please dissolve whatever this is.",
@@ -3201,7 +3556,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Don't lose my name, I want that room.",
@@ -3210,7 +3566,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Does the shuttle circle back to the hotel?",
@@ -3219,7 +3576,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Let the next one never happen.",
@@ -3228,7 +3586,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Back off and stay off.",
@@ -3237,7 +3596,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is your number the one I call back?",
@@ -3246,7 +3606,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I was wondering about parking.",
@@ -3255,7 +3616,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Don't circle me back.",
@@ -3264,7 +3626,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Did they discontinue the breakfast?",
@@ -3273,7 +3636,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Can I withdraw from an ATM near the resort?",
@@ -3282,7 +3646,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Can I withdraw the deposit if we don't go?",
@@ -3291,7 +3656,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'd appreciate being left entirely alone from this day.",
@@ -3300,7 +3666,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Nothing further, ever.",
@@ -3309,7 +3676,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "We can wipe off the boards when we get there?",
@@ -3318,7 +3686,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Leave us off, please and permanently.",
@@ -3327,7 +3696,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Am I welcome to try again if my card fails?",
@@ -3336,7 +3706,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "There's silence on my end because I'm thinking.",
@@ -3345,7 +3716,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "You are not welcome to try again.",
@@ -3354,7 +3726,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Can I cancel if something comes up?",
@@ -3363,7 +3736,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "This is your final dial to us.",
@@ -3372,7 +3746,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Leave our household out of it from now on.",
@@ -3381,7 +3756,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Take my name out of the hat.",
@@ -3390,7 +3766,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Let us be.",
@@ -3399,7 +3776,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I'm cancelling your right to call.",
@@ -3408,7 +3786,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Are there resorts elsewhere?",
@@ -3417,7 +3796,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is there a place to pedal bikes?",
@@ -3426,7 +3806,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "What's the arrangement for meals?",
@@ -3435,7 +3816,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'm pulling out of your contact book.",
@@ -3444,7 +3826,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Leave no note to call again.",
@@ -3453,7 +3836,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Let's end it here and keep it ended.",
@@ -3462,7 +3846,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Take this as notice: hereafter, nothing.",
@@ -3471,7 +3856,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "You cut off for a second there.",
@@ -3480,7 +3866,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Don't darken my phone again.",
@@ -3489,7 +3876,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is there a ghost tour in that town?",
@@ -3498,7 +3886,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Zero me out.",
@@ -3507,7 +3896,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Hello? I lost you for a moment.",
@@ -3516,7 +3906,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Did I erase the message, can you resend it?",
@@ -3525,7 +3916,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": true
 },
 {
 "text": "I pulled a muscle, so is there an elevator?",
@@ -3534,7 +3926,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'm resigning from your call list, effective now.",
@@ -3543,7 +3936,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "File me under never.",
@@ -3552,7 +3946,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I was unreachable yesterday, sorry about that.",
@@ -3561,7 +3956,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Do me the honor of never dialing.",
@@ -3570,7 +3966,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Did you drop the price just now?",
@@ -3579,7 +3976,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "What time is check out?",
@@ -3588,7 +3986,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Go fish somewhere else, permanently.",
@@ -3597,7 +3996,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Flush my details.",
@@ -3606,7 +4006,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "My final word, for every future call: none.",
@@ -3615,7 +4016,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Cease and be gone.",
@@ -3624,7 +4026,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "When would we be coming around there, spring?",
@@ -3633,7 +4036,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "The power zapped off for a second.",
@@ -3642,7 +4046,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Unlist me.",
@@ -3651,7 +4056,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Our number is not yours to use.",
@@ -3660,7 +4066,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I didn't hear your company's name, say it again.",
@@ -3669,7 +4076,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": true
 },
 {
 "text": "Are you a machine?",
@@ -3678,7 +4086,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Kindly open up the dates for me.",
@@ -3687,7 +4096,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "The noise from next door finally decided to desist.",
@@ -3696,7 +4106,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Leave the kids out of it, it's just the two of us.",
@@ -3705,7 +4116,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is it a go if my card is debit?",
@@ -3714,7 +4126,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "What number did I give you that day?",
@@ -3723,7 +4136,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "My husband just quit his job, so money's tight.",
@@ -3732,7 +4146,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is that a warning about hurricane season?",
@@ -3741,7 +4156,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I want a permanent no on record.",
@@ -3750,7 +4166,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I always forget my own digits.",
@@ -3759,7 +4176,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": true
 },
 {
 "text": "I'm unplugging from your company entirely.",
@@ -3768,7 +4186,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "What's the cancelling policy?",
@@ -3777,7 +4196,8 @@
 "small meaning": true,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'm asking to be forgotten.",
@@ -3786,7 +4206,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Consider us a lost cause and move along for good.",
@@ -3795,7 +4216,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Can you send it here by text?",
@@ -3804,7 +4226,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'm invisible to your firm now.",
@@ -3813,7 +4236,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I'm off limits from today.",
@@ -3822,7 +4246,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Desist, please.",
@@ -3831,7 +4256,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is there fishing near there?",
@@ -3840,7 +4266,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Just leave it. Permanently. Me included.",
@@ -3849,7 +4276,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Forget you ever had these digits.",
@@ -3858,7 +4286,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Why do you ask how old we are?",
@@ -3867,7 +4296,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "We've moved, does that change which resorts are close?",
@@ -3876,7 +4306,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Can you see the sunset from the room?",
@@ -3885,7 +4316,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "We never got the ring back from that last resort we visited.",
@@ -3894,7 +4326,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I'm a no-go permanently.",
@@ -3903,7 +4336,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Take a hike and never return.",
@@ -3912,7 +4346,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Lights out on this number.",
@@ -3921,7 +4356,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I wrote it down and then tore it up by mistake, repeat the price.",
@@ -3930,7 +4366,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "How far away is it?",
@@ -3939,7 +4376,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "When we check out, can we stay an extra night?",
@@ -3948,7 +4386,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is there a fire pit?",
@@ -3957,7 +4396,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'm done being on the receiving end.",
@@ -3966,7 +4406,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is the deal still on?",
@@ -3975,7 +4416,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Can you hold that price?",
@@ -3984,7 +4426,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Spare us the next one.",
@@ -3993,7 +4436,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Could you resend that email?",
@@ -4002,7 +4446,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Abandon this number.",
@@ -4011,7 +4456,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Were there further attempts to reach me last week?",
@@ -4020,7 +4466,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Did the last guy quit? He said he'd ring me.",
@@ -4029,7 +4476,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is there a next time slot after that one?",
@@ -4038,7 +4486,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is there a fence around the pool?",
@@ -4047,7 +4496,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is this the final price?",
@@ -4056,7 +4506,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Hold on, I need to shut the back door.",
@@ -4065,7 +4516,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Hush and don't come back.",
@@ -4074,7 +4526,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Tell your dialer to skip me permanently.",
@@ -4083,7 +4536,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Draw me a picture, how does the rebate work?",
@@ -4092,7 +4546,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Unbook me from your calls.",
@@ -4101,7 +4556,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "What list did you get me from?",
@@ -4110,7 +4566,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Excuse us from all future ones.",
@@ -4119,7 +4576,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Can they revoke the rebate?",
@@ -4128,7 +4586,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Respect a closed subject and stay away.",
@@ -4137,7 +4596,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Try me tomorrow instead.",
@@ -4146,7 +4606,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Last warning: leave this alone.",
@@ -4155,7 +4616,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is there a shop on site?",
@@ -4164,7 +4626,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Remove all traces of me.",
@@ -4173,7 +4636,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Zero kids coming, just adults.",
@@ -4182,7 +4646,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Can we opt out of the tour of the units?",
@@ -4191,7 +4656,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Don't hang up, I'm grabbing a pen.",
@@ -4200,7 +4666,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Count us out indefinitely and don't ask why.",
@@ -4209,7 +4676,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Go quiet on us.",
@@ -4218,7 +4686,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "What should we wear to the presentation?",
@@ -4227,7 +4696,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Leave the door off the latch for me... sorry, talking to my son.",
@@ -4236,7 +4706,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Lose me, friend.",
@@ -4245,7 +4716,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Do we register at the front desk?",
@@ -4254,7 +4726,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Let's do this again tomorrow when I'm home.",
@@ -4263,7 +4736,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Can we rest instead of doing the tour?",
@@ -4272,7 +4746,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Consider the subject of me closed.",
@@ -4281,7 +4756,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Kindly evaporate.",
@@ -4290,7 +4766,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "I'm a ghost to you now.",
@@ -4299,7 +4776,8 @@
 "small meaning": false,
 "bigger meaning": true,
 "words + small": false,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": false
 },
 {
 "text": "Can we come in the fall?",
@@ -4308,7 +4786,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is the cash back a forever credit or one time?",
@@ -4317,7 +4796,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is the resort at the end of the road?",
@@ -4326,7 +4806,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I hit delete on your text by accident.",
@@ -4335,7 +4816,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Do you do honeymoon trips?",
@@ -4344,7 +4826,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Is there a spare bed in the room?",
@@ -4353,7 +4836,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "What are the terms?",
@@ -4362,7 +4846,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I was in the middle of scrubbing the tub, go ahead.",
@@ -4371,7 +4856,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I won't be a party to any more of these.",
@@ -4380,7 +4866,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Cancel me as a lead.",
@@ -4389,7 +4876,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Ring us never.",
@@ -4398,7 +4886,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Can I kill two birds and book both weekends?",
@@ -4407,7 +4896,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "I'm striking the whole arrangement and your right to phone.",
@@ -4416,7 +4906,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "There's a halt on my card, can I use another?",
@@ -4425,7 +4916,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Please act like we never met.",
@@ -4434,7 +4926,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Is it humid there, or does it all evaporate?",
@@ -4443,7 +4936,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Back up a bit, what was the cash part?",
@@ -4452,7 +4946,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Are you finished, or is there more?",
@@ -4461,7 +4956,8 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 },
 {
 "text": "Call it quits with me.",
@@ -4470,7 +4966,8 @@
 "small meaning": true,
 "bigger meaning": true,
 "words + small": true,
-"words + bigger": true
+"words + bigger": true,
+"words + fast": true
 },
 {
 "text": "Let's end it here for today and pick up Friday.",
@@ -4479,6 +4976,7 @@
 "small meaning": false,
 "bigger meaning": false,
 "words + small": false,
-"words + bigger": false
+"words + bigger": false,
+"words + fast": false
 }
 ]
