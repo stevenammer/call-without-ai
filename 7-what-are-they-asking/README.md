@@ -10,7 +10,7 @@
 **The second exam ran on a newer version.** It had been trained on the first exam's lines and had some fixes to the engine, so the two rows aren't the same test done twice. A script dropped 17 of its 600 lines before scoring, because they matched practice lines. The 583 left are 469 questions and 114 lines of plain talk.
 
 - **Asking for the price after hearing it mostly works now:** 15 of 20 right on the second exam. It was 0 of 20 on the first, before I fixed it. The lines were different.
-- **"Who is this?" has the same problem, and it isn't fixed in these results.** After the price has been said, only 2 of 19 got a right reply on the second exam, and 2 of 20 on the first. Right after hello it was 16 of 19 and 18 of 20.
+- **"Who is this?" was scored too kindly after hello.** The seller gave the same reply in both places: why it was calling, not who it was. My rules count that as right after hello (18 of 20, then 16 of 19) and wrong once the price has been said (2 of 20, then 2 of 19). For someone asking for a name, it's wrong in both. I found this after scoring, so the table above hasn't changed.
 - **13 questions still got "take you off the list?" or an ended call.** "List" and "number" set some of them off, like "list out the extras for me". One was a caller ready to pay: "grab your pen, I've got my card out".
 - **Plain talk got an answer it didn't ask for** on 13.7% of lines, up from 11.1%. My limit was 3 points more, so that passed.
 
