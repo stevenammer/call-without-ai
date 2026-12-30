@@ -1,5 +1,20 @@
 # Can it tell what a caller is asking about?
 
+**The gain is real on two exams from two writers, and it still fails my rules both times.** Right replies to questions went up about 28 points on each. But too many questions still got "take you off the list?" or an ended call. My limit is 2%.
+
+| Exam | Questions | Right before | Right after | Gain (95% range) | List question or ended call |
+|---|---:|---:|---:|---:|---:|
+| First | 480 | 38.0% | 66.3% | +28.3 (23.9 to 32.6) | 3.8% |
+| Second, another writer | 469 | 42.6% | 71.4% | +28.9 (24.4 to 33.2) | 2.8% |
+
+**The second exam ran on a newer version.** It had been trained on the first exam's lines and had some fixes to the engine, so the two rows aren't the same test done twice. A script dropped 17 of its 600 lines before scoring, because they matched practice lines. The 583 left are 469 questions and 114 lines of plain talk.
+
+- **Asking for the price again now works:** 15 of 20 right on the second exam. It was 0 of 20 on the first, before I fixed it.
+- **"List" and "number" still trip it.** "List out the extras for me" and "say the rebate number again" both got "take you off the list?"
+- **Plain talk got an answer it didn't ask for** on 13.7% of lines, up from 11.1%. My limit was 3 points more, so that passed.
+
+## The first exam
+
 **Much better on this exam, but it fails my rules.** The exam was 600 new lines, 480 of them questions, from a writer whose lines it never trained on. Right replies to the questions went from 38.0% to 66.3%. My rule allowed 2% of questions to get "take you off the list?" or an ended call. It was 3.8%.
 
 | Measure | Before | New | My rule |

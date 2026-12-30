@@ -1,4 +1,4 @@
-"""Recounts the exam from exam.jsonl. Standard library only."""
+"""Recounts both exams from exam.jsonl and exam-2.jsonl. Standard library only."""
 import json, random
 from pathlib import Path
 R = [json.loads(l) for l in (Path(__file__).resolve().parent / 'exam.jsonl').read_text().splitlines() if l.strip()]
@@ -15,3 +15,14 @@ d = [right(r, 'new') - right(r, 'before') for r in Q]; g = random.Random(2026)
 b = sorted(100 * sum(g.choices(d, k=len(d))) / len(d) for _ in range(2000)); print('gain', round(100 * sum(d) / len(d), 1), '95% range', round(b[50], 1), 'to', round(b[1949], 1))
 for t in sorted({r['topic'] for r in Q}, key=lambda t: -m(right, [r for r in Q if r['topic'] == t], 'new')):
     L = [r for r in Q if r['topic'] == t]; print(f"{t:16s}{m(right, L, 'before'):6} to {m(right, L, 'new')}")
+
+print('--- second exam')
+R = [json.loads(l) for l in (Path(__file__).resolve().parent / 'exam-2.jsonl').read_text().splitlines() if l.strip()]
+Q = [r for r in R if r['topic'] != 'none']; N = [r for r in R if r['topic'] == 'none']; assert (len(Q), len(N)) == (469, 114)
+out = {w: (m(right, Q, w), m(listed, Q, w), m(plain, N, w)) for w in ('before', 'new')}; print(out)
+assert out == {'before': (42.6, 3.0, 11.1), 'new': (71.4, 2.8, 13.7)}
+d = [right(r, 'new') - right(r, 'before') for r in Q]; g = random.Random(2026)
+b = sorted(100 * sum(g.choices(d, k=len(d))) / len(d) for _ in range(2000)); print('gain', round(100 * sum(d) / len(d) + 1e-9, 1), '95% range', round(b[50], 1), 'to', round(b[1949], 1))
+TEN = 'cashback_how change_dates hotel payment deadline writing access party eligibility other'.split()
+for name, L in (('no facts to give', [r for r in Q if r['topic'] in TEN]), ('an answer to give', [r for r in Q if r['topic'] not in TEN])): print(name, len(L), m(right, L, 'before'), 'to', m(right, L, 'new'))
+print('price asked after the price', sum(r['new after a price'].startswith('right') for r in Q if r['topic'] == 'price'), 'of 20')

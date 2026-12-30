@@ -10,7 +10,7 @@ More than I expected, but not a call you'd put a real person on. Ordinary code c
 | [4. Stop calling me](4-stop-calling-me/) | Does it hear “don't call again” in unusual words? | From 118 of 200 ignored to 13, on an exam I'd reused | **not good enough**, see study 8 |
 | [5. Recorded lines](5-recorded-lines/) | Can recorded sentences be joined fast enough? | In eight whole calls, all 71 replies were ready within half a second. Made live, 17 of 41 took longer than 600 ms | **yes** for speed, nobody has judged the sound |
 | [6. Getting ready early](6-getting-ready-early/) | Does following the caller's words beat five guesses? | Up 3.0 and 0.1 points. Doing both got the most ready | **no** by itself |
-| [7. What are they asking?](7-what-are-they-asking/) | Can it tell which question a caller is asking? | Right replies went from 38.0% to 66.3% on a fresh exam, but 3.8% of questions still got the "take you off the list?" question or an ended call | **not yet**, my limit was 2% |
+| [7. What are they asking?](7-what-are-they-asking/) | Can it tell which question a caller is asking? | About 28 points better on two fresh exams from two writers (now 71.4% right), but 2.8% of questions still got the "take you off the list?" question or an ended call | **not yet**, my limit was 2% |
 | [8. A fresh stop exam](8-stop-fresh-exam/) | Does "stop calling me" hold up on new lines? | Ignored 30 of 200, and my limit was 5 | **no** |
 
 I had this idea about ten years ago. AI wrote the made-up callers and marked replies. In the call itself, ordinary code picks what to say. No real callers, recordings or customer data were used.

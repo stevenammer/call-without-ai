@@ -20,3 +20,15 @@ A line's also_ok labels count too.
 **Note, 5:40 PM, after the early look:** on Codex sol's 300 lines the frozen version went from 35.2% to 44.8% right (+9.6), and 3.3% of questions still got the stop question or an ended call. Both would miss the pass rules. It settles nothing, as written above. I'm now reading those 300 lines, so they're practice from here on. The reader will be improved and frozen again before Dots' exam is scored, once.
 
 **Note, 5:50 PM, before Dots' exam is scored:** the reader now uses separate bars for a question mark, asking words without one, and the rest. It was retrained on 8,102 practice lines (the 300 early-look lines included). With those 300 left out of training it got 35.0% to 56.9%, but I'd read them while tuning. Engine commit ad1057d, frozen in `FROZEN-t10.sha256`. New guess: gain of 17 points, list or ended 1.8%, plain talk up 3 points, so a coin flip on the last one.
+
+## Result (scored once, Dec 29, 5:49 PM, engine ad1057d)
+Right replies to questions 38.0% to 66.3% (passed the 15-point bar). List question or ended call on 3.8% of questions (limit 2%): **failed overall**. T10 is now practice. Next exam: Instinct's I73, unread, on engine 18a4d6a (`FROZEN-round3.sha256`).
+
+## Round 3, rules written before I73 is downloaded (Dec 29, 2026, evening)
+**Exam:** Instinct's I73, 600 lines, sealed. None of Instinct's lines trained the topic reader. (Its stop lines did train the stop hint.) Same labels, places and pass marks as before: 15 points better, list or ended at 2% or less of questions, plain talk up by 3 points or less.
+**Before scoring:** a script drops any exam line that matches a practice line after lowercasing and removing punctuation, and reports how many. Nobody reads them.
+**Frozen version:** the engine commit made after the full test suite passes, in `FROZEN-i73.sha256`.
+**Guess:** 37% to 65%, list or ended 1.7%. A coin flip on the 2% limit.
+
+## Round 3 result (scored once, Dec 29, 7:01 PM, engine 363b1b8)
+Right 42.6% to 71.4% (+28.9): passed. List or ended 2.8% (limit 2%): **failed**. Plain talk 11.1% to 13.7%: passed. 17 lines dropped as matching practice. I73 is now practice.
