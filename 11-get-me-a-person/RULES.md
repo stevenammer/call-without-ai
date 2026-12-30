@@ -25,3 +25,15 @@ Engine 7471a53, against d088a4f. Same limits as I89: at most 5% of requests miss
 ## P1 result, scored once at 10:29 PM
 Rules on the new engine: missed 15.5% (limit 5%), wrongly handed over 0% (limit 2%), list or ended 7.5 to 8% (limit 5%): **failed**. The engine before (d088a4f): 17.5%, 12.5%, 8.5 to 9%. **The meaning model earned its place:** the rules' misses fell from 30 to 4 of 200, with 3 of 200 needless offers (limit 3%). That's counted beside the engine, not inside it.
 **Wired in, on the same lines, so practice:** first 20 of 200 missed, because a weak stop hint or a topic guess won. After a fix, 11 (5.5%), 0 wrongly handed over, 5.5% list or ended.
+
+## G48 (asking again, tired or driving people), unopened. Rules written 11:13 PM
+Before = 843dfa0, after = 5ef7b9f (the same engine plus training on G37, I90, I83). Scored like I90. **Pass:** after is at least 80% right and at least 8 points over before; at most 2% asked about the list or ended. **Guess:** 72% before, 86% after, 1%. Gemini also wrote G37, which is in the training, so this is the easy half of the question; a new writer's exam comes after.
+
+## G48 result, scored once at 11:14 PM: passed
+Mid script 64.0% before, 86.0% after (limit 80%, and 8 points). List or ended 2.0% before, 1.3% after (limit 2%). None of the lines were in the training, and one was close to one. Weakest: the total to pay, 7 of 15.
+
+## P2 (asking again, a writer the engine has never trained on for this: Codex). Rules written 11:13 PM, before it exists
+Before = 843dfa0, after = 5ef7b9f. **Pass:** at least 80% right and 8 points over before, at most 2% of those asked about the list or ended, at most 5% of the "none" lines. **Guess:** 62% before, 80% after, 2%, 9%: a near miss on the last one.
+
+## P2 result, scored once at 11:24 PM: failed, with the main gain real
+Mid script 69.8% before, 83.3% after (limits 80% and 8 points: passed). List or ended on those: 6 of 245, 2.4%, both engines (limit 2%: failed). "None" lines asked or ended: 20 of 55, 36.4%, both engines (limit 5%: failed badly). Scored without the small model, as written. P2 is practice now.

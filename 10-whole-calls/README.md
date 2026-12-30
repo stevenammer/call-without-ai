@@ -1,5 +1,7 @@
 # Score whole calls, not single lines
 
+*Updated the same night: two more sets of fresh calls, and it failed both. They're below the first test.*
+
 **One bad moment per call ruins the call, and a test on single lines hides it.** On 60 fresh made-up calls, the engine asked "want us to take you off our calling list?" of somebody who hadn't asked for that on only 22 of 455 caller lines, under 5%. That sounds fine. It was 19 of the 60 calls.
 
 I'd been scoring single lines for days. Then I ran 30 long made-up calls and found that 17 of the 18 that ended as "the customer asked us to stop" were wrong. Nobody had asked. So I wrote rules for a whole-call test, had a different AI write 60 new calls, and scored them once.
@@ -23,13 +25,33 @@ Single lines never showed these at all:
 - **Three people were turned away who shouldn't have been.** The seller checks three things, one of them that you don't work for the company. "Nope, not an employee there" and "I work at the public library" were taken as failing it. So was "I don't have my card handy."
 - **24 of 60 calls went to a person,** mostly because the caller answered a question before it was asked, or answered half of it.
 
-Both are fixed since, using these calls, so I can't use them to say how well. A new set is being written.
+I fixed both, using these calls. Then I tested the fixes on new ones, twice.
+
+## Then it failed twice on fresh calls
+
+Two more sets of 60 calls, from the same AI writer, each with rules written before the calls existed. This time some callers really did work for the company, and some asked for a person. The small model was on throughout.
+
+| | Set 2: before | after | Set 3: before | after | My limit |
+|---|---:|---:|---:|---:|---:|
+| Calls with a needless "off our list?" | 16 | **17** | 19 | **14** | 6 |
+| Given to a person for no reason | 8 | **6** | 22 | **16** | 9 |
+| Employees turned away, of 6 | 0 | **0** | 3 | **5** | 5 |
+| Turned away by mistake | 0 | 0 | 0 | 0 | 1 |
+| Stops heard, of those it got to | 4 of 4 | 4 of 4 | 5 of 5 | 6 of 6 | miss 1 at most |
+
+"Before" and "after" are different engines in each set, because I fixed things in between. Set 3's "before" is set 2's "after".
+
+- **Set 2 fell to one kind of line.** "I've never worked for your company" is the right answer to the seller's own question. The small model heard "stop calling" in it, because nothing like it was in its practice. That was 12 of the 17.
+- **I fixed that, and set 2 dropped to 3 needless calls.** Then set 3 came in at 14. "I have no role at your firm." "I was never on your payroll." Rules written from one set of calls mostly fit that set.
+- **So 5 of 60, my pass at the top of this page, was partly luck of the draw.** Set 1 didn't have many lines like these.
+
+The next try teaches the small model these answers instead of adding rules, since that's what carried over to a new writer in [study 11](../11-get-me-a-person/).
 
 ## Limits
 
-- All 60 calls were written by one AI. The caller's lines are fixed, so nobody reacts to what the seller says.
+- All 180 calls were written by one AI. The caller's lines are fixed, so nobody reacts to what the seller says.
 - When the seller asked about the list for no reason, my test had the caller say "No." and carry on. A real person might hang up. I also ran a harsher version, where the caller just goes on with their next line. There, 16 calls ended as a stop with the small model, 21 without it and 26 before. At most 13 to 15 should.
-- 15 stop requests is few.
+- 15 stop requests is few, and in sets 2 and 3 most calls were over before the caller got to theirs.
 - The small model is still switched off, and no real person has been called.
 
-`python3 check.py` recounts the table from [calls.json](calls.json). It can't rerun the engine, which is private. [The rules](RULES.md), written before the calls were opened.
+`python3 check.py` recounts both tables from [calls.json](calls.json) and [calls-2-and-3.json](calls-2-and-3.json). It can't rerun the engine, which is private, and it can't check the 12 or the 3. The rules, written before the calls were opened: [set 1](RULES.md), [set 2](RULES-2.md), [set 3](RULES-3.md).

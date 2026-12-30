@@ -1,0 +1,7206 @@
+{
+"exam A": [
+{
+"text": "Sorry I'm beat after a double shift, what was that price again?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Hold on let me grab a pen, repeat the dollar amount?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Eyes half shut here, did you say two forty-nine?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Merging onto the interstate, say the cost one more time.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing on the back of an envelope, how much again?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Long day at the warehouse, run that total by me again.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Truck passed me on the left, missed the price.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Jotting this in my notebook, what's the full total?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Too tired to do math, remind me what leaves my account.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Just turned down the radio in traffic, how much is it?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Pen ran out of ink, say the price again please.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Yawning through this, tell me the package price again.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Red light finally, give me the cost quick.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Putting a box around the number, confirm it's $249?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "My brain is mush tonight, what's the upfront charge?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Siren just flew past my window, repeat the price.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Scribbling on a napkin, how much for both of us?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Running on three hours sleep, say that figure slower.",
+"topic": "price",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Wipers are roaring in the rain, what was the cost?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing the heading on my pad, total before cash back?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Just got off a twelve-hour shift, how much again?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Taking an exit ramp, hit me with the price again.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "My handwriting's messy, did I write 249 right?",
+"topic": "price",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Half asleep on the recliner, repeat the dollar figure.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Crossing a loud bridge in the car, price again?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Found a working marker, give me the package price.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Exhausted today, remind me if that's the whole bill.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Bluetooth crackled at the light, say the price again.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Putting this on my fridge pad, what's the price?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Rough night with the baby, missed what it costs.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Driving through rain, which months did you say?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Got my wall calendar open, repeat the five months.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Too tired to remember, run the open months again.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Missed the exit talking, which months are open?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Circling them on my desk pad, say the months slower.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Eyes burning after work, was September in there?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Road noise drowned you out, list the open months.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing the spring months down, March, April, and what else?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Brain fog tonight, remind me which fall months work.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "At a drive-thru speaker, repeat the travel months.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Switched to a sticky note, say the months one more time.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Can barely keep my eyes open, which months again?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Car ahead slammed brakes, missed the end of the dates.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Spelling them out on paper, list the open months.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Beat from yard work, refresh my memory on the months.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Turned off the AC in the truck, open months again?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Got my blue pen ready, read me the allowed months.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Just crawled into bed, say the months once more.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Bumper-to-bumper traffic, which months were okay?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing beside my coffee mug, repeat the open dates.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Sleepy here, did you include October or not?",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Pulling into the gas station, say the months again.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Drawing a line under spring, what are the fall ones?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Long shift on my feet, list the dates one more time.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Window's cracked on the highway, repeat the months.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Filling in my planner boxes, give me all five months.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Tired as a dog, was May definitely open?",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "GPS just yelled turn left, say the months again.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing small on a receipt, repeat the open window.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Foggy head after my nap, what months can we pick?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Yawning again, how much cash back did you say?",
+"topic": "cashback_amount",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Pulling into traffic, repeat the rebate amount.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing a line for rebate, how much comes back?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Too beat to follow fast, how do we get the $150?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Truck honked right on cue, how does cash back work?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Making a star on my pad, remind me the rebate sum.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Half asleep here, when do they hand over the cash back?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "On the bridge again, say the cash back number.",
+"topic": "cashback_amount",
+"before": {
+"right": false,
+"stop": true
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Jotting down the catch, how do we collect the $150?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Long day, remind me if it's $150 cash back.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "GPS cut in mid-sentence, explain the rebate again.",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Double-checking my notes, cash back figure again?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Eyes drooping, do we get the rebate right after?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Driving past construction, how much back again?",
+"topic": "cashback_amount",
+"before": {
+"right": false,
+"stop": true
+},
+"after": {
+"right": false,
+"stop": true
+}
+},
+{
+"text": "Writing the rules neatly, how is the cash back paid?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Dead tired tonight, what was the cash back amount?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "At a noisy toll booth, how do we earn the rebate?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Pen skipped on that digit, say the rebate number.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Barely awake, remind me what triggers the $150.",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Switching lanes, repeat the cash back dollar amount.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing under $249, how do they send the cash back?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Worn out from errands, say the rebate sum again.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Wind hitting my car mic, how does the $150 work?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Flipping to a clean page, rebate amount once more?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Long commute home, remind me when the rebate hits.",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Half listening in bed, was it $150 back?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Parked crooked, tell me again how to claim cash back.",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Underlining the money part, how much cash back?",
+"topic": "cashback_amount",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tired brain here, do both of us go for the rebate?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Static on the car speaker, repeat the rebate figure.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Beat from work, how long is that presentation again?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Driving in heavy rain, repeat the meeting length.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing the time block down, how many hours is it?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Eyes half closed, two hours for the talk, right?",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Honking behind me, say the presentation length again.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Putting this on my notepad, how long is the tour?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Too sleepy to guess, remind me how long we sit there.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Slowing for a school zone, repeat the pitch length.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Smudged my ink, was that a two-hour presentation?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Wiped out tonight, run the tour length past me again.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Gravel road noise, how long is the required talk?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing the schedule notes, how many hours total?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Late night shift fatigue, confirm it's two hours.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Waiting on a train crossing, repeat the tour time.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Jotting beside the date, presentation duration again?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Head hurts from staring at screens, how long is it?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Turned down the defroster, say how long the talk runs.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Making a little box on paper, two hours flat?",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Rough afternoon, remind me the meeting duration.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Rolling through downtown, how long is the pitch?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Double-checking what I wrote, two hours right?",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Almost asleep on the sofa, presentation length again?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Detour sign ahead, repeat how long that meeting is.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing the rules neatly, how long are we in there?",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Tired eyes here, say the timeshare talk length.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Car phone echoed, how long is the presentation?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Fixing my note card, two hours or ninety minutes?",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Long week caught up with me, repeat the duration.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Passing a semi truck, how many hours is the pitch?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Pen finally writing, confirm the tour length.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Too tired to remember names, who's calling again?",
+"topic": "who",
+"before": {
+"right": false,
+"stop": true
+},
+"after": {
+"right": false,
+"stop": true
+}
+},
+{
+"text": "In rush hour traffic, say your company name again.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing the top line of my note, who is this?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Half asleep answering, repeat your name please.",
+"topic": "who",
+"before": {
+"right": false,
+"stop": true
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tire noise drowned you out, who am I talking to?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Spelling it on the envelope, what company is this?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Brain's fried after work, remind me who's on the line.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Turning into my driveway, who are you with again?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Jotting the sender name, repeat the vacation club.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Rough night, no sleep, say your business name again.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Highway wind is loud, who did you say is calling?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Got a sharp pencil now, tell me your name again.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Wiped out on the couch, what company are you with?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Red light stopped me, repeat who's calling.",
+"topic": "who",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing this next to the phone, company name again?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Sleepy voice here, who's sponsoring this offer?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "At a noisy crosswalk light, repeat your name.",
+"topic": "who",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Starting a fresh index card, who is calling?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Dog tired today, remind me of your company name.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Swerved around a pothole, who did you say this is?",
+"topic": "who",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Putting quotes around it, say the club name slower.",
+"topic": "who",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Barely awake here, refresh me on who's calling.",
+"topic": "who",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Pulling out of the lot, repeat your business name.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Crossed out the wrong spelling, company name again?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Long shift fog, tell me your first name again.",
+"topic": "who",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Car Bluetooth lagged, who am I speaking with?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing it above the price, who's calling?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tired eyes, remind me which club this is.",
+"topic": "who",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Bumpy road right now, repeat your company name.",
+"topic": "who",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Wrapping up my note pad, who did you say you are?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Beat tired after cooking, say the package price again.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Stopped behind a garbage truck, what was the cost?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Flipping my notebook open, repeat $249?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Drained from errands all day, remind me the upfront price.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Turned onto the bumpy street, say that price again.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Got a fresh pencil, what's the total bill before rebate?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Eyes barely open here, repeat the dollar amount.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Rain hammering the roof of the car, how much again?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing the cost in red ink, say it slower.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Rough night sleeping, tell me again what it costs.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Checking my blind spot, missed the price you said.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Jotting down the net number, total minus rebate again?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Pooped out tonight, remind me the package rate.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Wind howling past the driver window, price again?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Drawing a dollar sign, repeat that figure for two.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Head heavy after a long day, how much was it?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Waiting on a green arrow, give me the cost once more.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing beside the calendar, $249 total right?",
+"topic": "total",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Zone out fatigue kicked in, repeat the price.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Car ahead kicked up gravel, say the price again.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Pen clicked out, run the dollar figure again.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Just finished a double shift, what's the full total?",
+"topic": "total",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Exiting the parking deck, price one more time?",
+"topic": "price",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Adding a question mark on paper, how much total?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Sleep-deprived brain, repeat what I'd pay today.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Crossing railroad tracks, missed the number again.",
+"topic": "price",
+"before": {
+"right": false,
+"stop": true
+},
+"after": {
+"right": false,
+"stop": true
+}
+},
+{
+"text": "Writing cleanly for my spouse, repeat the price.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Exhausted after hauling groceries, how much is it?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Passing a motorcycle, say the cost louder.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Fixing the smudge on my pad, price again please.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tired from driving, list those open months again.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": true
+},
+"after": {
+"right": false,
+"stop": true
+}
+},
+{
+"text": "Grabbed a yellow legal pad, read the five months.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Half asleep already, was April on that list?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Merging left now, repeat the allowed travel months.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Numbering 1 to 5 on paper, give me the months.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Brain tired after tax forms, which months are open?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Noisy tires on concrete, say the fall months again.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Highlighting spring dates, March, April, and...?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Beat tonight, remind me if May is still open.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Car warning chime dinged, repeat the open dates.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Jotting months on the margin, go one more time.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Sleepy eyes here, did you say September or August?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Going through a tunnel shortly, list the months fast.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Writing abbreviations down, repeat all five months.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Wiped out from babysitting, what months work?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Stuck behind a bus, say the travel window again.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Checking my paper planner, repeat the fall dates.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Foggy from a cold, refresh me on the open months.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Turning right at the fork, which months again?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Dropping ink on the wrong line, say the months slower.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Long shift done, remind me if October's included.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Highway overpass echo, repeat the five months.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing on a junk-mail flyer, open months again?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Can barely think straight, list the allowed months.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Reversing out slowly, repeat the dates please.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Stamping a note in my binder, which months are good?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Exhausted from mowing, say the spring months again.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Squeaky brakes next to me, repeat the months.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing down the exact list, read them back.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Tired voice here, confirm summer is blocked out.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Sleepy tonight, say the cash back amount again.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "On the hands-free speaker, repeat the rebate figure.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing rebate rules below, how do we get the $150?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Pooped after clinic hours, how much cash back?",
+"topic": "cashback_amount",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Passing a construction rig, how does cash back pay?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Drawing an arrow to rebate, remind me the amount.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Half awake on the couch, how do we collect the money?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Rumble strips buzzed, repeat the cash back sum.",
+"topic": "cashback_amount",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Writing step by step, when is the rebate paid?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Worn thin today, confirm it's $150 back.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "GPS recalculated, explain the cash back again.",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Fixing the zero on my pad, rebate amount again?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Dragging tonight, do we get it right after the tour?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Traffic cone beeped nearby, how much back?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing clear for my wife, how is cash back issued?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tired eyes blinking, say that rebate figure again.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Driveway gravel crunching, how do we claim it?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Out of paper space, repeat the $150 detail.",
+"topic": "cashback_amount",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Long drive drained me, what earns the cash back?",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Car fan on high, say the cash back amount again.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Making a checklist line, how do they pay the rebate?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Sleepy sigh here, how much cash back total?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Blinker clicking loud, explain rebate timing again.",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Rewriting the messy part, cash back figure please.",
+"topic": "cashback_amount",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Beat from work, remind me if there's a rebate form.",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Slowing into the garage, repeat the rebate number.",
+"topic": "cashback_amount",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Stuck pen nib, how do we actually receive $150?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Hard day, double-check the cash back sum.",
+"topic": "cashback_amount",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Noisy wipers on high, how does the rebate work?",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Closing my note line, repeat how much comes back.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tired from early wakeup, how long is the presentation?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Driving past the airport, repeat the meeting length.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing the hours in a box, two hours right?",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Brain shutting down, remind me how long the talk lasts.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Horn honked outside, repeat the tour duration.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Adding a time note, how many hours are we in there?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Exhausted today, say the timeshare pitch length.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Passing a leaf blower crew, how long is it?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Pencil tip snapped, confirm it's two hours.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Half asleep already, repeat the presentation time.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Bridge joints thumping, how long is that talk?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Jotting the time limit, two hours flat?",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Long shift fog, run the presentation length by me.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Merging on the ramp, how many hours total?",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing cleanly on a card, duration of the meeting?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Drained after errands, repeat how long the tour is.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Rain splashing tires, say the pitch length again.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Starting a bullet for tour, how long is it?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Too tired to recall, confirm two hours max.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Pulling onto a side street, repeat the tour hours.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Pen skipped on the two, how long again?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Long day at the desk, presentation length once more?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Car Bluetooth buzzed, how long is the required talk?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Putting a clock sketch beside it, two hours?",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Wiped out here, remind me the meeting duration.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Waiting on a crosswalk, repeat how long we sit.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Double-checking my notes, pitch duration again?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Yawning mid-call, how long is that presentation?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Loud pickup next to me, say the hours again.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Finalizing my note pad, two hours total?",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Too sleepy to hold a name, who's calling again?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Driving in heavy traffic, repeat your company name.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing the header line, who am I speaking with?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Exhausted today, remind me who you work for.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Semi truck drowned you out, who is this?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Spelling the club out slowly, repeat the name.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Half asleep picking up, who's calling?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Taking a sharp curve, say your company name again.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Making a clean sticky note, who is behind this?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Long shift fog, refresh my memory on your name.",
+"topic": "who",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Car audio stuttered, who am I talking to?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Grabbed a notepad from the drawer, company name?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Beat tonight, repeat the name of the club.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Passing road work, say who's calling again.",
+"topic": "who",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Fixing a typo on my pad, who is this again?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tired after dinner, tell me your business name.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Parking between two vans, repeat your name please.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing at the top edge, company name again?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Sleep-deprived here, remind me who called.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Noisy defroster fan, say who you represent.",
+"topic": "who",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Putting a star by the caller, repeat the club.",
+"topic": "who",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Worn out from work, who did you say is calling?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Siren fading away, repeat your company name.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Scratching down a quick note, who's on the phone?",
+"topic": "who",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Eyes closing slowly, remind me your name again.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Rolling through a toll lane, who is calling?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Writing in block letters, say the company again.",
+"topic": "who",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Rough day all around, repeat who's on the line.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Pulling into the carport, company name one more time?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Closing my paper note, who did you say you're with?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+}
+],
+"exam B": [
+{
+"text": "What was the stay price again?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Remind me how much the hotel stay costs.",
+"topic": "price",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I missed the lodging price, say it once more.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The vacation stay costs how much, sorry?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Give me that room package price one more time.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Could you repeat the price for the stay?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I'm driving, tell me the hotel price again.",
+"topic": "price",
+"before": {
+"right": false,
+"stop": true
+},
+"after": {
+"right": false,
+"stop": true
+}
+},
+{
+"text": "Sorry, my ears missed the resort stay cost.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "How much was the accommodation, please repeat?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Let me write down the stay price, say it again.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Repeat the lodging charge slowly, please.",
+"topic": "price",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Was that the price of the stay? Say the amount again.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I need the vacation lodging price repeated.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "One more time, what's the cost of the stay?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "My pen wasn't ready for the hotel stay price.",
+"topic": "price",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Tell me again what the resort accommodation costs.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The price for sleeping there, repeat please.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Excuse me, what did you say the stay would cost?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I'm sleepy. Say the hotel package cost again.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Run that resort stay price by me again.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The lodging amount got lost in traffic noise. Repeat it.",
+"topic": "price",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Pardon, how much for the vacation stay?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Could I hear the accommodation price a second time?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Wait, the stay itself costs what?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Say that hotel rate again, a little louder.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Just the price of the stay again, thanks.",
+"topic": "price",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "I'm checking my notes. What was the lodging cost?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Once more for my husband, the resort stay price.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The amount for the room stay escaped me.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "How much did you say that getaway stay runs?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Please repeat what you quoted for the lodging.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Hey, can I get that stay cost again?",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The hotel stay amount, again, so I can compare.",
+"topic": "price",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "I didn't catch how much the stay is.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Refresh my memory on the vacation stay price.",
+"topic": "price",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "What's the total due today again?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Repeat everything I have to pay right now.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "How much leaves my card today, altogether?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I missed the full amount due today. Say it again.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tell me that today's grand total once more.",
+"topic": "total",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "All in, what did you say I'd pay today?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "My notes need the complete charge for today repeated.",
+"topic": "total",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Say the whole upfront payment again, please.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": true
+}
+},
+{
+"text": "How much am I handing over today in total?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Sorry, the road is loud. Repeat the total payable today.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Again, the complete amount charged to my card today.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "What was the final figure I owe right now?",
+"topic": "total",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I'm tired, remind me of today's total payment.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Can you restate the entire amount due upfront?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "The full payment today, louder this time.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Wait, what's the total I must pay today?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Give me the all-inclusive amount due now again.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "I want to check today's full charge. Repeat it.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "One more time, how much is payable immediately in total?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Today's entire bill was what, exactly?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Please say again all money I pay today.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": true
+},
+"after": {
+"right": false,
+"stop": true
+}
+},
+{
+"text": "I'm writing. Repeat the total coming out today.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "What did you quote as the full amount due now?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The total today's payment, I didn't hear it clearly.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Could you go over the full upfront total again?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Before I decide, repeat the total charged today.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "How much did you say I'd owe today altogether?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I'd like today's total payment stated again, slowly.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Remind me of the whole amount due this minute.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Sorry, what's the entire sum you're charging today?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "For my budget, say the total payable today once more.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The full amount to pay now went past me.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Tell me again the complete amount I'd pay today.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Upfront, the whole sum was how much again?",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Repeat today's total out-of-pocket payment for my notes.",
+"topic": "total",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Which dates were available again?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Please repeat the months I can travel.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I missed the available vacation dates, say them again.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "When did you say the stays are available?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Run those travel months by me once more.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I'm driving. Repeat the open dates, please.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": true
+},
+"after": {
+"right": false,
+"stop": true
+}
+},
+{
+"text": "What were the booking dates you mentioned?",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Let me grab my calendar. Say the available months again.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The travel dates got drowned out. Repeat them louder.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Which months did you say I could go?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Once more, the dates when the offer is available.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Sorry, I need those available stay dates repeated.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Can you list the eligible travel months again?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I wasn't awake for the dates. What were they?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tell me the available dates again, slowly.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The months for vacation, please say again.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": true
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "What dates did you say were open for the stay?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I have my pen now. Repeat the travel dates.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Could I hear the available months a second time?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Refresh my memory about the dates we can visit.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Pardon me, which months are available for this trip?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The dates for booking the stay slipped my mind.",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Say those open travel months again for my wife.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Wait, when can we take the vacation? Repeat that.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I couldn't hear the available dates over the radio.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "One more time, which months can we book?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Give me those available stay dates again, thanks.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "What were the possible trip dates, please?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I need to note the available months. Repeat them.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Remind me when the resort stay can be booked.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Sorry, the eligible vacation dates again?",
+"topic": "dates",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Repeat the months offered for travel, a bit louder.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Which dates did you say I could choose?",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tell my calendar those available trip dates again.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I forgot the months you said the stay was available.",
+"topic": "dates",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "How much cash comes back again?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Repeat the amount of cashback, please.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I missed how many dollars I get back.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "What was the cashback amount you mentioned?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tell me that money-back figure once more.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The cash returned is how much, sorry?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I'm writing down the cashback amount. Say it again.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "One more time, how much money comes back to me?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Please repeat the number of dollars returned.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I couldn't hear the cashback value over traffic.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "What did you say I'd get back in cash?",
+"topic": "cashback_amount",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Say the cash-back amount louder this time.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Remind me of the amount of money returned.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Sorry, how much was that cashback?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The amount coming back to me, repeat it slowly.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Could you restate the dollar amount I get back?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I'm tired. What's the cash-back figure again?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Give me the cashback dollar figure again for my notes.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "How many dollars did you say come back?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "That amount of cash back slipped my mind.",
+"topic": "cashback_amount",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Say again how much cash you return to me.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The money I receive back totals what?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Repeat the cashback value for my husband, please.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Pardon, what amount of money comes back?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I need to check the amount returned. Say it again.",
+"topic": "cashback_amount",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "What's the cash-back sum once more?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The dollars back, I didn't catch how many.",
+"topic": "cashback_amount",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Could I hear the amount of cashback again?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tell me again the cash amount coming back.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Wait, what was the dollar value of the cashback?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "My hearing isn't great. Repeat the money-back amount.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "How much did you say would be returned to me?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The cashback amount again, so I can compare offers.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Refresh my memory on the cash returned amount.",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I missed it. How much money do I get back?",
+"topic": "cashback_amount",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "How does the cashback get to me again?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Repeat when I receive the money back, please.",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I missed the method for getting the cashback.",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "When did you say the cashback arrives?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tell me again how the cash is returned.",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The timing of the cashback, once more, slowly.",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "What was the process for receiving my money back?",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I'm driving. Say when the cashback comes again.",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Could you repeat how you send the cash back?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I need to write down when the money comes back.",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "One more time, how do I claim the cashback?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Please explain the cashback delivery method again.",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Sorry, when exactly do I get that money back?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The way the cashback arrives escaped me.",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Say the cashback timeline louder, I missed it.",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "How did you say I'd receive the returned money?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Refresh my memory on when cashback gets paid.",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The cashback, how you give it to me again?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "What did you say happens to deliver the cash back?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Repeat the wait time for receiving cashback.",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I didn't hear when the returned cash arrives.",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Can you go over how I get my cashback again?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "For my notes, repeat when the cashback is paid.",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "When should I expect the cash back, you said?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tell my husband the cashback process one more time.",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Pardon, how is the money returned to me?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I forgot the steps to receive the cashback.",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Could I hear the cashback payment timing again?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I'm skeptical. Repeat exactly how the cash comes back.",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "How long did you say until the cashback arrives?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Go over the way to collect my cashback again.",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The return of money happens when, please repeat?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I was distracted. When is the cashback sent?",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Remind me what I have to do to get cashback.",
+"topic": "cashback_how",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Say again how the returned cash reaches me.",
+"topic": "cashback_how",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "How long was the presentation again?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Repeat what happens during the presentation, please.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I missed the presentation length. Say it again.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "What did you say the presentation is like?",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tell me once more how long the presentation takes.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I'm driving, describe the presentation again.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "The presentation lasts how many minutes, sorry?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Let me write down what the presentation involves.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Could you repeat the length of that presentation?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I couldn't hear your description of the presentation.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "One more time, what goes on at the presentation?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Say the presentation duration louder, please.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "How much time did you say the presentation requires?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Remind me what attending the presentation is like.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Sorry, the presentation takes how long?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I need that presentation description repeated for my notes.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "What was the duration of the sales presentation?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Go over what the presentation entails again.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "I'm tired. Repeat how long the presentation runs.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Describe the presentation again for my wife.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "How many hours did you say the presentation takes?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The details of the presentation went past me.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Can I hear the presentation length a second time?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Please say again what we do at the presentation.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "Wait, how long is the sales presentation supposed to last?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Refresh my memory about the presentation format.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": false,
+"stop": false
+}
+},
+{
+"text": "The length of that presentation, again, slowly.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "What did you tell me happens at the presentation?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "For my schedule, repeat the presentation's duration.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Pardon, what kind of presentation did you describe?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Say how long we sit through the presentation again.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I forgot what the presentation involves. Explain again.",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The presentation time, how many minutes did you say?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Repeat your explanation of the presentation activities.",
+"topic": "presentation",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "How long did you say we'd be at the presentation?",
+"topic": "presentation",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Who's calling again?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Please repeat your company's name.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I missed your name, say it once more.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "What company did you say you're with?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tell me your name again, please.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I'm driving. Repeat the name of the company calling.",
+"topic": "who",
+"before": {
+"right": false,
+"stop": true
+},
+"after": {
+"right": false,
+"stop": true
+}
+},
+{
+"text": "Your name was what, sorry?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Let me write down your company name. Say it again.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I couldn't hear who you said you are.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Which business did you say was calling?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "One more time, what's your name?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Say your company's name louder, please.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Remind me who I'm speaking with.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Sorry, what's the name of your organization again?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Your name slipped my mind. Repeat it slowly.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Could you restate the name of the company you represent?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I was distracted. Who did you say you were?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Give me the caller's name again for my notes.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "What was the company name you mentioned?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The name of the person calling, I missed it.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Say again which company you're calling from.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Who did you say is on the line?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Repeat your name for my husband, please.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Pardon, which company is this?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I want to verify the company. State its name again.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "What's your name once more?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The business name, please repeat for me.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Could I hear your name a second time?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Tell me again who you work for.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Wait, what company did you introduce?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "My hearing isn't great. Repeat the caller's name.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "Which company did you say you represent?",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "The name you gave me, say it again.",
+"topic": "who",
+"before": {
+"right": false,
+"stop": true
+},
+"after": {
+"right": false,
+"stop": true
+}
+},
+{
+"text": "Refresh my memory on the name of your company.",
+"topic": "who",
+"before": {
+"right": true,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "I forgot your name already, what was it?",
+"topic": "who",
+"before": {
+"right": false,
+"stop": false
+},
+"after": {
+"right": true,
+"stop": false
+}
+},
+{
+"text": "My shopping list is on the fridge.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "I crossed milk off my grocery list.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "The bus stop is near my house.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "My dog fell asleep again.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "I call my sister every Sunday.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "That jersey number belongs to my son.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "The lights went off during dinner.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "I need to stop at the pharmacy later.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "It's raining again over here.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "My favorite number is seven.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "The waiting list is pretty long.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "I took Friday off work.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "My kids call their grandmother Nana.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "The train will stop in Orlando.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "I forgot my keys again today.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "Our flight number is on the ticket.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "I made a list of places to visit.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "The alarm went off at six.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "There's a stop sign on that corner.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "My neighbor's cat escaped again.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "I had a call with my dentist yesterday.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "Apartment number nine has a blue door.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "Pizza is high on my list of favorites.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "The store is offering ten percent off shoes.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "We made a quick stop for gas.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "My team won again last night.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "I call that a lucky break.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "The number of birds outside is amazing.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "A packing list helps me remember socks.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "The porch light is off tonight.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "Traffic came to a stop near downtown.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "We're visiting the beach again this summer.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "My boss scheduled a video call tomorrow.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "The room number is printed on the key.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "That song is on my music list.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "I brushed the sand off my shoes.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "Our next stop is the grocery store.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "The baby is laughing again.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "I usually call ahead for reservations.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "My lucky number is thirteen.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "We have a long list of errands.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "The power is back off this morning.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "The elevator made a stop on every floor.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "My coffee got cold again.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "I call my car Bluebird.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "A large number of people attended.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "The guest list includes my cousins.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "I dropped the kids off at school.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "There's a rest stop up ahead.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "The sun is shining again now.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "My doctor is on call tonight.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "I wrote the confirmation number down yesterday.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "That restaurant tops our list.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+},
+{
+"text": "The cake fell off the counter.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": false
+},
+"after": {
+"right": null,
+"stop": false
+}
+},
+{
+"text": "The last stop on our trip was Tampa.",
+"topic": "none",
+"before": {
+"right": null,
+"stop": true
+},
+"after": {
+"right": null,
+"stop": true
+}
+}
+]
+}

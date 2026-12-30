@@ -13,8 +13,9 @@ More than I expected, but not a call you'd put a real person on. Ordinary code c
 | [7. What are they asking?](7-what-are-they-asking/) | Can it tell which question a caller is asking? | 22 to 29 points better on three fresh exams, but only 46% right on made-up fragment lines, and 3.8% of questions on the last one got "take you off the list?" or an ended call | **not yet**, my limit was 2% |
 | [8. A fresh stop exam](8-stop-fresh-exam/) | Does "stop calling me" hold up on new lines? | Ignored 30 of 200, and my limit was 5 | **no** |
 | [9. Words plus meaning](9-words-and-meaning/) | Does a small model that knows meaning hear more of them? | Missed 18 of 250 instead of 47, on an exam that favored it. A faster copy missed 21 | **yes**, but still too many missed, and it's switched off in the engine |
-| [10. Score whole calls](10-whole-calls/) | Does a whole call survive, not only a line? | Needless "off our list?" on under 5% of lines was 19 of 60 calls. After fixes and the small model, 5 | **better**, but it failed one of my two limits |
+| [10. Score whole calls](10-whole-calls/) | Does a whole call survive, not only a line? | Needless "off our list?" fell from 19 of 60 calls to 5 on one set, then came in at 17 and 14 on two fresh ones | **no**, my limit was 6 |
 | [11. Get me a person](11-get-me-a-person/) | Does it know when you're asking for a person? | Missed 51 of 200, then 31 of 200 on another writer's lines. Counted beside the engine, a small model cut rule misses from 30 to 4 | **not yet**, my limit was 10 |
+| [12. Say that again?](12-say-that-again/) | Does it follow when a caller asks twice? | 70% to 83% right on a writer it had never seen, but harmless lines still set off the list question | **yes** for the answers, **no** overall |
 
 I had this idea about ten years ago. AI wrote the made-up callers and marked replies. In the call itself, ordinary code picks what to say. No real callers, recordings or customer data were used.
 
