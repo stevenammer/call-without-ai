@@ -1,6 +1,6 @@
 # "What's their name?" "Opal, peaches and all."
 
-**This was the biggest gain for ordinary callers on whole calls so far, and it depends on commas.** Ordinary callers who got past the opening checks went from 16 to 27 of 34. Employees turned away went from 8 to 14 of 16. It still failed two of my seven limits, and looking into the failures turned up something worse.
+**This was the biggest gain for ordinary callers on whole calls so far, and it depends on commas.** Ordinary callers who got past the opening checks went from 16 to 27 of 34. Employees turned away went from 8 to 14 of 16. (The table counts turned away or given to a person together, which was 15 both times.) It still failed two of my seven limits, and looking into the failures turned up something worse.
 
 The seller asks who's coming on the trip and what their name is. In [study 17](../17-plain-yes/) people answered the way people do, with a name and whatever else was on their mind. The engine knew "Opal." It didn't know "Opal, peaches and all," so it asked again, gave up, and handed a perfectly good customer to a person.
 

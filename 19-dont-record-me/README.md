@@ -16,7 +16,7 @@ A proper rule (something about recording, plus some kind of no, minus the ways a
 
 The older rules, with none of the new parts, ended the call on 89 of the 200.
 
-So it more than doubled, and it still failed three of my four limits. 83% isn't good enough for this. When somebody says no to being recorded, missing one in six is missing one in six.
+So it more than doubled, and it still failed three of my four limits. (The table shows those three. The one it passed was doing no worse than the older rules.) 83% isn't good enough for this. When somebody says no to being recorded, missing one in six is missing one in six.
 
 The 16 wrong hang-ups are worth naming. Eight were people who'd said recording was fine ("No, I'm okay being recorded"). Four were people asking for a real person ("Put an actual person on, please, not a tape"). Four had only asked a question ("Are you taping me?"). Of the 40 times somebody asked for a person, 34 got one or an offer of one, down from 38.
 
