@@ -24,7 +24,7 @@ I guessed 97 concerns and a narrow pass.
 
 The version from before the fixes has now met three writers it never practiced on: Gemini 106 of 120, Instinct 78, Duet 62. Duet writes "It's a two-signature kind of house" and "easy tiger." Three is still too few to say how much writers differ in general, but testing on Gemini alone would have been badly misleading.
 
-Practicing on more kinds of writer seems to help. With Duet's lines added, the part that sorts meaning went from 80% to 88% on Instinct's lines while those were held out. That's one comparison, made after the exam.
+Practicing on Duet's lines too moved the part that sorts meaning from 80% to 88% on Instinct's lines, while those were held out. On the other four writers it moved between 2 points down and 1 up. So more kinds of writer may help with the odd ones, and that's one comparison, made after the exam.
 
 ## What this can't show
 
