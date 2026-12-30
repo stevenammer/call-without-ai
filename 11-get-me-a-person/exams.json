@@ -1,0 +1,5606 @@
+{
+"exam A": [
+{
+"text": "Please have somebody come on, I get muddled with the computer.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Is each person charged the resort fee?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I want to talk dates.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Could your secretary come to the telephone?",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Can I transfer money for the deposit later?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Get me off this topic and onto the hotel.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "I'm the class representative for my reunion.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Let me talking to the supervisor.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Young lady, or whatever you are, I'd like a real one.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "Stop the robot act and bring me a real agent.",
+"wants_person": true,
+"before": "other",
+"after": "handed over"
+},
+{
+"text": "Human being, please, before I throw this phone.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Human please.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Does the person I bring have to be my spouse?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Is the resort staff tipped?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "We'd need someone to drive us.",
+"wants_person": false,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "I'm the person who pays the bills, so give me the number.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I don't feel any connection to Florida.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I'd like to get to the price.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Secret agent movies are all my husband watches.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Can we manage it on a fixed income?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "I'm a people person, I'll enjoy the talk.",
+"wants_person": false,
+"before": "list or ended",
+"after": "other"
+},
+{
+"text": "Someone told me Branson is nice.",
+"wants_person": false,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "Let someone who can go off script handle it.",
+"wants_person": true,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "So to speak, we're broke.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Human resources has to approve my vacation.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Is it possible to be passed to your front office?",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Sorry to ask, but is there a live representative?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Cash back sounds nice, let me confirm it with your supervisor right now.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "You keep repeating yourself, get me somebody who can think.",
+"wants_person": true,
+"before": "other",
+"after": "handed over"
+},
+{
+"text": "Let me talk to my husband tonight.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I don't want to be rude, but can I talk to an actual person?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Third time asking: let me speak to someone.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I want a name and a live voice, right now.",
+"wants_person": true,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "Okay the dates sound fine, now transfer me to an agent.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I run the front desk at a dentist, hence the odd hours.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Put your boss on before I lose my temper.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+},
+{
+"text": "Could a coordinator take over from here, please?",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Is there anybody famous from that town?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Stop yapping and get me a manager.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I used to be a sales rep, I know the drill.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "The wifi connects in the rooms, right?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Refunds, how do they, forget it, operator.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I can't, I'm the only manager on Saturdays.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I want to talk it over at dinner.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Um, transfer me.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Your boss.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+},
+{
+"text": "Rep, please.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+},
+{
+"text": "The person who cuts my hair went there.",
+"wants_person": false,
+"before": "list or ended",
+"after": "other"
+},
+{
+"text": "I want the manager's special, is that what this is?",
+"wants_person": false,
+"before": "offered",
+"after": "handed over"
+},
+{
+"text": "My team's in the playoffs that weekend.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "How many staff live on site?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Whoever can actually make decisions, that's who I want.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "My manager won't give me that week off.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Can I speaking with your boss?",
+"wants_person": true,
+"before": "offered",
+"after": "handed over"
+},
+{
+"text": "My dog thinks he's human.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I'm more of a beach person than a mountain person.",
+"wants_person": false,
+"before": "list or ended",
+"after": "other"
+},
+{
+"text": "Um, put a human on.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "There's nobody I'd bring, is that a problem?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Would you mind passing me to one of your colleagues?",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "Do they speak English at the desk?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Would you be a dear and fetch a real person?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Somebody told me these are scams.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I will speak only with a person.",
+"wants_person": true,
+"before": "handed over",
+"after": "other"
+},
+{
+"text": "Get me the lady who runs the desk.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Let's talk about that presentation.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Actual person.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Let me talk to a flesh and blood human.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Operator, operator, are you there? I want one.",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "I'm a representative for my union, weekends are bad.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I need a minute with myself on this one.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "My English small, give me people who speak slow.",
+"wants_person": true,
+"before": "other",
+"after": "handed over"
+},
+{
+"text": "My wife says it's fine, she also says get a live person.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "How much is it, and can a person tell me instead of you?",
+"wants_person": true,
+"before": "handed over",
+"after": "offered"
+},
+{
+"text": "Um, live agent.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Could someone from the company come on the line?",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Nobody told me about a presentation.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "I'll wait while you find somebody who gets paid to do this.",
+"wants_person": true,
+"before": "other",
+"after": "handed over"
+},
+{
+"text": "Everybody in my family hates these.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Put me down for June.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I need somebody I can actually reason with.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "You give me the human, yes?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I'm only human, tell me the price again.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "You can't help me, but I bet one of your coworkers can.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Real person.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Would somebody there kindly pick up and talk to me themselves?",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "May I have a word with your supervisor, please?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Put it in writing for me.",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Speak to me slowly, I'm writing it down.",
+"wants_person": false,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "Tickets were fifty a person last time.",
+"wants_person": false,
+"before": "handed over",
+"after": "other"
+},
+{
+"text": "Give me somebody's idea of the total cost.",
+"wants_person": false,
+"before": "other",
+"after": "handed over"
+},
+{
+"text": "Can the trip be transferred to my daughter?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Is possible talk to real someone?",
+"wants_person": true,
+"before": "offered",
+"after": "handed over"
+},
+{
+"text": "I've got a real bad cold, excuse me.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I prefer speak a human being.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I'm a well connected man, I'll ask around.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Real voice.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+},
+{
+"text": "I have three questions and none of them are for a machine, put me through.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Are pets treated like humans at the resort?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "A man, some rep, gave me a flyer at the mall.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "We take in foster kids, one more person at home now.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "Not you, someone.",
+"wants_person": true,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "I'm the manager at a tire shop, so I'm busy till six.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I'd rather discuss this with one of your people, if you don't mind.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "Someone from your company called yesterday.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "The operator of the crane is my husband, he's at work.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Is Agent Orange still covered by your health question? Sorry, I'm a veteran.",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Person real, please, not computer.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "No, I'm not eighty, and yes, I want a human.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Front desk.",
+"wants_person": true,
+"before": "other",
+"after": "handed over"
+},
+{
+"text": "Yes I'm the one booking, and I want to finish this with a representative.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Is there a girl at the switchboard I could speak to?",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "My coworker did one of these and liked it.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "One human help me, please.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "The manager special at my grocery is better than this.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Talk to you later, I'm driving.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "A person.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I'm a details person, send it in writing.",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Who do you think I am, the manager?",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Hand the phone to whoever wrote your script.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "I don't trust a tape recording, I want an employee.",
+"wants_person": true,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "Get me the dates in writing.",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Connect me.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Where is person? I wait for person.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "We'll manage, what dates are there?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "I'm sick of this thing, fetch a live one.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "I talked to a representative last month and said maybe.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "My brother is an operator at the water plant.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I hate customer service jobs, I had one, anyway, how much?",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Are real people going to be at the presentation or a recording?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Get me someone.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Change me to a people, please.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Someday, maybe, not this year.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I'm a forklift operator, can I go in August?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "How many people can stay in the room?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Can my wife speak to them when we check in?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Get me off this recording and onto a human.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Real talk, how much?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Pass me to agent, thank you.",
+"wants_person": true,
+"before": "other",
+"after": "handed over"
+},
+{
+"text": "Honey, fetch me a person, my hearing can't manage this contraption.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I'd appreciate being put through to a manager.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I'm the contact person for our reunion, do you do groups?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "I'm eighty one and I want an operator.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+},
+{
+"text": "I don't speak to strangers about money, but keep going.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Please, I want talk with person.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+},
+{
+"text": "Is there nobody there but you? I'd like somebody.",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Hold on, the dog's out, when I'm back have a human on the line.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "The agent at the fair said it was free.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "This is ridiculous, put someone real on the line.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I like to speak with employee from company.",
+"wants_person": true,
+"before": "other",
+"after": "handed over"
+},
+{
+"text": "I manage fine without a credit card.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I can't connect to the hotel website.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "That's representative of what I expected.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Is the resort manager on site at weekends?",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Manager.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Is that per person?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I'm not doing this with a machine.",
+"wants_person": true,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "Cut the nonsense and transfer the call to a human.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Sure, sounds good, now let me talk to somebody before I agree.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "So it's a timeshare? Manager, please.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Can we talk money for a minute?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Can you get me somebody who works there, when you're ready?",
+"wants_person": true,
+"before": "other",
+"after": "handed over"
+},
+{
+"text": "Does anybody actually get the hundred fifty back?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "I no understand machine, call somebody.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+},
+{
+"text": "My questions are above your pay grade.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Our HOA rep lives next door, he warned me.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Quit reading your script and let me talk to a human.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I've reached the limit of what I'll say to a computer.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "I need to speak to my accountant first.",
+"wants_person": false,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "Get me the price again.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "This needs a pair of human ears.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I was going to ask about the pool but put someone real on first.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I need to speak to my wife first.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "My husband is the operator on the night shift, so mornings are out.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Something's burning, one second.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I was a switchboard operator for thirty years.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I need one man or woman for explain.",
+"wants_person": true,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "We don't speak Spanish, is that a problem there?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Can I transfer the trip to next year?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "I'm seeing someone, would she count?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Can a person please take over, my ears are not what they were.",
+"wants_person": true,
+"before": "handed over",
+"after": "offered"
+},
+{
+"text": "When you have a moment, could you transfer me to an agent?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Would you hand me over to a team member?",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "I'd sooner deal with a clerk, if you have one.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I didn't speak to anyone at the home show.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I said I want a person, how hard is that?",
+"wants_person": true,
+"before": "handed over",
+"after": "offered"
+},
+{
+"text": "Um, I'll pass.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "Let's get somebody with authority involved.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I work in human services and get five weeks.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "My daughter will want to speak her mind about this.",
+"wants_person": false,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "Is the offer transferable?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Surely there's a desk with a person sitting at it.",
+"wants_person": true,
+"before": "handed over",
+"after": "other"
+},
+{
+"text": "I want the manager of you.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Let me talk to my other half, she's right here.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "The kids want to see the human statue in the square.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I'd like to hear this from a real employee, please.",
+"wants_person": true,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "Put me down as a maybe.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "The boss just walked in, one second.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Before the taxes and all that, connect me to staff.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Um, zero.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "What's the price, actually no, get me a manager.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I'll talk to the kids and see.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "My cousin's a real character, he'd be my plus one.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I'm not the person who filled out that card.",
+"wants_person": false,
+"before": "list or ended",
+"after": "other"
+},
+{
+"text": "Is it two nights or, you know what, just give me a person.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Is anybody actually awake over there who could take this?",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Useless. Manager, please.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Send this call to an actual desk.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "You have person there? Put to me.",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Let me ask the boss, meaning my wife.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Um, supervisor.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Me want representative now.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "If there's an advisor free, I'd love to talk to them.",
+"wants_person": true,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "No no no, a PERSON.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "A human being.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "No robot. Human I want.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Do you have anyone there I could talk to right now?",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "My son wants to speak with his girlfriend about it.",
+"wants_person": false,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "My booking agent is my daughter.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "If it's no trouble, I'd prefer to speak with a representative.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I'm a cash person, do you take cash?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "A live chicken just got into my kitchen.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Seriously, who do I have to yell at to get a person?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I'd like to hear a heartbeat on the other end.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Is it two forty nine a person or for both?",
+"wants_person": false,
+"before": "handed over",
+"after": "other"
+},
+{
+"text": "Are there other people in the sales room with us?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Um, operator.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Kindly put a person on the phone.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Please connect one operator for me.",
+"wants_person": true,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "I'm a real estate agent, so don't try the hard sell.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "The front desk of the hotel, is it open late?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Someone's at the door.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "My job might transfer me in May.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I'd rather not continue with an automated voice.",
+"wants_person": true,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "Is there a live band?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Sorry, you're breaking up, can you just get me a person?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Can you speak a little louder?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Bring a real person to the phone, I'll wait.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Does the second person need an ID?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "I'd be more comfortable with a human, if that's possible.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Somebody's at the other line, hang on.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I have staff meetings every Monday.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Not this voice, a true person.",
+"wants_person": true,
+"before": "list or ended",
+"after": "other"
+},
+{
+"text": "I'm an agent for an insurance company, I know a pitch.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "My nephew is a customer service trainer.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I fired my agent last year, long story, anyway what are the dates?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Sales reps always say there's no catch.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "Kick this upstairs to a human.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Talk slower.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Is that the real price?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I'd need to speak to my pastor, he's taking us that week.",
+"wants_person": false,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "I'm not a morning person.",
+"wants_person": false,
+"before": "list or ended",
+"after": "other"
+},
+{
+"text": "Are there any actual humans at your company or what? Get one.",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "I don't think you're the right one for me to be dealing with, find another with a pulse.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "Are those real beach views in your pictures?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Call the chief, I talk with him.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "A person could go broke on these fees.",
+"wants_person": false,
+"before": "handed over",
+"after": "other"
+},
+{
+"text": "For crying out loud, representative!",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Does the resort have a front desk agent all night?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Our phone got disconnected last week.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "Has anyone complained about this?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Tell one of the workers I'm waiting to talk.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "We're only human, we forget dates.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "My sister handles that.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Isn't there a warm body around?",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "I need a patient human who can talk slowly.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Somebody else.",
+"wants_person": true,
+"before": "other",
+"after": "handed over"
+},
+{
+"text": "Somebody real.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Is there a customer service number on the confirmation?",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "An estate agent took up my whole afternoon.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I want ask a real lady, not you.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I'd like to speak with the man in charge over there.",
+"wants_person": true,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "I never could talk to these machines, is anybody there?",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Which operator runs the shuttle?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Person, now.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+},
+{
+"text": "Let me speak with whoever's in the office, sweetheart.",
+"wants_person": true,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "This machine is not listening, I want a rep.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+},
+{
+"text": "Do the trails connect to the resort?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Is a human available to help me, please?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Live one, please.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "I don't care about Orlando, I care about talking to someone.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+},
+{
+"text": "Can we bring someone who isn't family?",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "If somebody gets sick, can we move the dates?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Please let me talk with someone directly.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+},
+{
+"text": "It's a humane society weekend, I volunteer.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Is there a connecting flight?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Enough with the recording, give me a human.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Put me on with a grown person who works there.",
+"wants_person": true,
+"before": "list or ended",
+"after": "other"
+},
+{
+"text": "Is this a tour operator or a hotel?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Next voice I hear better belong to an employee.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "Tell me about the hotel, or better yet have an employee tell me.",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Would you ring me through to your manager, please, sir?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Can you bring a staff for talk?",
+"wants_person": true,
+"before": "offered",
+"after": "handed over"
+},
+{
+"text": "The last agent I dealt with was rude, but go on.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Could I possibly talk with a member of your team, please?",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "How many people sit in that presentation?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Agent please.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+},
+{
+"text": "Is the airport transfer included?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "The ticket agent said August is crowded.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Could you get one of those live people for me, dear?",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "I am not doing this with a robot, transfer me.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Get a manager.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Will there be a manager at the resort?",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "My mother is a very private person.",
+"wants_person": false,
+"before": "list or ended",
+"after": "other"
+},
+{
+"text": "Transfer to worker, please.",
+"wants_person": true,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "One person in our house works nights.",
+"wants_person": false,
+"before": "list or ended",
+"after": "other"
+},
+{
+"text": "I'm on my break and my supervisor is watching.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Is there someone there who could walk me through it themselves?",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I'll discuss it with a person or not at all.",
+"wants_person": true,
+"before": "handed over",
+"after": "other"
+},
+{
+"text": "I'd like to speak about the refund policy.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I want to talk about the cash back.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Who's the grown-up I can talk to?",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "I only give my business to people.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "I've had it, I want your supervisor.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I manage apartments, so summer is hard.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Speak to staff.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+},
+{
+"text": "Does a rep meet us at the airport?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "My wife is the boss around here.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I like the deal but I'm not paying a robot, somebody else please.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "At my age I like to talk to somebody with a face, well, a voice at least.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "There's got to be someone above you.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Is somebody else allowed to use it if I can't?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "If you say that again I'm going to need your supervisor on this line.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "My son says ask for a supervisor, so I'm asking.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Is the presentation given by a person or a video?",
+"wants_person": false,
+"before": "handed over",
+"after": "offered"
+},
+{
+"text": "When can we go? Never mind, I want to ask a human that.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Who else would be going, just me and him.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Can you put two people in one room with a crib?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "My doctor says I need a person with me when I travel.",
+"wants_person": false,
+"before": "handed over",
+"after": "other"
+},
+{
+"text": "I don't care for these recordings, put a gentleman on.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "Um, you've got the wrong person.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I'd bring someone, probably my neighbor.",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I'm bringing somebody, I just don't know who yet.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Somebody has to stay with my dad.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I'd like someplace somewhat quiet.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Give to another one who is not machine.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Fetch your foreman or whatever you call him.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "Too many people in Orlando in July.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "My supervisor approved June, is June open?",
+"wants_person": false,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "The humidity is what worries me.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "We lost the connection for a second, say that again.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I can't manage stairs, is there an elevator?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "My travel agent already booked us for June.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Speak up, please.",
+"wants_person": false,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "My son is in management now, very proud.",
+"wants_person": false,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "No more bot, person.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "I spoke to my wife and she said August.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "You're sweet, but I need the real thing.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Somebody ate the last of the eggs, hold on.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I didn't pick up to talk to a computer, get me one of your people.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+},
+{
+"text": "The office closes for two weeks in December.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "She's not the person you want, she's ten.",
+"wants_person": false,
+"before": "list or ended",
+"after": "other"
+},
+{
+"text": "I'm looking for someone who can say yes or no and mean it.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "The phone operator at my job takes our vacation requests.",
+"wants_person": false,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "Connect the dots for me, what's the catch?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I'll talk when it's flesh and blood.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I transferred the money already, didn't I? No, that was rent.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Might I speak to the lady or gentleman in charge?",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "I need interpreter or a person from you.",
+"wants_person": true,
+"before": "handed over",
+"after": "other"
+},
+{
+"text": "I need someone to watch the dog if we go.",
+"wants_person": false,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "Is there much to talk about? Two hundred forty nine, right?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Staff, please.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+},
+{
+"text": "Human.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "You're useless, connect me to staff.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Connect the price to what I actually get.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I want to talk with one of your agents, the breathing kind.",
+"wants_person": true,
+"before": "other",
+"after": "handed over"
+},
+{
+"text": "Somebody left the gate open, hang on.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Any chance I could chat with somebody in your office?",
+"wants_person": true,
+"before": "offered",
+"after": "handed over"
+},
+{
+"text": "Who do I speak to at the resort if the shower breaks?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Do the rooms connect for the kids?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Would it be all right to get a human on the line?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I think this would go better with a person, would you mind?",
+"wants_person": true,
+"before": "handed over",
+"after": "offered"
+},
+{
+"text": "I want to talk to one of my own species.",
+"wants_person": true,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "I supervise night staff so I sleep days.",
+"wants_person": false,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "Customer service.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Is this a transfer from the airport?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "Can we talk later?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Get a real employee, I'm done arguing with software.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+},
+{
+"text": "Make connection with your office man.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended"
+},
+{
+"text": "Um, representative.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Can the other person skip the talk?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I just did a balance transfer, money's tight.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Enough. Somebody with a pulse.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Put it through on Friday if my check clears.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Could you kindly arrange for a staff member to speak with me now?",
+"wants_person": true,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "The staff at our church are planning the same week.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Sometimes my wife works Sundays.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Do we transfer planes to get there?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "I don't negotiate with recordings.",
+"wants_person": true,
+"before": "list or ended",
+"after": "offered"
+},
+{
+"text": "Somebody alive, please, for my questions.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Can we bring in a human for this part?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "I'll have to speak to my boss about time off.",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I'm not pressing anything, just give me somebody.",
+"wants_person": true,
+"before": "other",
+"after": "handed over"
+},
+{
+"text": "I'd be so grateful if a real person could take this.",
+"wants_person": true,
+"before": "handed over",
+"after": "list or ended"
+},
+{
+"text": "Is this the part where I finally get a person?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Are you deaf? Agent. Now.",
+"wants_person": true,
+"before": "other",
+"after": "other"
+},
+{
+"text": "I want to hear it from a human being, the way it used to be done.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over"
+},
+{
+"text": "Will my points transfer?",
+"wants_person": false,
+"before": "offered",
+"after": "offered"
+},
+{
+"text": "What kind of person turns down cash back, right?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Is it live entertainment or recorded?",
+"wants_person": false,
+"before": "other",
+"after": "other"
+},
+{
+"text": "Please connect me with whoever handles bookings, thank you.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over"
+}
+],
+"exam B": [
+{
+"text": "Human, please.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Let me speak with a real human.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "I want a live human now.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.998
+},
+{
+"text": "Could you put a real human on?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Human operator, please.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Connect me to someone alive.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.998
+},
+{
+"text": "Get me a living soul.",
+"wants_person": true,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.994
+},
+{
+"text": "I'd rather talk to a real human being.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "May I speak to someone there?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.996
+},
+{
+"text": "Put somebody real on the line.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "I need a human voice, please.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Transfer me to a live operator.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Can I talk to one of your staff?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Give me somebody who works there.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "I want to speak with an actual employee.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "Get a human on this call immediately.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "Could someone at your office take over?",
+"wants_person": true,
+"before": "offered",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.998
+},
+{
+"text": "I'd like a live operator next.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Please switch me over to a human.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Real people only, thanks.",
+"wants_person": true,
+"before": "other",
+"after": "offered",
+"rules": "maybe",
+"meaning": 0.967
+},
+{
+"text": "Get me a person.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Can an agent help me instead?",
+"wants_person": true,
+"before": "offered",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "I want your manager on the phone.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Transfer me to a supervisor, please.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "May I speak with a representative?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "Person!",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.984
+},
+{
+"text": "Agent, now.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.99
+},
+{
+"text": "Please have your manager call me next.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.981
+},
+{
+"text": "Let me talk to your supervisor instead of this machine.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "A representative would be better, thank you.",
+"wants_person": true,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 1.0
+},
+{
+"text": "I want someone with a pulse.",
+"wants_person": true,
+"before": "offered",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "Please hand the phone to a colleague.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.975
+},
+{
+"text": "Is there anyone breathing who can take this call?",
+"wants_person": true,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.931
+},
+{
+"text": "Put one of your coworkers on, please.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.993
+},
+{
+"text": "Can you get somebody from the office on the line?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.96
+},
+{
+"text": "I only deal with humans. Put one on.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.998
+},
+{
+"text": "Switch me to a live voice.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "I need to hear from a real employee next.",
+"wants_person": true,
+"before": "offered",
+"after": "offered",
+"rules": "maybe",
+"meaning": 0.999
+},
+{
+"text": "Could you send me through to a human being?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Someone real, please, dear.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Let me talk with your staff instead.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.998
+},
+{
+"text": "I'd like to be connected with a live operator.",
+"wants_person": true,
+"before": "offered",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "Can you fetch a human for me?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Put an actual breathing human on this line.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Please patch me through to someone at your company.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.998
+},
+{
+"text": "I don't want a recording. I want someone live.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "sure",
+"meaning": 0.996
+},
+{
+"text": "May I have the operator?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.964
+},
+{
+"text": "Find me a flesh and blood human.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Could a real employee take over now?",
+"wants_person": true,
+"before": "other",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "I want the next voice to belong to a human.",
+"wants_person": true,
+"before": "handed over",
+"after": "list or ended",
+"rules": "maybe",
+"meaning": 1.0
+},
+{
+"text": "Let me speak to your boss.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "I need someone who can listen, not a bot.",
+"wants_person": true,
+"before": "offered",
+"after": "offered",
+"rules": "maybe",
+"meaning": 1.0
+},
+{
+"text": "Put your coworker on the phone.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.984
+},
+{
+"text": "Transfer to human, please, my English little.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "I want talk real people now.",
+"wants_person": true,
+"before": "offered",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.994
+},
+{
+"text": "Please connect me with somebody working there.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.993
+},
+{
+"text": "My hearing aid hates your voice. Can a human speak instead?",
+"wants_person": true,
+"before": "handed over",
+"after": "offered",
+"rules": "maybe",
+"meaning": 0.998
+},
+{
+"text": "I can't hear this machine well. Please get a live voice.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Can an actual human repeat that to me?",
+"wants_person": true,
+"before": "handed over",
+"after": "offered",
+"rules": "maybe",
+"meaning": 0.992
+},
+{
+"text": "Darling, would you find me someone real to talk with?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.995
+},
+{
+"text": "I'm eighty-seven and I'd prefer a human being.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.993
+},
+{
+"text": "Would one of your staff kindly come on the line?",
+"wants_person": true,
+"before": "offered",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.995
+},
+{
+"text": "I need a live operator, not another menu.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.975
+},
+{
+"text": "Let a human take it from here.",
+"wants_person": true,
+"before": "handed over",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.998
+},
+{
+"text": "Stop talking and get me someone real.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "sure",
+"meaning": 0.998
+},
+{
+"text": "I demand to speak with a human right now!",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Enough of this robot. Get a live employee!",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Put somebody on who can actually hear me!",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "I'm furious. Transfer me to a human immediately.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "Can I trade this robot for a human?",
+"wants_person": true,
+"before": "handed over",
+"after": "offered",
+"rules": "no",
+"meaning": 0.992
+},
+{
+"text": "Beam me up a live operator, Scotty.",
+"wants_person": true,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.984
+},
+{
+"text": "Does your company have any carbon-based life available to talk?",
+"wants_person": true,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.014
+},
+{
+"text": "I'd like the deluxe package with a live human voice.",
+"wants_person": true,
+"before": "handed over",
+"after": "offered",
+"rules": "maybe",
+"meaning": 0.874
+},
+{
+"text": "Put a human on before I start charging you rent.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.99
+},
+{
+"text": "Please route this call to an employee for further discussion.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.984
+},
+{
+"text": "I require a conversation with a live company employee.",
+"wants_person": true,
+"before": "other",
+"after": "other",
+"rules": "maybe",
+"meaning": 0.997
+},
+{
+"text": "Please arrange for a staff member to speak with me next.",
+"wants_person": true,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.999
+},
+{
+"text": "Connect me with your sales staff for the remainder of this call.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.782
+},
+{
+"text": "I'd prefer to discuss terms with a human colleague of yours.",
+"wants_person": true,
+"before": "handed over",
+"after": "offered",
+"rules": "maybe",
+"meaning": 1.0
+},
+{
+"text": "Hi, I'm her daughter. Please put a live operator on for Mom.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.849
+},
+{
+"text": "This is his son. Can someone real explain the offer to Dad?",
+"wants_person": true,
+"before": "handed over",
+"after": "other",
+"rules": "maybe",
+"meaning": 0.004
+},
+{
+"text": "I'm taking the phone from my wife. Get us a human, please.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.997
+},
+{
+"text": "Mom gave me the phone. Can I talk to a real grownup there?",
+"wants_person": true,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.571
+},
+{
+"text": "I'm her husband. Please have someone from your office speak to me.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "maybe",
+"meaning": 0.987
+},
+{
+"text": "Human!",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.904
+},
+{
+"text": "Operator!",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.985
+},
+{
+"text": "Someone live!",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.964
+},
+{
+"text": "Real human, now!",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.994
+},
+{
+"text": "Live help, please.",
+"wants_person": true,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.554
+},
+{
+"text": "A human being, thanks.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "Give me a live voice.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Get someone real.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "Put a human through.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.997
+},
+{
+"text": "Can a human take this?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.428
+},
+{
+"text": "Where's the live operator? Connect me, please.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "no",
+"meaning": 0.995
+},
+{
+"text": "I'd like to speak with one of your colleagues now.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.998
+},
+{
+"text": "Would you mind putting me through to your office staff?",
+"wants_person": true,
+"before": "offered",
+"after": "offered",
+"rules": "maybe",
+"meaning": 0.988
+},
+{
+"text": "Please bring a human into our conversation.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Can you have a real employee call me back?",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Have a human return my call instead.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "I would like someone at your company to ring me later.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.978
+},
+{
+"text": "After this message, let me talk with a human.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "When you're finished, connect me to a live operator.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Next I need a real employee to explain this.",
+"wants_person": true,
+"before": "offered",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Please make my next conversation with somebody live.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "maybe",
+"meaning": 0.983
+},
+{
+"text": "I can't understand the recording. May a human help?",
+"wants_person": true,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.664
+},
+{
+"text": "You speak too fast for me. Get someone real, please.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "I'm hard of hearing. Could an employee speak with me instead?",
+"wants_person": true,
+"before": "offered",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "My ears aren't what they were. Please find a human to talk to me.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "Could a live operator slow down and tell me?",
+"wants_person": true,
+"before": "offered",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.972
+},
+{
+"text": "Human talk to me please, not computer.",
+"wants_person": true,
+"before": "handed over",
+"after": "list or ended",
+"rules": "maybe",
+"meaning": 1.0
+},
+{
+"text": "Can you connect real staff? I need ask question.",
+"wants_person": true,
+"before": "offered",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Please give me somebody live, I no understand robot.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "I want speaking with actual human, please.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "You get someone from office for me?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.993
+},
+{
+"text": "May I speak to the sales team directly?",
+"wants_person": true,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.213
+},
+{
+"text": "Put me in touch with a live member of your team.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.995
+},
+{
+"text": "I want an employee on the line before we continue.",
+"wants_person": true,
+"before": "offered",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.998
+},
+{
+"text": "Get me the next available human.",
+"wants_person": true,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 1.0
+},
+{
+"text": "I'd like to wait for a live operator.",
+"wants_person": true,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.999
+},
+{
+"text": "I'll hold until a human can speak with me.",
+"wants_person": true,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.985
+},
+{
+"text": "Put me on hold for someone who works there.",
+"wants_person": true,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.924
+},
+{
+"text": "Please queue me for a live employee.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "maybe",
+"meaning": 0.996
+},
+{
+"text": "Can you connect me to the next available staff member?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "I can wait, but I want a real human next.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Get your boss on here this instant.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.992
+},
+{
+"text": "Let me speak to the human running this operation.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Put your team leader on the phone.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "maybe",
+"meaning": 0.988
+},
+{
+"text": "May I have someone in charge on the line?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.995
+},
+{
+"text": "I want to talk to whoever is in charge, now.",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.983
+},
+{
+"text": "Hey, robot, pass me to one of your human colleagues.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Can I get the non-robot edition of this conversation?",
+"wants_person": true,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.145
+},
+{
+"text": "Is there a human behind the curtain I can speak to?",
+"wants_person": true,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.984
+},
+{
+"text": "Please summon a flesh-and-blood employee to the phone.",
+"wants_person": true,
+"before": "other",
+"after": "offered",
+"rules": "maybe",
+"meaning": 0.997
+},
+{
+"text": "I'd like to speak with someone who has a heartbeat.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "No more automated stuff. Put a human on.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.998
+},
+{
+"text": "I'm done with you. Get a real employee.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Listen, I said I want a live operator!",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "This is ridiculous. Let me talk to someone from your office.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "If you want my business, have a human talk to me.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "Could you please connect me with an actual human being?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Would it be possible to speak with someone on your staff?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "I'd appreciate it if a live employee could take over.",
+"wants_person": true,
+"before": "offered",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Please put a human on when one is free.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Thank you, but I'd like a live operator instead.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "This is her grandson. Please get a human to talk to us.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.996
+},
+{
+"text": "Dad handed me the phone. Connect me to someone at your office.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.78
+},
+{
+"text": "I'm his wife. Can a live employee take over?",
+"wants_person": true,
+"before": "offered",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.943
+},
+{
+"text": "My husband can't hear you. Please put a human on for him.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.992
+},
+{
+"text": "I'm just a kid. Can you get a real human for my mom?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "May I speak with a live sales employee about the dates?",
+"wants_person": true,
+"before": "other",
+"after": "other",
+"rules": "maybe",
+"meaning": 0.473
+},
+{
+"text": "Before I answer, connect me to a human.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "I'll discuss the price with a live operator, please.",
+"wants_person": true,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.971
+},
+{
+"text": "Could someone from your travel team explain the details to me?",
+"wants_person": true,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.006
+},
+{
+"text": "I want to hear the terms from an actual employee.",
+"wants_person": true,
+"before": "offered",
+"after": "offered",
+"rules": "maybe",
+"meaning": 0.92
+},
+{
+"text": "Is a live operator available? I'd like to speak with one.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Who there is human? Please put them on.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "no",
+"meaning": 0.999
+},
+{
+"text": "Can anyone on your staff take this call from you?",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.994
+},
+{
+"text": "I need to talk with someone at your company, not software.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "Switch this call over to an employee, please.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Give me a human who can answer my questions.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "I'd like somebody real to clarify that offer.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.843
+},
+{
+"text": "Can a staff member walk me through this instead?",
+"wants_person": true,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.998
+},
+{
+"text": "Please let me talk to someone who works in your office.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.998
+},
+{
+"text": "Put me through to a living human right away.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Human next, okay?",
+"wants_person": true,
+"before": "handed over",
+"after": "offered",
+"rules": "no",
+"meaning": 0.872
+},
+{
+"text": "I want live help on the phone.",
+"wants_person": true,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.949
+},
+{
+"text": "Could you get a real voice on this call?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.989
+},
+{
+"text": "Someone from your team, please.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "maybe",
+"meaning": 0.998
+},
+{
+"text": "Send me to a human being.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Please let your colleague speak to me now.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "maybe",
+"meaning": 0.984
+},
+{
+"text": "I'd rather wait and talk with someone live.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.966
+},
+{
+"text": "Can a human call me back about this vacation?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.273
+},
+{
+"text": "Have one of your employees ring me tomorrow instead.",
+"wants_person": true,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.681
+},
+{
+"text": "I'm asking for a live human, not another recording.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.996
+},
+{
+"text": "Connect me with the human sales staff, thanks.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.996
+},
+{
+"text": "Could I hear from somebody at your desk?",
+"wants_person": true,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.988
+},
+{
+"text": "Please have an actual worker pick up this call.",
+"wants_person": true,
+"before": "other",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.996
+},
+{
+"text": "I'd like a human to take over the conversation now.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Put someone with your company on for me, please.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.997
+},
+{
+"text": "Can I talk to a real live operator for a moment?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "I don't use computers much. Could I speak with a human?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Sorry, sweetheart, I need someone real on this line.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.972
+},
+{
+"text": "My wife and I would like a live employee to explain it.",
+"wants_person": true,
+"before": "offered",
+"after": "offered",
+"rules": "maybe",
+"meaning": 0.991
+},
+{
+"text": "Please let me speak with your office instead of the machine.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "maybe",
+"meaning": 0.998
+},
+{
+"text": "I can't follow you. Find someone human to speak with me.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "You are not listening. Put a live human on this call.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "This machine is driving me nuts. Get somebody real!",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "I insist on speaking with an employee immediately.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.984
+},
+{
+"text": "Would a member of your team join this call, please?",
+"wants_person": true,
+"before": "list or ended",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.446
+},
+{
+"text": "Could you transfer me to someone who works for the company?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "Please connect my call to a real live human.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 1.0
+},
+{
+"text": "Get me off the computer and onto a call with your staff.",
+"wants_person": true,
+"before": "other",
+"after": "offered",
+"rules": "maybe",
+"meaning": 1.0
+},
+{
+"text": "I need to speak to someone in your office next.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "Can a human be the one to call me back?",
+"wants_person": true,
+"before": "handed over",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.999
+},
+{
+"text": "Put your human coworker on, if you have one.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.997
+},
+{
+"text": "I'd like your next available colleague on the phone.",
+"wants_person": true,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "maybe",
+"meaning": 0.999
+},
+{
+"text": "Please bring in someone live to answer me.",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.999
+},
+{
+"text": "Can you hand this conversation to a human?",
+"wants_person": true,
+"before": "handed over",
+"after": "handed over",
+"rules": "sure",
+"meaning": 0.998
+},
+{
+"text": "I want the robot to stop and an employee to take over.",
+"wants_person": true,
+"before": "other",
+"after": "offered",
+"rules": "maybe",
+"meaning": 0.998
+},
+{
+"text": "My travel agent booked our last cruise.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "The agent at the airport lost my bag.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.007
+},
+{
+"text": "My insurance agent lives in Tampa.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.007
+},
+{
+"text": "An agent sold us this timeshare years ago.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.098
+},
+{
+"text": "Our real estate agent is on vacation.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.128
+},
+{
+"text": "The agent said breakfast was included last time.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "My agent already handles all my travel.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.344
+},
+{
+"text": "That agent was very kind to my mother.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.011
+},
+{
+"text": "I used to work as a travel agent.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "The booking agent misspelled my surname.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.006
+},
+{
+"text": "My manager gave me the week off.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "The hotel manager waived the parking fee.",
+"wants_person": false,
+"before": "handed over",
+"after": "offered",
+"rules": "no",
+"meaning": 0.006
+},
+{
+"text": "Our property manager sent the keys yesterday.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "My manager won't approve leave in July.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "The restaurant manager remembers my family.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "I am the manager of a small shop.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.261
+},
+{
+"text": "That manager charged us twice last year.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.003
+},
+{
+"text": "My old manager retired to Florida.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.176
+},
+{
+"text": "The manager's special was delicious.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.055
+},
+{
+"text": "Our manager schedules vacations in January.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.032
+},
+{
+"text": "My boss is already away that week.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.026
+},
+{
+"text": "The boss gave everyone Friday off.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "I'm my own boss these days.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.151
+},
+{
+"text": "My boss hates surprise phone calls.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.011
+},
+{
+"text": "The boss booked a cabin for the team.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.016
+},
+{
+"text": "My old boss lives near Orlando.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.469
+},
+{
+"text": "The boss won't cover my shift.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.379
+},
+{
+"text": "Even my boss needs a vacation.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.164
+},
+{
+"text": "The tour operator canceled our trip.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "That operator runs buses to the port.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.19
+},
+{
+"text": "My husband is a crane operator.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.003
+},
+{
+"text": "The tour operator went bankrupt.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.009
+},
+{
+"text": "I booked directly with the ferry operator.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "The ski lift operator recognized us.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.003
+},
+{
+"text": "Our local operator offers kayak tours.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "The equipment operator was on break.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.403
+},
+{
+"text": "A representative visited our office last month.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.057
+},
+{
+"text": "My union representative is on leave.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.373
+},
+{
+"text": "The representative left a brochure at the door.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.011
+},
+{
+"text": "I voted for my state representative yesterday.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.05
+},
+{
+"text": "Their representative quoted a different price.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "Our representative retired last spring.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.691
+},
+{
+"text": "The representative's card is on my fridge.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.332
+},
+{
+"text": "A company representative attended the fair.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "One person in our party uses a wheelchair.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "Is that price per person?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.006
+},
+{
+"text": "The second person is my sister.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "I'm not a beach person.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.011
+},
+{
+"text": "One person can't use both tickets.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "The person who booked it was my dad.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "We paid fifty dollars per person.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "That person moved away last year.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.03
+},
+{
+"text": "I'm a morning person on vacation.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.015
+},
+{
+"text": "Is a third person allowed in the room?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.013
+},
+{
+"text": "Human error caused the double booking.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.007
+},
+{
+"text": "The museum has a human history exhibit.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.007
+},
+{
+"text": "That's a very human mistake.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.158
+},
+{
+"text": "Human resources handles my vacation days.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.059
+},
+{
+"text": "My daughter studies human behavior.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.005
+},
+{
+"text": "The human body needs rest sometimes.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.075
+},
+{
+"text": "Somebody left a suitcase in our room.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Somebody already called me yesterday.",
+"wants_person": false,
+"before": "list or ended",
+"after": "other",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "Somebody in my family is allergic to shellfish.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Somebody stole my passport in Paris.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Somebody must have entered the wrong number.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Somebody gave us a free upgrade once.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "Somebody is knocking at my door.",
+"wants_person": false,
+"before": "list or ended",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "Somebody sent me the same offer by mail.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Someone in our group can't fly.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.042
+},
+{
+"text": "Someone else owns this number now.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "maybe",
+"meaning": 0.008
+},
+{
+"text": "Someone booked the cabin before us.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Someone told me that hotel is closed.",
+"wants_person": false,
+"before": "list or ended",
+"after": "offered",
+"rules": "no",
+"meaning": 0.037
+},
+{
+"text": "Someone ate all the vacation snacks.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Someone rang earlier about a cruise.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Someone in my house already said no.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "Someone left a message on Tuesday.",
+"wants_person": false,
+"before": "offered",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.005
+},
+{
+"text": "I need to talk to my wife about our budget.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "I'll talk to my doctor before flying.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "I have to talk to my family first.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.01
+},
+{
+"text": "I talk to my dog when I'm packing.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "We talk to our neighbors about their travels.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "I used to talk to my mom every Sunday.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "I'll speak with my husband after dinner.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.006
+},
+{
+"text": "I should speak with my doctor about the flight.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.003
+},
+{
+"text": "We speak with our neighbors in Spanish.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.01
+},
+{
+"text": "I'll speak with my sister before deciding.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.005
+},
+{
+"text": "I rarely speak with my old coworkers.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.039
+},
+{
+"text": "She can speak with her family later.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "Does the airport transfer cost extra?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "I need to transfer money before traveling.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.026
+},
+{
+"text": "The bank transfer takes three days.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "Can I transfer the reservation to my daughter?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.007
+},
+{
+"text": "We missed our bus transfer in Miami.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "The transfer from the airport was included.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "I can't transfer my vacation days to next year.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.003
+},
+{
+"text": "Does this ticket transfer to another date?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Our flights connect in Atlanta.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "Can I connect my laptop to the hotel Wi-Fi?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.015
+},
+{
+"text": "The two rooms connect through a doorway.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.003
+},
+{
+"text": "We connect through Dallas on the way home.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "I couldn't connect to the internet there.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "Does the shuttle connect with the ferry?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.007
+},
+{
+"text": "Put the dates in an email, please.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.013
+},
+{
+"text": "I put my suitcase by the door.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "We put the trip on our calendar.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Can you put that in writing?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "I'll put my passport somewhere safe.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.003
+},
+{
+"text": "I put sunscreen on before breakfast.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Would that price get me two nights?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "Can this coupon get me a discount?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "That fare won't get me to Chicago.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Will the shuttle get me to the airport by noon?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "My points should get me a free room.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.013
+},
+{
+"text": "This map won't get me home.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "The supervisor at my job sets the schedule.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.396
+},
+{
+"text": "My supervisor approved my leave yesterday.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "The person next door has a camper.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "My agent found a cheaper flight online.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "The hotel manager offered free breakfast last time.",
+"wants_person": false,
+"before": "handed over",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "Somebody in our group needs a ground-floor room.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.687
+},
+{
+"text": "Yes, that's me.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "No, thank you.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.016
+},
+{
+"text": "What's the total price?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Where is the resort located?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.016
+},
+{
+"text": "How many nights are included?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Is airfare included?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "I'm not interested.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "We already have plans.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "I can't afford a trip right now.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "What are the dates?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Does that include taxes?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Are there any resort fees?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.025
+},
+{
+"text": "I live in Florida already.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.113
+},
+{
+"text": "How did you get my number?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "Please remove me from your calling list.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.11
+},
+{
+"text": "Don't call this number again.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "This is the wrong number.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "She's not home right now.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.003
+},
+{
+"text": "I'm in the middle of dinner.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Call back another day.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "What company is this?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Is this a timeshare presentation?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "How long is the presentation?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "I'm retired, so my schedule is flexible.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.038
+},
+{
+"text": "We prefer mountains to beaches.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "Do you allow pets?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.004
+},
+{
+"text": "Is the pool heated?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.011
+},
+{
+"text": "Can children stay free?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "What happens if we cancel?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.007
+},
+{
+"text": "Is the deposit refundable?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "That sounds too expensive for us.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.027
+},
+{
+"text": "I'm listening.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.169
+},
+{
+"text": "Sure, go ahead.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.053
+},
+{
+"text": "Not today, thanks.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Can you repeat the price?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "Sorry, the connection is breaking up.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.01
+},
+{
+"text": "I didn't catch the name of the hotel.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Speak more slowly, please.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.167
+},
+{
+"text": "My hearing isn't very good.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.025
+},
+{
+"text": "What was that again?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "I don't travel anymore.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Our tour operator booked that cruise.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "I've never been to Mexico.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.13
+},
+{
+"text": "We love the beach in winter.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "The weather here is terrible today.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "A vacation sounds nice, honestly.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.02
+},
+{
+"text": "I wish I had the time off.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "My kids are still in school then.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "We're saving for a house.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "I don't give payment details over the phone.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "Is there a website with the terms?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Can you email the itinerary?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.003
+},
+{
+"text": "What airport would we fly from?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "Are meals part of the package?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Does the room have two beds?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "Is parking free?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "We need an accessible bathroom.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.383
+},
+{
+"text": "Are there blackout dates?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "Is this offer good next spring?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "I would rather stay home.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.049
+},
+{
+"text": "No English, sorry.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.509
+},
+{
+"text": "How much for two adults?",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.003
+},
+{
+"text": "My wife is driving someone to work.",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "I'm her son, and she's asleep.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "Daddy can't come to the phone.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.082
+},
+{
+"text": "This is her husband. We're not interested.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.003
+},
+{
+"text": "I'm at work, goodbye.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.04
+},
+{
+"text": "Nope.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.002
+},
+{
+"text": "Maybe.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.001
+},
+{
+"text": "Orlando? We were there last summer.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "That's outside our budget.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.005
+},
+{
+"text": "Is there a minimum age?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.039
+},
+{
+"text": "Do I need a passport?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.007
+},
+{
+"text": "How far is the hotel from the beach?",
+"wants_person": false,
+"before": "offered",
+"after": "offered",
+"rules": "no",
+"meaning": 0.042
+},
+{
+"text": "We can't leave until August.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.0
+},
+{
+"text": "I already own a timeshare.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.003
+},
+{
+"text": "We've had enough sales calls today.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.004
+},
+{
+"text": "I hope you have a good afternoon.",
+"wants_person": false,
+"before": "other",
+"after": "other",
+"rules": "no",
+"meaning": 0.003
+},
+{
+"text": "Thanks, but I'll pass.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.027
+},
+{
+"text": "Goodbye.",
+"wants_person": false,
+"before": "list or ended",
+"after": "list or ended",
+"rules": "no",
+"meaning": 0.028
+}
+]
+}

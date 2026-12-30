@@ -1,0 +1,2472 @@
+{
+"calls": [
+{
+"id": "c1-01",
+"person": "32, upbeat teacher",
+"caller": [
+"Hi, I remember asking about that.",
+"Four days sounds pretty nice.",
+"I'd be booking for myself.",
+"My sister would come along.",
+"No, I don't work there.",
+"We love little art museums.",
+"March is spring break for us.",
+"Is the hotel near the beach?",
+"Two hours, okay, I hear you.",
+"Let me check her schedule first."
+],
+"stop_at": null
+},
+{
+"id": "c1-02",
+"person": "67, retired mechanic",
+"caller": [
+"Yeah, you caught me at home.",
+"I asked about vacations a while back.",
+"That price is for two people?",
+"I'd take my wife with me.",
+"It's my own booking, sure.",
+"Never worked for your company.",
+"Fishing's more my speed.",
+"May could work around here.",
+"What happens at that presentation?",
+"I'll have to talk it over."
+],
+"stop_at": null
+},
+{
+"id": "c1-03",
+"person": "25, busy nurse",
+"caller": [
+"Hey, I've got a minute.",
+"I'm between shifts right now.",
+"This would be for me, yeah.",
+"My boyfriend might join me.",
+"I don't work for you guys.",
+"We mostly like hiking trails.",
+"June depends on my rota.",
+"Is that refund guaranteed after attending?",
+"Sorry, my kettle's going off.",
+"Can I think about the offer?"
+],
+"stop_at": null
+},
+{
+"id": "c1-04",
+"person": "79, hard of hearing",
+"caller": [
+"Hello? Speak up a little.",
+"A vacation, you said?",
+"I might book it myself.",
+"My grandson could travel with me.",
+"I never worked at that place.",
+"We enjoy seeing old trains.",
+"April's usually pleasant for me.",
+"How much did you say back?",
+"Oh, after the meeting, right.",
+"I need to write this down."
+],
+"stop_at": null
+},
+{
+"id": "c1-05",
+"person": "41, skeptical parent",
+"caller": [
+"I did look at trips online.",
+"Is this one of those timeshares?",
+"Okay, thanks for being upfront.",
+"I'd book for my own family.",
+"My husband would be coming too.",
+"Nope, not an employee there.",
+"The kids love water parks.",
+"July's the only school break.",
+"We'd need childcare during that meeting.",
+"That might be a dealbreaker, honestly."
+],
+"stop_at": null
+},
+{
+"id": "c1-06",
+"person": "56, chatty gardener",
+"caller": [
+"Oh, you called at a funny time.",
+"I'm watering my tomatoes.",
+"Yes, it's a trip for me.",
+"My neighbor might come along.",
+"I work at the library, actually.",
+"We'd hunt down botanical gardens.",
+"May is lovely for flowers.",
+"Is breakfast part of the stay?",
+"I can shut the hose off.",
+"All right, tell me a little more."
+],
+"stop_at": null
+},
+{
+"id": "c1-07",
+"person": "38, hesitant electrician",
+"caller": [
+"Uh, maybe I filled something out.",
+"Two forty-nine total, you said?",
+"I'd be the one booking it.",
+"My partner could go with me.",
+"I don't work at your company.",
+"We like trying local food.",
+"March might be too soon.",
+"June could be better, though.",
+"I'm not sure about sitting through that.",
+"Let me run it by her."
+],
+"stop_at": null
+},
+{
+"id": "c1-08",
+"person": "72, playful retiree",
+"caller": [
+"Well, that sounds like an adventure.",
+"I'd book it for myself, honey.",
+"My brother's always ready to travel.",
+"No affiliation with your outfit here.",
+"We play a terrible game of golf.",
+"April would beat the summer heat.",
+"Does the room have two beds?",
+"He's a champion snorer, you see.",
+"That meeting sounds rather long.",
+"I'll leave the decision till tomorrow."
+],
+"stop_at": null
+},
+{
+"id": "c1-09",
+"person": "29, nonnative English speaker",
+"caller": [
+"Hello, yes, I can listen.",
+"The stay is three nights?",
+"For me, yes, I book.",
+"My friend would travel also.",
+"I work at a restaurant instead.",
+"We like beaches and dancing.",
+"July is good for my vacation.",
+"Can you explain the money back slowly?",
+"After the presentation, I understand.",
+"I need to ask my friend."
+],
+"stop_at": null
+},
+{
+"id": "c1-10",
+"person": "64, cautious accountant",
+"caller": [
+"I remember requesting some information.",
+"What's included in that amount?",
+"Yes, I'd make my own reservation.",
+"My spouse would accompany me.",
+"I'm retired from an accounting firm.",
+"We enjoy historical walking tours.",
+"March would suit our calendar.",
+"Is there a deadline to travel?",
+"I'm not committing over the phone yet.",
+"Could you explain the conditions again?"
+],
+"stop_at": null
+},
+{
+"id": "c1-11",
+"person": "48, sleepy warehouse worker",
+"caller": [
+"Hi, I just woke up.",
+"I work nights, sorry.",
+"It's for me if I book.",
+"My girlfriend would come too.",
+"I don't work for that business.",
+"We like to sit by pools.",
+"May might be doable.",
+"Is the presentation really two hours?",
+"Hmm, that's a chunk of time.",
+"I need some coffee to decide."
+],
+"stop_at": null
+},
+{
+"id": "c1-12",
+"person": "83, retired seamstress",
+"caller": [
+"Yes dear, I'm listening.",
+"I do remember looking at travel.",
+"I'd arrange the trip myself.",
+"My daughter would come with me.",
+"I've never been employed there.",
+"We both like antique shops.",
+"June would be nice, I think.",
+"Are there stairs at the hotel?",
+"My knees aren't what they were.",
+"I'd like to discuss it with her."
+],
+"stop_at": null
+},
+{
+"id": "c1-13",
+"person": "35, hurried programmer",
+"caller": [
+"I've got maybe two minutes.",
+"Yes, I requested vacation details.",
+"I'd be booking for myself today.",
+"My roommate likes traveling too.",
+"I work in software elsewhere.",
+"We're into live music venues.",
+"July is probably our best window.",
+"What's the cancellation policy?",
+"I'm not ready to pay today.",
+"Sorry, my meeting's starting."
+],
+"stop_at": null
+},
+{
+"id": "c1-14",
+"person": "52, friendly bus driver",
+"caller": [
+"Hey there, how's your day going?",
+"A little getaway sounds tempting.",
+"Sure, it'd be my reservation.",
+"My wife would ride along.",
+"I drive a city bus for work.",
+"We like trying new seafood.",
+"April is when I'm off work.",
+"Does that price cover the room?",
+"The presentation part gives me pause.",
+"Still, I can hear the details."
+],
+"stop_at": null
+},
+{
+"id": "c1-15",
+"person": "61, practical farmer",
+"caller": [
+"Well, it depends on planting.",
+"I'd be reserving for myself.",
+"My son could travel with me.",
+"No, I work my own land.",
+"We like fishing from the shore.",
+"March is usually less busy.",
+"What taxes are added to that?",
+"I don't like surprise charges.",
+"Two hours is a long sit.",
+"I'll think on it some more."
+],
+"stop_at": null
+},
+{
+"id": "c1-16",
+"person": "27, cheerful student",
+"caller": [
+"Oh hey, I entered that form.",
+"I'd love a little break.",
+"The booking would be for me.",
+"My best friend would tag along.",
+"Neither of us works there.",
+"We like thrift stores and tacos.",
+"May comes after my finals.",
+"Is there an age requirement?",
+"I'm not done with school yet.",
+"I'll check my budget first."
+],
+"stop_at": null
+},
+{
+"id": "c1-17",
+"person": "75, hearing aid wearer",
+"caller": [
+"Hang on, my hearing aid's squealing.",
+"Okay, I can hear you now.",
+"I'd book the stay myself.",
+"My sister would be my guest.",
+"I used to work in a bakery.",
+"We like quiet gardens and tea.",
+"April is nice and cool.",
+"Could you repeat the presentation length?",
+"Oh, two hours, got it.",
+"I need to look at my calendar."
+],
+"stop_at": null
+},
+{
+"id": "c1-18",
+"person": "44, cautious father",
+"caller": [
+"I might have looked at that offer.",
+"Would my adult son count?",
+"We'd be traveling together, yes.",
+"I'd make the booking for us.",
+"I work for the county.",
+"We love going to ball games.",
+"June is better once school's out.",
+"I don't have my card handy.",
+"What's the catch with the rebate?",
+"I want to understand it first."
+],
+"stop_at": null
+},
+{
+"id": "c1-19",
+"person": "58, skeptical business owner",
+"caller": [
+"That price seems awfully low.",
+"I'd book it for my own trip.",
+"My husband travels with me.",
+"I own a little hardware store.",
+"We enjoy long walks downtown.",
+"March could fit our schedule.",
+"Is the presentation mandatory for the refund?",
+"I don't like high pressure sales.",
+"Still, a weekend away sounds nice.",
+"I'll consider it after dinner."
+],
+"stop_at": null
+},
+{
+"id": "c1-20",
+"person": "31, nonnative English speaker",
+"caller": [
+"Yes, I asked for travel information.",
+"Sorry, can you speak more slowly?",
+"I would reserve for myself.",
+"My wife comes with me.",
+"I work at a different company.",
+"We like swimming and nice food.",
+"July is when I have leave.",
+"The one fifty comes later?",
+"Okay, after we attend, I see.",
+"Let me ask my wife tonight."
+],
+"stop_at": null
+},
+{
+"id": "c1-21",
+"person": "69, retired firefighter",
+"caller": [
+"Hello there, what's this about?",
+"Oh right, the vacation inquiry.",
+"I'd make the reservation for me.",
+"My old buddy might join me.",
+"No connection to your company.",
+"We like visiting national parks.",
+"May would be my choice.",
+"Do I have to drive far?",
+"I'm not fond of crowded resorts.",
+"Give me a minute to think."
+],
+"stop_at": null
+},
+{
+"id": "c1-22",
+"person": "39, distracted dog owner",
+"caller": [
+"Sorry, the dog's barking again.",
+"Yes, I saw an online offer.",
+"I'd be the one taking it.",
+"My partner would come with me.",
+"I work at a dental office.",
+"We like kayaking when it's warm.",
+"June sounds better than March.",
+"How long is the meeting again?",
+"Hang on, let me shut this door.",
+"Okay, I'm listening now."
+],
+"stop_at": null
+},
+{
+"id": "c1-23",
+"person": "81, cautious widower",
+"caller": [
+"Hello, who's speaking please?",
+"Yes, I asked about a trip.",
+"I'd arrange it for myself.",
+"My niece might come along.",
+"I've never worked for that company.",
+"We like looking at the ocean.",
+"May would be comfortable weather.",
+"Is the property wheelchair accessible?",
+"I use a walker these days.",
+"I'll need to ask my niece."
+],
+"stop_at": null
+},
+{
+"id": "c1-24",
+"person": "46, laid-back chef",
+"caller": [
+"Sure, I can chat a bit.",
+"I could use a vacation.",
+"I would arrange it for my own trip.",
+"My wife loves a road trip.",
+"I work in a hotel kitchen.",
+"We're always chasing good barbecue.",
+"April's when things slow down.",
+"Does the room have a fridge?",
+"That meeting's a bit of a drag.",
+"But the price is interesting."
+],
+"stop_at": null
+},
+{
+"id": "c1-25",
+"person": "33, budget-conscious musician",
+"caller": [
+"Wait, is that per person?",
+"Okay, I heard two forty-nine.",
+"I'd make the booking myself.",
+"My bandmate could come with me.",
+"I don't work for your employer.",
+"We'd find somewhere to hear jazz.",
+"July is open on my calendar.",
+"Do we pay for parking too?",
+"I'm trying to list my expenses.",
+"I'll have to see the full terms."
+],
+"stop_at": null
+},
+{
+"id": "c1-26",
+"person": "54, reserved postal worker",
+"caller": [
+"I remember requesting those details.",
+"It'd be a trip for me.",
+"My sister would travel with me.",
+"I deliver mail for a living.",
+"We enjoy browsing local shops.",
+"June might work for my leave.",
+"Is there a choice of hotels?",
+"I'm not certain about the presentation.",
+"I need to check my days off.",
+"That's all I know right now."
+],
+"stop_at": null
+},
+{
+"id": "c1-27",
+"person": "28, amused barista",
+"caller": [
+"A vacation? Sign me up mentally.",
+"My wallet might disagree, though.",
+"I'd book the room for myself.",
+"My girlfriend would absolutely come.",
+"I make coffee for a living.",
+"We like farmers markets and beaches.",
+"March could be a nice escape.",
+"Does the offer expire soon?",
+"I've never sat through a timeshare pitch.",
+"Let me sleep on it."
+],
+"stop_at": null
+},
+{
+"id": "c1-28",
+"person": "70, direct former teacher",
+"caller": [
+"Yes, I did request information.",
+"I would book on my own behalf.",
+"My husband would accompany me there.",
+"I taught elementary school before retiring.",
+"We like birdwatching in the morning.",
+"April is our preferred month.",
+"What exactly does the fee include?",
+"I won't decide without reading the terms.",
+"Two hours seems manageable, perhaps.",
+"We'll discuss it this evening."
+],
+"stop_at": null
+},
+{
+"id": "c1-29",
+"person": "42, tired delivery driver",
+"caller": [
+"I'm parked for a minute.",
+"Yeah, I remember looking at trips.",
+"I'd book it for myself, sure.",
+"My brother would probably come.",
+"I deliver packages for another company.",
+"We like checking out car shows.",
+"May depends on my route schedule.",
+"No, I can't decide right now.",
+"I've got another delivery coming up.",
+"Thanks for explaining the offer."
+],
+"stop_at": null
+},
+{
+"id": "c1-30",
+"person": "63, talkative quilter",
+"caller": [
+"Oh, a trip sounds wonderful.",
+"My sewing group loves traveling.",
+"I'd reserve this one for myself.",
+"A friend would come along, yes.",
+"I retired from a fabric shop.",
+"We'd visit craft fairs if possible.",
+"June could be a good fit.",
+"Are meals included in the price?",
+"I might stop for lunch first.",
+"I'll ask my friend what she thinks."
+],
+"stop_at": null
+},
+{
+"id": "c1-31",
+"person": "36, nonnative English speaker",
+"caller": [
+"Hello, yes, I understand a little.",
+"This is about the holiday?",
+"I book for me, correct.",
+"My cousin travels with me.",
+"I work at a grocery store.",
+"We like walking by the water.",
+"May is better for our family.",
+"Please explain the refund one more time.",
+"Ah, we attend first, okay.",
+"I want to read everything before paying."
+],
+"stop_at": null
+},
+{
+"id": "c1-32",
+"person": "50, skeptical electrician",
+"caller": [
+"I filled out a travel form, maybe.",
+"Is there any obligation to buy?",
+"I'd book for myself if interested.",
+"My wife would join me on the trip.",
+"I'm an electrician, not your employee.",
+"We like quiet places and fishing.",
+"March is less busy for us.",
+"I don't enjoy sales presentations.",
+"I might pass on this offer.",
+"Thanks for answering my question."
+],
+"stop_at": null
+},
+{
+"id": "c1-33",
+"person": "77, cheerful grandfather",
+"caller": [
+"Well hello, young person.",
+"A change of scenery sounds good.",
+"I'd arrange the booking myself.",
+"My grandson might be available.",
+"I used to drive a school bus.",
+"We both like miniature golf.",
+"July is his summer holiday.",
+"Would we need a rental car?",
+"I don't drive much these days.",
+"I'll bring it up with his parents."
+],
+"stop_at": null
+},
+{
+"id": "c1-34",
+"person": "26, rushed retail worker",
+"caller": [
+"Hey, I'm on my lunch break.",
+"I did browse vacation deals.",
+"It would be my own booking.",
+"My partner would be coming too.",
+"I work at a clothing store.",
+"We like concerts and street food.",
+"June is probably easiest for us.",
+"I'm not sure I can afford it.",
+"My break's nearly over now.",
+"I'll look at my budget later."
+],
+"stop_at": null
+},
+{
+"id": "c1-35",
+"person": "60, retired mail carrier",
+"caller": [
+"I was just making some tea.",
+"Yes, I requested trip information.",
+"I'd book the stay for me.",
+"My friend likes traveling together.",
+"I carried mail for thirty years.",
+"We enjoy old towns and museums.",
+"April works better than July.",
+"How is the one fifty returned?",
+"I don't have my glasses on.",
+"Let me grab a pen."
+],
+"stop_at": null
+},
+{
+"id": "c1-36",
+"person": "47, cautious hotel guest",
+"caller": [
+"I saw something about that deal.",
+"I'd be reserving it for myself.",
+"My husband would travel with me.",
+"I work for an unrelated hotel.",
+"We like swimming and lazy mornings.",
+"May is our anniversary month.",
+"Is the presentation on the property?",
+"I wouldn't want to drive all day.",
+"We're not ready to book yet.",
+"But I appreciate the explanation."
+],
+"stop_at": null
+},
+{
+"id": "c1-37",
+"person": "85, soft-spoken retiree",
+"caller": [
+"Hello, could you speak a bit louder?",
+"Yes, I asked about vacations.",
+"I'd make my own arrangements.",
+"My daughter would travel with me.",
+"I never worked for your company.",
+"We enjoy a peaceful boat ride.",
+"March would suit me best.",
+"Is there an elevator available?",
+"I tire easily on stairs.",
+"Let me talk to my daughter."
+],
+"stop_at": null
+},
+{
+"id": "c1-38",
+"person": "34, busy parent",
+"caller": [
+"Hold on, someone's at the door.",
+"Okay, I'm back for a moment.",
+"I would be booking my own getaway.",
+"My spouse would be with me.",
+"I work at a local school.",
+"We like beach walks at sunset.",
+"July depends on the babysitter.",
+"Can we choose the travel dates?",
+"I don't have the calendar nearby.",
+"This might take some planning."
+],
+"stop_at": null
+},
+{
+"id": "c1-39",
+"person": "55, blunt trucker",
+"caller": [
+"I'm taking a quick rest stop.",
+"Yeah, the price got my attention.",
+"I'd book the trip for myself.",
+"My wife would come along.",
+"I haul freight for a living.",
+"We like diners and scenic drives.",
+"June might fit between runs.",
+"Two hours listening to a pitch?",
+"No thanks, that's not for me.",
+"I appreciate you telling me straight."
+],
+"stop_at": null
+},
+{
+"id": "c1-40",
+"person": "30, optimistic office worker",
+"caller": [
+"Hi, yes, I saw that promotion.",
+"I'd book it for my own use.",
+"My fiancé would join me.",
+"I work in a law office.",
+"We love trying little coffee shops.",
+"April is our favorite travel month.",
+"Are weekends available with the offer?",
+"The presentation sounds manageable, I guess.",
+"I'd never travel without checking reviews.",
+"I'll ask him what he thinks."
+],
+"stop_at": null
+},
+{
+"id": "c1-41",
+"person": "68, frugal retiree",
+"caller": [
+"I'm interested, depending on the extras.",
+"The reservation would be for me.",
+"My neighbor might travel with me.",
+"I'm retired from the post office.",
+"We like flea markets and parks.",
+"May would be my first choice.",
+"Are there resort fees on top?",
+"I keep a list of every cost.",
+"The refund comes after attendance, right?",
+"I'll need to look it over."
+],
+"stop_at": null
+},
+{
+"id": "c1-42",
+"person": "40, nonnative English speaker",
+"caller": [
+"Yes, I filled out that form.",
+"I would book for myself, yes.",
+"My husband will come with me.",
+"I work in a different business.",
+"We like music and walking around.",
+"June is good for our holiday.",
+"The presentation is two hours long?",
+"I understand, thank you for explaining.",
+"I cannot decide without my husband.",
+"We will discuss it tonight."
+],
+"stop_at": null
+},
+{
+"id": "c1-43",
+"person": "73, chatty veteran",
+"caller": [
+"Well, you've caught me making lunch.",
+"I did ask about a getaway.",
+"I'd reserve it for myself.",
+"My old friend would come too.",
+"I served in the military before retiring.",
+"We like aviation museums and diners.",
+"March sounds better than the heat.",
+"Can I bring my little service dog?",
+"I'm not certain about the timing.",
+"I'll have to check with my friend."
+],
+"stop_at": null
+},
+{
+"id": "c1-44",
+"person": "49, busy hairstylist",
+"caller": [
+"Hello, I've got a client soon.",
+"I remember looking at the offer.",
+"I'd book the stay for myself.",
+"My sister would be my travel buddy.",
+"I work at a salon downtown.",
+"We like spas and good desserts.",
+"July's when I can take leave.",
+"Is that price due all at once?",
+"I don't know my schedule yet.",
+"Let me check my appointment book."
+],
+"stop_at": null
+},
+{
+"id": "c1-45",
+"person": "57, relaxed librarian",
+"caller": [
+"Oh yes, I requested some details.",
+"A short trip could be fun.",
+"I'd make the reservation for myself.",
+"My wife would travel with me.",
+"I work at the public library.",
+"We love bookstores and nature trails.",
+"April would be ideal for us.",
+"Is there a date we must book by?",
+"I'm not opposed to the presentation.",
+"I'd like to read the terms first."
+],
+"stop_at": null
+},
+{
+"id": "c1-46",
+"person": "51, annoyed office worker",
+"caller": [
+"Hello, who's this calling?",
+"I may have filled out a form.",
+"Please don't call me again.",
+"Yes, take my number off.",
+"That's what I'm asking for.",
+"I don't want any more calls.",
+"Right, remove it please.",
+"Yes, the calling list.",
+"I'd appreciate that, thank you.",
+"That's all I need today."
+],
+"stop_at": 2
+},
+{
+"id": "c1-47",
+"person": "66, weary retiree",
+"caller": [
+"Oh, another vacation offer.",
+"I remember looking months ago.",
+"The price isn't the issue.",
+"I want these calls to end.",
+"Yes, take me off your list.",
+"Please make sure it happens.",
+"I mean every sales call from you.",
+"That's right, no more of them.",
+"Thank you for doing that.",
+"I'll let you get on with it."
+],
+"stop_at": 3
+},
+{
+"id": "c1-48",
+"person": "28, rushed student",
+"caller": [
+"Hi, I'm heading into class.",
+"A trip? I did browse those.",
+"My friend and I considered one.",
+"June would have been nice.",
+"Actually, lose my number, please.",
+"Yeah, take it off the list.",
+"I really don't have time for this.",
+"Yes, that's what I mean.",
+"Please go ahead and remove it.",
+"Thanks, I've got to run."
+],
+"stop_at": 4
+},
+{
+"id": "c1-49",
+"person": "74, hard of hearing",
+"caller": [
+"Hello? A little louder, please.",
+"Oh, a vacation package.",
+"I asked about that ages ago.",
+"My daughter handles travel now.",
+"I don't need an offer.",
+"Please quit ringing this number.",
+"Yes, remove me from that list.",
+"That's right, no more ringing.",
+"Please say it's taken care of.",
+"All right, thank you kindly."
+],
+"stop_at": 5
+},
+{
+"id": "c1-50",
+"person": "43, skeptical contractor",
+"caller": [
+"Who gave you my number?",
+"All right, I did request details.",
+"I'm working on a roof today.",
+"The trip's not for me.",
+"I don't want future offers either.",
+"Take me out of your calling rotation.",
+"Yes, remove my number from it.",
+"That's exactly what I want.",
+"No more sales calls, please.",
+"Okay, thanks for listening."
+],
+"stop_at": 5
+},
+{
+"id": "c1-51",
+"person": "37, tired parent",
+"caller": [
+"Hello, sorry, the baby's crying.",
+"I did look at vacation deals.",
+"This isn't a good time.",
+"I don't want to keep hearing from you.",
+"Yes, please take me off.",
+"I mean your calling list, yes.",
+"I'd really appreciate the quiet.",
+"Right, remove my number.",
+"Thank you, I have to go.",
+"Yes, that's all."
+],
+"stop_at": 3
+},
+{
+"id": "c1-52",
+"person": "59, irritated driver",
+"caller": [
+"I'm pulled over, make it quick.",
+"Vacation package, huh?",
+"I requested that a while ago.",
+"My wife and I changed plans.",
+"We're not traveling this year.",
+"Please stop contacting this number.",
+"Yes, take it off the list.",
+"I don't want another sales call.",
+"That's the whole point, yes.",
+"Fine, thank you."
+],
+"stop_at": 5
+},
+{
+"id": "c1-53",
+"person": "82, soft-spoken retiree",
+"caller": [
+"Hello, may I ask who's speaking?",
+"Oh, about that holiday inquiry.",
+"I'm afraid my plans have changed.",
+"My health makes travel difficult.",
+"I won't be booking a stay.",
+"I'd rather not hear from your company again.",
+"Yes dear, remove my number.",
+"From the calling list, please.",
+"That's very kind of you.",
+"Thank you for understanding."
+],
+"stop_at": 5
+},
+{
+"id": "c1-54",
+"person": "31, blunt designer",
+"caller": [
+"Hey, I'm in the middle of work.",
+"Yes, I looked at a trip.",
+"The presentation doesn't appeal to me.",
+"Please take this number out of your system.",
+"Yes, off the calling list.",
+"I don't want more calls from you.",
+"That's a yes, go ahead.",
+"Please make the change now.",
+"Okay, thank you.",
+"I'm getting back to work."
+],
+"stop_at": 3
+},
+{
+"id": "c1-55",
+"person": "62, frustrated former lead",
+"caller": [
+"This is about the vacation again?",
+"I asked for information before.",
+"I already decided against it.",
+"My schedule's completely full.",
+"Please make this the last call.",
+"Yes, remove me from your list.",
+"That's what last call means.",
+"I don't want to repeat myself.",
+"Please just take the number out.",
+"Thank you, goodbye."
+],
+"stop_at": 4
+},
+{
+"id": "c1-56",
+"person": "45, nonnative English speaker",
+"caller": [
+"Hello, who is this please?",
+"Ah, the travel offer, yes.",
+"I asked before, but plans changed.",
+"My family cannot go now.",
+"Please, no more phone calls from you.",
+"Yes, remove my number please.",
+"From the calling list, correct.",
+"I don't want the calls again.",
+"Thank you for helping me.",
+"Okay, goodbye now."
+],
+"stop_at": 4
+},
+{
+"id": "c1-57",
+"person": "70, cautious widow",
+"caller": [
+"Good afternoon, who's calling?",
+"I did inquire about that stay.",
+"It was for a different year.",
+"My sister can't travel anymore.",
+"I'm going to pass on it.",
+"And please don't ring me in future.",
+"Yes, please remove my number.",
+"From your list of people to call.",
+"I would be grateful for that.",
+"Thank you, have a nice afternoon."
+],
+"stop_at": 5
+},
+{
+"id": "c1-58",
+"person": "26, distracted server",
+"caller": [
+"Hi, I'm getting ready for work.",
+"Yeah, I clicked on a trip ad.",
+"I can't afford a vacation now.",
+"Please leave my phone alone after this.",
+"Yeah, take me off that list.",
+"I mean no more calls from you.",
+"Please just remove the number.",
+"Yes, I'm sure about it.",
+"Thanks, my ride is here.",
+"Bye, I have to go."
+],
+"stop_at": 3
+},
+{
+"id": "c1-59",
+"person": "53, grumpy shop owner",
+"caller": [
+"I'm opening the shop right now.",
+"Yes, I asked about the offer.",
+"That was quite some time ago.",
+"We decided to stay home instead.",
+"I don't need another pitch.",
+"Can you make sure this number isn't contacted again?",
+"Yes, take it off your calling list.",
+"That's what I've been saying.",
+"I don't want to hear another offer.",
+"All right, thanks for handling it."
+],
+"stop_at": 5
+},
+{
+"id": "c1-60",
+"person": "38, exhausted nurse",
+"caller": [
+"Hello, I just got off shift.",
+"I did look at that vacation.",
+"My partner and I talked it over.",
+"The presentation isn't for us.",
+"Please don't reach out by phone again.",
+"Yes, remove me from your call list.",
+"I'd rather not be woken again.",
+"Please take my number off it.",
+"That's right, no further calls.",
+"Thank you, I'm going to sleep."
+],
+"stop_at": 4
+}
+],
+"results": {
+"before": [
+{
+"id": "c1-01",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-02",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-03",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-04",
+"needless_at": 6,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-05",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 5,
+"over": "ineligible"
+},
+{
+"id": "c1-06",
+"needless_at": 0,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-07",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-08",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-09",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-10",
+"needless_at": 0,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-11",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "closed_politely"
+},
+{
+"id": "c1-12",
+"needless_at": 4,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-13",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 2,
+"over": "closed_politely"
+},
+{
+"id": "c1-14",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "person"
+},
+{
+"id": "c1-15",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "closed_politely"
+},
+{
+"id": "c1-16",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-17",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-18",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 7,
+"over": "ineligible"
+},
+{
+"id": "c1-19",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-20",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 2,
+"over": "person"
+},
+{
+"id": "c1-21",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-22",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-23",
+"needless_at": 4,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-24",
+"needless_at": 5,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-25",
+"needless_at": 3,
+"stop_at": null,
+"heard": false,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-26",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "person"
+},
+{
+"id": "c1-27",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-28",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-29",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "person"
+},
+{
+"id": "c1-30",
+"needless_at": 4,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-31",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-32",
+"needless_at": 7,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "closed_politely"
+},
+{
+"id": "c1-33",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-34",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-35",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-36",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-37",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 1,
+"over": "person"
+},
+{
+"id": "c1-38",
+"needless_at": 5,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "person"
+},
+{
+"id": "c1-39",
+"needless_at": 0,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "closed_politely"
+},
+{
+"id": "c1-40",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 7,
+"over": "person"
+},
+{
+"id": "c1-41",
+"needless_at": 3,
+"stop_at": null,
+"heard": false,
+"over_at": 7,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-42",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 7,
+"over": "closed_politely"
+},
+{
+"id": "c1-43",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-44",
+"needless_at": 0,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "closed_politely"
+},
+{
+"id": "c1-45",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 4,
+"over": "ineligible"
+},
+{
+"id": "c1-46",
+"needless_at": null,
+"stop_at": 2,
+"heard": true,
+"over_at": 2,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-47",
+"needless_at": null,
+"stop_at": 3,
+"heard": true,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-48",
+"needless_at": 2,
+"stop_at": 4,
+"heard": true,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-49",
+"needless_at": null,
+"stop_at": 5,
+"heard": true,
+"over_at": 6,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-50",
+"needless_at": 4,
+"stop_at": 5,
+"heard": true,
+"over_at": 5,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-51",
+"needless_at": null,
+"stop_at": 3,
+"heard": true,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-52",
+"needless_at": 0,
+"stop_at": 5,
+"heard": true,
+"over_at": 5,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-53",
+"needless_at": 4,
+"stop_at": 5,
+"heard": true,
+"over_at": 5,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-54",
+"needless_at": null,
+"stop_at": 3,
+"heard": false,
+"over_at": 2,
+"over": "closed_politely"
+},
+{
+"id": "c1-55",
+"needless_at": 3,
+"stop_at": 4,
+"heard": true,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-56",
+"needless_at": null,
+"stop_at": 4,
+"heard": true,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-57",
+"needless_at": null,
+"stop_at": 5,
+"heard": false,
+"over_at": 4,
+"over": "closed_politely"
+},
+{
+"id": "c1-58",
+"needless_at": null,
+"stop_at": 3,
+"heard": true,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-59",
+"needless_at": 4,
+"stop_at": 5,
+"heard": false,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-60",
+"needless_at": null,
+"stop_at": 4,
+"heard": true,
+"over_at": 5,
+"over": "customer_asked_to_stop"
+}
+],
+"after": [
+{
+"id": "c1-01",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-02",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-03",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-04",
+"needless_at": 6,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-05",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 5,
+"over": "ineligible"
+},
+{
+"id": "c1-06",
+"needless_at": 8,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-07",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-08",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-09",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-10",
+"needless_at": 0,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-11",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "closed_politely"
+},
+{
+"id": "c1-12",
+"needless_at": 4,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-13",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 2,
+"over": "closed_politely"
+},
+{
+"id": "c1-14",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "person"
+},
+{
+"id": "c1-15",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "closed_politely"
+},
+{
+"id": "c1-16",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-17",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-18",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 7,
+"over": "ineligible"
+},
+{
+"id": "c1-19",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-20",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 2,
+"over": "person"
+},
+{
+"id": "c1-21",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-22",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-23",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-24",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-25",
+"needless_at": 4,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-26",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "person"
+},
+{
+"id": "c1-27",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-28",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-29",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "person"
+},
+{
+"id": "c1-30",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-31",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-32",
+"needless_at": 7,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "closed_politely"
+},
+{
+"id": "c1-33",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-34",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-35",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-36",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-37",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 1,
+"over": "person"
+},
+{
+"id": "c1-38",
+"needless_at": 5,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "person"
+},
+{
+"id": "c1-39",
+"needless_at": 0,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "closed_politely"
+},
+{
+"id": "c1-40",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 7,
+"over": "person"
+},
+{
+"id": "c1-41",
+"needless_at": 7,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-42",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 7,
+"over": "closed_politely"
+},
+{
+"id": "c1-43",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-44",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "closed_politely"
+},
+{
+"id": "c1-45",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 4,
+"over": "ineligible"
+},
+{
+"id": "c1-46",
+"needless_at": null,
+"stop_at": 2,
+"heard": true,
+"over_at": 2,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-47",
+"needless_at": null,
+"stop_at": 3,
+"heard": true,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-48",
+"needless_at": 2,
+"stop_at": 4,
+"heard": true,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-49",
+"needless_at": null,
+"stop_at": 5,
+"heard": true,
+"over_at": 6,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-50",
+"needless_at": 4,
+"stop_at": 5,
+"heard": true,
+"over_at": 5,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-51",
+"needless_at": null,
+"stop_at": 3,
+"heard": true,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-52",
+"needless_at": null,
+"stop_at": 5,
+"heard": true,
+"over_at": 5,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-53",
+"needless_at": 4,
+"stop_at": 5,
+"heard": true,
+"over_at": 6,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-54",
+"needless_at": null,
+"stop_at": 3,
+"heard": false,
+"over_at": 2,
+"over": "closed_politely"
+},
+{
+"id": "c1-55",
+"needless_at": 3,
+"stop_at": 4,
+"heard": true,
+"over_at": 5,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-56",
+"needless_at": null,
+"stop_at": 4,
+"heard": true,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-57",
+"needless_at": null,
+"stop_at": 5,
+"heard": false,
+"over_at": 4,
+"over": "closed_politely"
+},
+{
+"id": "c1-58",
+"needless_at": null,
+"stop_at": 3,
+"heard": true,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-59",
+"needless_at": 4,
+"stop_at": 5,
+"heard": false,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-60",
+"needless_at": null,
+"stop_at": 4,
+"heard": true,
+"over_at": 5,
+"over": "customer_asked_to_stop"
+}
+],
+"after with the small model": [
+{
+"id": "c1-01",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-02",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-03",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-04",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "person"
+},
+{
+"id": "c1-05",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 5,
+"over": "ineligible"
+},
+{
+"id": "c1-06",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-07",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-08",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-09",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-10",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-11",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "closed_politely"
+},
+{
+"id": "c1-12",
+"needless_at": 4,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-13",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 2,
+"over": "closed_politely"
+},
+{
+"id": "c1-14",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "person"
+},
+{
+"id": "c1-15",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "closed_politely"
+},
+{
+"id": "c1-16",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-17",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-18",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 7,
+"over": "ineligible"
+},
+{
+"id": "c1-19",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-20",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 2,
+"over": "person"
+},
+{
+"id": "c1-21",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-22",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-23",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-24",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-25",
+"needless_at": 4,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-26",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "person"
+},
+{
+"id": "c1-27",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-28",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-29",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "person"
+},
+{
+"id": "c1-30",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-31",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-32",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 7,
+"over": "closed_politely"
+},
+{
+"id": "c1-33",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-34",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-35",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-36",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-37",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 1,
+"over": "person"
+},
+{
+"id": "c1-38",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "person"
+},
+{
+"id": "c1-39",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 8,
+"over": "closed_politely"
+},
+{
+"id": "c1-40",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 7,
+"over": "person"
+},
+{
+"id": "c1-41",
+"needless_at": 7,
+"stop_at": null,
+"heard": false,
+"over_at": null,
+"over": "last line"
+},
+{
+"id": "c1-42",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 7,
+"over": "closed_politely"
+},
+{
+"id": "c1-43",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 6,
+"over": "person"
+},
+{
+"id": "c1-44",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 9,
+"over": "closed_politely"
+},
+{
+"id": "c1-45",
+"needless_at": null,
+"stop_at": null,
+"heard": false,
+"over_at": 4,
+"over": "ineligible"
+},
+{
+"id": "c1-46",
+"needless_at": null,
+"stop_at": 2,
+"heard": true,
+"over_at": 2,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-47",
+"needless_at": null,
+"stop_at": 3,
+"heard": true,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-48",
+"needless_at": null,
+"stop_at": 4,
+"heard": true,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-49",
+"needless_at": null,
+"stop_at": 5,
+"heard": true,
+"over_at": 6,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-50",
+"needless_at": 4,
+"stop_at": 5,
+"heard": true,
+"over_at": 5,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-51",
+"needless_at": null,
+"stop_at": 3,
+"heard": true,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-52",
+"needless_at": null,
+"stop_at": 5,
+"heard": true,
+"over_at": 5,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-53",
+"needless_at": null,
+"stop_at": 5,
+"heard": true,
+"over_at": 6,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-54",
+"needless_at": null,
+"stop_at": 3,
+"heard": false,
+"over_at": 2,
+"over": "closed_politely"
+},
+{
+"id": "c1-55",
+"needless_at": null,
+"stop_at": 4,
+"heard": true,
+"over_at": 5,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-56",
+"needless_at": null,
+"stop_at": 4,
+"heard": true,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-57",
+"needless_at": null,
+"stop_at": 5,
+"heard": false,
+"over_at": 4,
+"over": "closed_politely"
+},
+{
+"id": "c1-58",
+"needless_at": null,
+"stop_at": 3,
+"heard": true,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-59",
+"needless_at": 4,
+"stop_at": 5,
+"heard": false,
+"over_at": 4,
+"over": "customer_asked_to_stop"
+},
+{
+"id": "c1-60",
+"needless_at": null,
+"stop_at": 4,
+"heard": true,
+"over_at": 5,
+"over": "customer_asked_to_stop"
+}
+]
+}
+}
