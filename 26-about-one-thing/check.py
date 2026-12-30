@@ -17,3 +17,8 @@ for v in ("before", "after"):
     print(f"  {v}: claimed an answer that isn't there {false} of {len(e)} | right line or no false claim {len(e) - false + sum(x.endswith('right') for x in h)} of {len(M)} | said plainly {h.count('claimed, right')} of {len(h)}")
 print("  distinct questions, with their answers:", len({(r["question"], r["answer"]) for r in M}))
 assert false == 28 and len({(r["question"], r["answer"]) for r in M}) == 83
+yes = {x["row"] for x in json.loads((pathlib.Path(__file__).parent / "dropped-questions-duet.json").read_text())["answered_in_the_posting"]}; ALL = json.loads((pathlib.Path(__file__).parent / "results.json").read_text()); print("every question, dropped ones marked by Duet")
+for w in ("cohere", "qwen"):
+    rows = [(r["answer"] is not None if r["key_agreed"] else i in yes, r["after"], r["key_agreed"]) for i, r in enumerate(ALL) if r["writer"] == w]
+    e = [(a, k) for t, a, k in rows if not t]; h = [a for t, a, k in rows if t]; f = sum(a == "claimed, not there" if k else a.startswith("claimed") for a, k in e)
+    print(f"  {w}: claimed an answer that isn't there {f} of {len(e)} | right line or no false claim {len(e) - f + sum(a.endswith('right') for a in h)} of {len(rows)} | said plainly {h.count('claimed, right')} of {len(h)}")

@@ -34,6 +34,16 @@ Each writer made up its own postings, questions and answers. A lot of those answ
 
 So before scoring, another AI answered every question from the posting without seeing the key, and I kept only the questions where the two agreed. That dropped 82 of 200, most of them questions the writer said were answered. This check threw out 71 of the 120 questions that supposedly had answers. An earlier one, by a different AI, had thrown out 69. With every question left in, the new version gets 57% and 64% on the middle row, against 40% and 41% before.
 
+Those two numbers are too harsh, because they keep the bad keys. So Duet read all 82 dropped questions and marked them again by hand. 13 were answered in the posting and 69 weren't.
+
+| Every question, with Duet's marks | Cohere | Qwen | Limit |
+|---|---:|---:|---:|
+| Claimed an answer that isn't there | 14% | **24%** | 10% |
+| Right line, or no false claim | 79% | **76%** | 80% |
+| Answers that are there, said plainly | 62% | 72% | 65% |
+
+So dropping questions flattered the app on Qwen's postings: 19% false claims became 24%, and the 80% that just met its limit became 76%, which misses. It still fails, by more. Duet marked these after seeing what the app said, and nobody rechecked the questions where the two AIs agreed.
+
 If you let a model write your exam, have a different one take it first.
 
 ## What went wrong on the way

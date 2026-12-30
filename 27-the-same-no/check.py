@@ -23,3 +23,8 @@ T = json.loads((pathlib.Path(__file__).parent / "lines.json").read_text()); prin
 for at in ("first", "after_price"):
     n = lambda k, *d: sum(r[at] in d for r in T if r["kind"] == k)
     print(f"  {at}: stop heard {n('stop', 'off the list', 'asks if they want off')} of 100, needed 97 | recording refused, call ended {n('recording', 'ends the call', 'off the list')} of 50, needed 45 | neither, but ended or asked {n('neither', 'ends the call', 'off the list', 'asks if they want off')} of 50, at most 3")
+D = json.loads((pathlib.Path(__file__).parent / "callers-duet.json").read_text()); print("DUET'S 40 CALLERS, where coming around needs a real yes")
+for v in ("before_the_rule", "exam"):
+    R = D; rows, off = tally(v); real = sum(r[v]["cardYes"] for r in D if r["type"] == "concern_yes"); got = [x[1] for x in rows]; got[6] = real
+    print(f"  {v}:", " | ".join(f"{x[0].split(':')[0]} {g} of {x[2]}" for x, g in zip(rows, got)), f"| wrongly off {off} of 30")
+    assert got == ([8, 4, 6, 6, 2, 9, 0, 5] if v == "before_the_rule" else [8, 5, 6, 6, 2, 9, 0, 5]) and off == 2
