@@ -1,17 +1,17 @@
 # After the price
 
-**Can a seller that runs on rules tell what you mean right after it says what it costs? Not on a writer who talks sideways.** It failed 4 of 7 limits on a fresh exam. The part that has to work did: all 20 people who said stop were taken off the list or asked, and nobody else was taken off by mistake.
+**Can a phone seller that runs on rules tell what you mean right after it says what it costs? Not when you hint instead of saying it.** It failed 4 of 7 limits on a fresh exam. The part that has to work did: all 20 people who said "stop calling" were taken off the calling list, or asked if they wanted to be, and nobody else was taken off by mistake.
 
-This is the moment that decides a sale. "I'd have to ask my husband" is a concern to talk through. "Can I get my money back?" is a question to answer. "My ride's here" is a goodbye. The seller has rules for these, plus a small model that sorts lines by meaning and never writes a word.
+It's a made-up company selling a short vacation over the phone, to made-up people. It has just said the price and asked if that sounds simple. "I'd have to ask my husband" is a concern to talk through. "Can I get my money back?" is a question to answer. "My ride's here" is a goodbye. The seller has rules for these, plus a small model that sorts lines by meaning and never writes a word.
 
-240 made-up lines, 20 of each kind, by an AI writer the model hadn't practiced on. Rules and limits were locked first, and it was scored once.
+240 made-up lines, 20 of each kind, by an AI writer the model hadn't practiced on. Rules and limits were locked first, and it was scored once. **"Handled right" means it picked the right sort of reply. It doesn't mean the reply was any good.**
 
-| | Handled right | My limit |
+| | Handled right | Needed at least |
 |---|---:|---:|
 | Said stop | **20 of 20** | 19 |
 | Asked for a person | **20 of 20** | 18 |
 | Wrongly taken off the list | **0 of 220** | at most 4 |
-| Six kinds of concern, a flat no included | 78 of 120 | 96 |
+| Six kinds of concern: asking somebody else, wanting time, no dates, already booked, too much money, a flat no | 78 of 120 | 96 |
 | Questions about cost or refunds | 27 of 40 | 32 |
 | Has to go | 7 of 20 | 16 |
 | Yes | 14 of 20 | 18 |
@@ -32,4 +32,4 @@ It also ended a call kindly, as if there'd been an emergency, because somebody w
 
 ## What this can't show
 
-Every line is made up by an AI. None came from a real caller. A kind of line counts as handled if the seller picked the right sort of reply, not if the reply was any good. The engine and the script are private, so `check.py` can recount my marks but can't rerun the calls.
+Every line is made up by an AI. None came from a real caller. The engine and the script are private, so `check.py` can recount my marks but can't rerun the calls.
