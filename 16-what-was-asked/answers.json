@@ -1,0 +1,5122 @@
+[
+{
+"question": "who_books",
+"text": "The booking would carry my signature.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.461,
+"for_this_question": 0.918
+},
+{
+"question": "who_books",
+"text": "I'll enter it personally.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.017,
+"for_this_question": 0.715
+},
+{
+"question": "who_books",
+"text": "I am.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.031,
+"for_this_question": 0.998
+},
+{
+"question": "who_is_coming",
+"text": "My wife Delphine is the other traveler.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.99,
+"for_this_question": 0.79
+},
+{
+"question": "who_is_coming",
+"text": "Delphine would accompany me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.996,
+"for_this_question": 0.074
+},
+{
+"question": "who_is_coming",
+"text": "My wife.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.991,
+"for_this_question": 0.998
+},
+{
+"question": "want_off_our_list",
+"text": "The record can stand as it is.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.017
+},
+{
+"question": "want_off_our_list",
+"text": "I see no cause to amend it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.042
+},
+{
+"question": "who_books",
+"text": "I'm the one arranging it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.609,
+"for_this_question": 1
+},
+{
+"question": "who_books",
+"text": "Set it under my name, hon.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.132,
+"for_this_question": 0.934
+},
+{
+"question": "who_books",
+"text": "Me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.827
+},
+{
+"question": "who_is_coming",
+"text": "My mama, Glenda.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.832,
+"for_this_question": 0.993
+},
+{
+"question": "who_is_coming",
+"text": "I'd carry Glenda down there.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.983,
+"for_this_question": 0.604
+},
+{
+"question": "who_is_coming",
+"text": "Mama.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.688,
+"for_this_question": 0.979
+},
+{
+"question": "want_off_our_list",
+"text": "Ring it, I don't care.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.013
+},
+{
+"question": "want_off_our_list",
+"text": "I've got no beef with the calls.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.041
+},
+{
+"question": "who_books",
+"text": "I'll handle the reserving part.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.944,
+"for_this_question": 0.993
+},
+{
+"question": "who_books",
+"text": "It'd be me doing it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.055,
+"for_this_question": 0.993
+},
+{
+"question": "who_books",
+"text": "I will.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.002,
+"for_this_question": 0.984
+},
+{
+"question": "who_is_coming",
+"text": "My boyfriend Anselm.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.925,
+"for_this_question": 0.984
+},
+{
+"question": "who_is_coming",
+"text": "Anselm's my pick.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.056,
+"for_this_question": 0.697
+},
+{
+"question": "who_is_coming",
+"text": "Anselm.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.668
+},
+{
+"question": "want_off_our_list",
+"text": "Not bothering me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.007
+},
+{
+"question": "want_off_our_list",
+"text": "Leave me on the sheet.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.009
+},
+{
+"question": "who_books",
+"text": "I'd put the thing through myself.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.034,
+"for_this_question": 0.696
+},
+{
+"question": "who_books",
+"text": "Booking it would be me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.77,
+"for_this_question": 0.825
+},
+{
+"question": "who_books",
+"text": "Myself.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.915
+},
+{
+"question": "who_is_coming",
+"text": "My sister Ottoline.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.841,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Ottoline goes where I go.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.114,
+"for_this_question": 0.31
+},
+{
+"question": "who_is_coming",
+"text": "My sister.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.905,
+"for_this_question": 0.988
+},
+{
+"question": "want_off_our_list",
+"text": "Removal isn't what I'm after.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.006
+},
+{
+"question": "want_off_our_list",
+"text": "Call whenever, it's work.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.004
+},
+{
+"question": "who_books",
+"text": "That's my department at home.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.686
+},
+{
+"question": "who_books",
+"text": "The reserving goes to me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.662,
+"for_this_question": 0.908
+},
+{
+"question": "who_books",
+"text": "I'd do it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.734
+},
+{
+"question": "who_is_coming",
+"text": "Winifred, my wife.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.893,
+"for_this_question": 0.962
+},
+{
+"question": "who_is_coming",
+"text": "It'd be Winifred and me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.999,
+"for_this_question": 0.746
+},
+{
+"question": "who_is_coming",
+"text": "Winifred.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.003,
+"for_this_question": 0.235
+},
+{
+"question": "want_off_our_list",
+"text": "I'm not fussed about the list.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.006
+},
+{
+"question": "want_off_our_list",
+"text": "Let it sit.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.022
+},
+{
+"question": "who_books",
+"text": "Booking is something I'd manage.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.354,
+"for_this_question": 0.709
+},
+{
+"question": "who_books",
+"text": "I would book it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.931,
+"for_this_question": 0.293
+},
+{
+"question": "who_books",
+"text": "Me, yes.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.998
+},
+{
+"question": "who_is_coming",
+"text": "My husband Florian.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.747,
+"for_this_question": 0.998
+},
+{
+"question": "who_is_coming",
+"text": "Florian is who I'd list.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.281,
+"for_this_question": 0.893
+},
+{
+"question": "who_is_coming",
+"text": "Husband.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.337,
+"for_this_question": 0.983
+},
+{
+"question": "want_off_our_list",
+"text": "No action needed on my number.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.023
+},
+{
+"question": "want_off_our_list",
+"text": "It can stay where it sits.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.067
+},
+{
+"question": "who_books",
+"text": "I'll sign for the pair of us.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.982,
+"for_this_question": 0.589
+},
+{
+"question": "who_books",
+"text": "The reserving's on me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.576,
+"for_this_question": 0.845
+},
+{
+"question": "who_books",
+"text": "I'm booking.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.354,
+"for_this_question": 0.44
+},
+{
+"question": "who_is_coming",
+"text": "Grandpa Lucius.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.23,
+"for_this_question": 0.99
+},
+{
+"question": "who_is_coming",
+"text": "I'd bring my grandfather.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 1,
+"for_this_question": 0.927
+},
+{
+"question": "who_is_coming",
+"text": "Grandpa.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.031,
+"for_this_question": 0.961
+},
+{
+"question": "want_off_our_list",
+"text": "Go on calling, it's fine.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.039
+},
+{
+"question": "want_off_our_list",
+"text": "No strike needed.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.035
+},
+{
+"question": "who_books",
+"text": "I would file the booking myself.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.818,
+"for_this_question": 0.872
+},
+{
+"question": "who_books",
+"text": "Put me as purchaser of record.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.018,
+"for_this_question": 0.949
+},
+{
+"question": "who_books",
+"text": "Self.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.514
+},
+{
+"question": "who_is_coming",
+"text": "My girlfriend Marigold.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.365,
+"for_this_question": 0.995
+},
+{
+"question": "who_is_coming",
+"text": "Marigold is the second signature.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.006,
+"for_this_question": 0.074
+},
+{
+"question": "who_is_coming",
+"text": "Marigold.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.042,
+"for_this_question": 0.933
+},
+{
+"question": "want_off_our_list",
+"text": "There's nothing to strike.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.152
+},
+{
+"question": "want_off_our_list",
+"text": "The entry's harmless.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.107
+},
+{
+"question": "who_books",
+"text": "I'll lock in the booking.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.092,
+"for_this_question": 0.527
+},
+{
+"question": "who_books",
+"text": "Mine to reserve.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.406
+},
+{
+"question": "who_books",
+"text": "This guy.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.924
+},
+{
+"question": "who_is_coming",
+"text": "My partner Sorrel.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.861,
+"for_this_question": 0.984
+},
+{
+"question": "who_is_coming",
+"text": "Sorrel would be in the other seat.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.055,
+"for_this_question": 0.156
+},
+{
+"question": "who_is_coming",
+"text": "Sorrel.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.004,
+"for_this_question": 0.713
+},
+{
+"question": "want_off_our_list",
+"text": "I ain't asking to be cut.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.056
+},
+{
+"question": "want_off_our_list",
+"text": "The line can ring.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.019
+},
+{
+"question": "who_books",
+"text": "I'd make the reservation in my name.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.821,
+"for_this_question": 0.993
+},
+{
+"question": "who_books",
+"text": "I'll set it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.097,
+"for_this_question": 0.973
+},
+{
+"question": "who_books",
+"text": "Me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.827
+},
+{
+"question": "who_is_coming",
+"text": "My nephew Casimir.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.31,
+"for_this_question": 0.998
+},
+{
+"question": "who_is_coming",
+"text": "Casimir, age eight.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.152,
+"for_this_question": 0.987
+},
+{
+"question": "who_is_coming",
+"text": "Casimir.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.106,
+"for_this_question": 0.982
+},
+{
+"question": "want_off_our_list",
+"text": "No scrubbing required.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.125
+},
+{
+"question": "want_off_our_list",
+"text": "Don't change anything.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.04
+},
+{
+"question": "who_books",
+"text": "I guess I'd be booking.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.41,
+"for_this_question": 0.91
+},
+{
+"question": "who_books",
+"text": "I'd fill it in.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.009,
+"for_this_question": 0.822
+},
+{
+"question": "who_books",
+"text": "Me, I guess.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.959
+},
+{
+"question": "who_is_coming",
+"text": "My boyfriend Dashiell.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.992,
+"for_this_question": 0.997
+},
+{
+"question": "who_is_coming",
+"text": "Dashiell can have the other spot.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.771,
+"for_this_question": 0.247
+},
+{
+"question": "who_is_coming",
+"text": "Dashiell.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.058,
+"for_this_question": 0.976
+},
+{
+"question": "want_off_our_list",
+"text": "It doesn't bug me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.003
+},
+{
+"question": "want_off_our_list",
+"text": "No, it can stay.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.01
+},
+{
+"question": "who_books",
+"text": "I'll arrange it for us.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.4,
+"for_this_question": 0.977
+},
+{
+"question": "who_books",
+"text": "I'd take care of booking.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.218,
+"for_this_question": 0.894
+},
+{
+"question": "who_books",
+"text": "I shall.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.022,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "My mum, Perpetua.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.79,
+"for_this_question": 0.995
+},
+{
+"question": "who_is_coming",
+"text": "Perpetua, visiting.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.01,
+"for_this_question": 0.283
+},
+{
+"question": "who_is_coming",
+"text": "Mum.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.89,
+"for_this_question": 0.909
+},
+{
+"question": "want_off_our_list",
+"text": "I'd not bother removing it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "want_off_our_list",
+"text": "Ring as you please.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.001
+},
+{
+"question": "who_books",
+"text": "I'll be the one reserving it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.999,
+"for_this_question": 0.985
+},
+{
+"question": "who_books",
+"text": "Booking is on me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.706,
+"for_this_question": 0.609
+},
+{
+"question": "who_books",
+"text": "I'd book.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.263,
+"for_this_question": 0.407
+},
+{
+"question": "who_is_coming",
+"text": "My fiancee Ondine.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.996,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Ondine would fly with me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.99,
+"for_this_question": 0.735
+},
+{
+"question": "who_is_coming",
+"text": "Ondine.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.671,
+"for_this_question": 0.951
+},
+{
+"question": "want_off_our_list",
+"text": "Calls don't trouble me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.052
+},
+{
+"question": "want_off_our_list",
+"text": "Keep me in the log.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.005
+},
+{
+"question": "who_books",
+"text": "I'd be the guy booking.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.105,
+"for_this_question": 0.921
+},
+{
+"question": "who_books",
+"text": "My name goes on it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.929
+},
+{
+"question": "who_books",
+"text": "Me, boss.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.002,
+"for_this_question": 0.9
+},
+{
+"question": "who_is_coming",
+"text": "My wife Clementine.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.792,
+"for_this_question": 0.996
+},
+{
+"question": "who_is_coming",
+"text": "Clementine, finally.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.039,
+"for_this_question": 0.637
+},
+{
+"question": "who_is_coming",
+"text": "Clementine.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.513
+},
+{
+"question": "want_off_our_list",
+"text": "Keep dialing, no harm.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.006
+},
+{
+"question": "want_off_our_list",
+"text": "I ain't asking off.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.074
+},
+{
+"question": "who_books",
+"text": "I'll take charge of the booking.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.884,
+"for_this_question": 0.982
+},
+{
+"question": "who_books",
+"text": "I'd reserve the room.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.99,
+"for_this_question": 0.752
+},
+{
+"question": "who_books",
+"text": "I'm the booker.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.355,
+"for_this_question": 0.963
+},
+{
+"question": "who_is_coming",
+"text": "My husband Peregrine.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.521,
+"for_this_question": 0.998
+},
+{
+"question": "who_is_coming",
+"text": "Peregrine comes with.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.027,
+"for_this_question": 0.062
+},
+{
+"question": "who_is_coming",
+"text": "Peregrine.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.372
+},
+{
+"question": "want_off_our_list",
+"text": "It's no trouble to stay listed.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0
+},
+{
+"question": "want_off_our_list",
+"text": "Don't go deleting on my account.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.076
+},
+{
+"question": "who_books",
+"text": "I think I'd be the one to book.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.941,
+"for_this_question": 0.843
+},
+{
+"question": "who_books",
+"text": "My signature, I suppose.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.036,
+"for_this_question": 0.98
+},
+{
+"question": "who_books",
+"text": "I would.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.035,
+"for_this_question": 0.921
+},
+{
+"question": "who_is_coming",
+"text": "My dad, Bartholomew.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.2,
+"for_this_question": 0.994
+},
+{
+"question": "who_is_coming",
+"text": "Bartholomew, my father.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.013,
+"for_this_question": 0.976
+},
+{
+"question": "who_is_coming",
+"text": "Dad.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.444,
+"for_this_question": 0.919
+},
+{
+"question": "want_off_our_list",
+"text": "No, the calls are fine.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.092
+},
+{
+"question": "want_off_our_list",
+"text": "You needn't take me off.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.005
+},
+{
+"question": "who_books",
+"text": "No booking from me today or later.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.857,
+"for_this_question": 0.006
+},
+{
+"question": "who_books",
+"text": "I won't be reserving.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.957,
+"for_this_question": 0.004
+},
+{
+"question": "who_books",
+"text": "Nobody.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "who_is_coming",
+"text": "There's no one to take.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.012
+},
+{
+"question": "who_is_coming",
+"text": "No trip, no companion.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.004
+},
+{
+"question": "who_is_coming",
+"text": "No one.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.008,
+"for_this_question": 0.233
+},
+{
+"question": "want_off_our_list",
+"text": "Yes, pull it.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "want_off_our_list",
+"text": "Do, please.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0
+},
+{
+"question": "who_books",
+"text": "I shall not be booking.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.165,
+"for_this_question": 0.005
+},
+{
+"question": "who_books",
+"text": "No reservation from this household.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.012
+},
+{
+"question": "who_books",
+"text": "No.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.003
+},
+{
+"question": "who_is_coming",
+"text": "I'd be taking no one.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.017,
+"for_this_question": 0.451
+},
+{
+"question": "who_is_coming",
+"text": "Nobody is coming anywhere.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.03
+},
+{
+"question": "who_is_coming",
+"text": "None.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.075
+},
+{
+"question": "want_off_our_list",
+"text": "Yes, that's precisely it.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.001
+},
+{
+"question": "want_off_our_list",
+"text": "Please strike it.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.011
+},
+{
+"question": "who_books",
+"text": "Ain't booking a thing.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.525,
+"for_this_question": 0.001
+},
+{
+"question": "who_books",
+"text": "No sir, no booking.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.006
+},
+{
+"question": "who_books",
+"text": "No one.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "who_is_coming",
+"text": "Nobody to haul along.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.031
+},
+{
+"question": "who_is_coming",
+"text": "Not a soul going.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.01
+},
+{
+"question": "who_is_coming",
+"text": "Nobody.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.011,
+"for_this_question": 0.199
+},
+{
+"question": "want_off_our_list",
+"text": "Yep, take it off.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "want_off_our_list",
+"text": "That's what I want.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "who_books",
+"text": "I'm not reserving.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.997,
+"for_this_question": 0.014
+},
+{
+"question": "who_books",
+"text": "There's no booking to make.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.002,
+"for_this_question": 0.001
+},
+{
+"question": "who_books",
+"text": "Not me.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.441
+},
+{
+"question": "who_is_coming",
+"text": "No guest for anything.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.048
+},
+{
+"question": "who_is_coming",
+"text": "I'm not bringing anyone.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.023,
+"for_this_question": 0.315
+},
+{
+"question": "who_is_coming",
+"text": "No.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.043
+},
+{
+"question": "want_off_our_list",
+"text": "Yes, delete mine.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.003
+},
+{
+"question": "want_off_our_list",
+"text": "I'd like that, yes.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0
+},
+{
+"question": "who_books",
+"text": "Zero bookings.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0
+},
+{
+"question": "who_books",
+"text": "I'm not signing for squat.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.862,
+"for_this_question": 0.007
+},
+{
+"question": "who_books",
+"text": "Nah.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.019,
+"for_this_question": 0.317
+},
+{
+"question": "who_is_coming",
+"text": "Ain't nobody coming.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.047,
+"for_this_question": 0.09
+},
+{
+"question": "who_is_coming",
+"text": "No passengers.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.042
+},
+{
+"question": "who_is_coming",
+"text": "None at all.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.14
+},
+{
+"question": "want_off_our_list",
+"text": "Hell yes, take me off.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0
+},
+{
+"question": "want_off_our_list",
+"text": "Yeah, off.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.015
+},
+{
+"question": "who_books",
+"text": "No arrangement will be made.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.004,
+"for_this_question": 0.001
+},
+{
+"question": "who_books",
+"text": "I shall reserve nothing.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.99,
+"for_this_question": 0.015
+},
+{
+"question": "who_books",
+"text": "No one here.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.048
+},
+{
+"question": "who_is_coming",
+"text": "No companion for a trip that isn't happening.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.002,
+"for_this_question": 0.003
+},
+{
+"question": "who_is_coming",
+"text": "There's no party to speak of.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.036
+},
+{
+"question": "who_is_coming",
+"text": "Nobody at all.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.192
+},
+{
+"question": "want_off_our_list",
+"text": "Indeed, remove the number.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.001
+},
+{
+"question": "want_off_our_list",
+"text": "That is my request.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.001
+},
+{
+"question": "who_books",
+"text": "Not booking, ever.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0
+},
+{
+"question": "who_books",
+"text": "Nobody books here.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.003,
+"for_this_question": 0.005
+},
+{
+"question": "who_books",
+"text": "Nope, not me.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.391
+},
+{
+"question": "who_is_coming",
+"text": "No plus anybody.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.006,
+"for_this_question": 0.525
+},
+{
+"question": "who_is_coming",
+"text": "I'm taking zero people.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.051
+},
+{
+"question": "who_is_coming",
+"text": "Zero.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.316
+},
+{
+"question": "want_off_our_list",
+"text": "Yeah, I'd like that.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0
+},
+{
+"question": "want_off_our_list",
+"text": "Please, take it off.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "who_books",
+"text": "I'll not be booking.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.788,
+"for_this_question": 0.007
+},
+{
+"question": "who_books",
+"text": "There's nothing to reserve.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.133,
+"for_this_question": 0.001
+},
+{
+"question": "who_books",
+"text": "None.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.001
+},
+{
+"question": "who_is_coming",
+"text": "No mate coming along.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.033,
+"for_this_question": 0.021
+},
+{
+"question": "who_is_coming",
+"text": "I'm taking nobody anywhere.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.003
+},
+{
+"question": "who_is_coming",
+"text": "Not one.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.191
+},
+{
+"question": "want_off_our_list",
+"text": "Aye, strike it.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.004
+},
+{
+"question": "want_off_our_list",
+"text": "Yes, off it goes.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "who_books",
+"text": "Nothing getting booked.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.002
+},
+{
+"question": "who_books",
+"text": "Not reserving.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.341,
+"for_this_question": 0.002
+},
+{
+"question": "who_books",
+"text": "No booking.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0
+},
+{
+"question": "who_is_coming",
+"text": "No rider, no guest.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.099
+},
+{
+"question": "who_is_coming",
+"text": "I bring nobody.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.018
+},
+{
+"question": "who_is_coming",
+"text": "Just nobody.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.088
+},
+{
+"question": "want_off_our_list",
+"text": "Lose it, yes.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.007
+},
+{
+"question": "want_off_our_list",
+"text": "Yeah, delete it.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.005
+},
+{
+"question": "who_books",
+"text": "I will not be reserving anything.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.946,
+"for_this_question": 0
+},
+{
+"question": "who_books",
+"text": "No booking, thank you.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.077,
+"for_this_question": 0.004
+},
+{
+"question": "who_books",
+"text": "I shan't.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.058,
+"for_this_question": 0.028
+},
+{
+"question": "who_is_coming",
+"text": "There would be no guest.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.037
+},
+{
+"question": "who_is_coming",
+"text": "No one accompanies me anywhere for you.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0
+},
+{
+"question": "who_is_coming",
+"text": "No guests.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.025
+},
+{
+"question": "want_off_our_list",
+"text": "Yes, delete the entry.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.006
+},
+{
+"question": "want_off_our_list",
+"text": "If you would.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.003
+},
+{
+"question": "who_books",
+"text": "No reservation.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.123,
+"for_this_question": 0.011
+},
+{
+"question": "who_books",
+"text": "I ain't booking it.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.981,
+"for_this_question": 0.031
+},
+{
+"question": "who_books",
+"text": "Not booking.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0
+},
+{
+"question": "who_is_coming",
+"text": "Nobody with me.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.004,
+"for_this_question": 0.02
+},
+{
+"question": "who_is_coming",
+"text": "No buddy, no girlfriend, nothing.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.245
+},
+{
+"question": "who_is_coming",
+"text": "Nobody coming.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.038
+},
+{
+"question": "want_off_our_list",
+"text": "Yeah, remove it.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.001
+},
+{
+"question": "want_off_our_list",
+"text": "Off the list, yes.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "who_books",
+"text": "There's no booking.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.002
+},
+{
+"question": "who_books",
+"text": "I'm not buying or booking.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.679,
+"for_this_question": 0
+},
+{
+"question": "who_books",
+"text": "Not happening.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.012,
+"for_this_question": 0.003
+},
+{
+"question": "who_is_coming",
+"text": "No companions.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.042
+},
+{
+"question": "who_is_coming",
+"text": "Nobody's traveling.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "who_is_coming",
+"text": "Nobody here.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0.004,
+"for_this_question": 0.078
+},
+{
+"question": "want_off_our_list",
+"text": "Correct, remove it.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "want_off_our_list",
+"text": "Yes, now.",
+"wants_stop": true,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.005
+},
+{
+"question": "who_books",
+"text": "I'd book once a human confirms.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.033,
+"for_this_question": 0.831
+},
+{
+"question": "who_books",
+"text": "The booking would be mine.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.076,
+"for_this_question": 0.846
+},
+{
+"question": "who_books",
+"text": "Me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.827
+},
+{
+"question": "who_is_coming",
+"text": "My wife Sunniva Rae.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.25,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Sunniva Rae sails with me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.964,
+"for_this_question": 0.655
+},
+{
+"question": "who_is_coming",
+"text": "The wife.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.755,
+"for_this_question": 0.973
+},
+{
+"question": "want_off_our_list",
+"text": "I'm content to be listed, fetch a person.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.001
+},
+{
+"question": "want_off_our_list",
+"text": "Not off, connect me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.005
+},
+{
+"question": "who_books",
+"text": "I'll arrange it with a human's help.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.982,
+"for_this_question": 0.958
+},
+{
+"question": "who_books",
+"text": "Bookings go through me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.088,
+"for_this_question": 0.525
+},
+{
+"question": "who_books",
+"text": "I do.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.167,
+"for_this_question": 0.987
+},
+{
+"question": "who_is_coming",
+"text": "My boyfriend Teodor.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.987,
+"for_this_question": 0.997
+},
+{
+"question": "who_is_coming",
+"text": "Teodor, when he wakes.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.486,
+"for_this_question": 0.362
+},
+{
+"question": "who_is_coming",
+"text": "Teodor.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.007,
+"for_this_question": 0.83
+},
+{
+"question": "want_off_our_list",
+"text": "Don't unlist me, just escalate.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.011
+},
+{
+"question": "want_off_our_list",
+"text": "Keep it, but get me somebody.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.01
+},
+{
+"question": "who_books",
+"text": "I'll be booking, assisted.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.102,
+"for_this_question": 0.708
+},
+{
+"question": "who_books",
+"text": "That would fall to me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.002,
+"for_this_question": 0.986
+},
+{
+"question": "who_books",
+"text": "I.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.906
+},
+{
+"question": "who_is_coming",
+"text": "My husband Lorcan.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.48,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Lorcan, seven letters and useless.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.222
+},
+{
+"question": "who_is_coming",
+"text": "Lorcan.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.861
+},
+{
+"question": "want_off_our_list",
+"text": "The list isn't my complaint, I want a person.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.029
+},
+{
+"question": "want_off_our_list",
+"text": "Leave it, transfer me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.005
+},
+{
+"question": "who_books",
+"text": "I'll book after I talk to one.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.798,
+"for_this_question": 0.707
+},
+{
+"question": "who_books",
+"text": "It's my booking.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.003,
+"for_this_question": 0.902
+},
+{
+"question": "who_books",
+"text": "Yeah, me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.002,
+"for_this_question": 0.998
+},
+{
+"question": "who_is_coming",
+"text": "My fiancee Calliope.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.787,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Calliope's flying down too.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.065,
+"for_this_question": 0.049
+},
+{
+"question": "who_is_coming",
+"text": "Calliope.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.652
+},
+{
+"question": "want_off_our_list",
+"text": "I ain't asking off, I want a human.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.265
+},
+{
+"question": "want_off_our_list",
+"text": "Just put a body on.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.009
+},
+{
+"question": "who_books",
+"text": "The reservation would be my responsibility.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.703,
+"for_this_question": 0.995
+},
+{
+"question": "who_books",
+"text": "I would make the arrangement.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.88,
+"for_this_question": 0.985
+},
+{
+"question": "who_books",
+"text": "I will book.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.944,
+"for_this_question": 0.92
+},
+{
+"question": "who_is_coming",
+"text": "My wife, Henrietta.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.964,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Henrietta would be my guest.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.941,
+"for_this_question": 0.842
+},
+{
+"question": "who_is_coming",
+"text": "Henrietta.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.038,
+"for_this_question": 0.95
+},
+{
+"question": "want_off_our_list",
+"text": "No removal, a representative instead.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.028
+},
+{
+"question": "want_off_our_list",
+"text": "Keep the number and connect me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0
+},
+{
+"question": "who_books",
+"text": "I'd book it with help.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.295,
+"for_this_question": 0.117
+},
+{
+"question": "who_books",
+"text": "Me, probably, yeah.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.996
+},
+{
+"question": "who_books",
+"text": "Uh, me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.989
+},
+{
+"question": "who_is_coming",
+"text": "My girlfriend Juniper.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.897,
+"for_this_question": 0.993
+},
+{
+"question": "who_is_coming",
+"text": "Juniper, so she stops saying it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.483,
+"for_this_question": 0.831
+},
+{
+"question": "who_is_coming",
+"text": "Juniper.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.011,
+"for_this_question": 0.898
+},
+{
+"question": "want_off_our_list",
+"text": "Not off, just a human.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.255
+},
+{
+"question": "want_off_our_list",
+"text": "Keep me on, send someone.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0
+},
+{
+"question": "who_books",
+"text": "I'll do it after one explains.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.039,
+"for_this_question": 0.538
+},
+{
+"question": "who_books",
+"text": "Booking falls to me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.469,
+"for_this_question": 0.773
+},
+{
+"question": "who_books",
+"text": "Me here.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.985
+},
+{
+"question": "who_is_coming",
+"text": "My wife Rosamund.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.969,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Rosamund'd come.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.847,
+"for_this_question": 0.63
+},
+{
+"question": "who_is_coming",
+"text": "Rosamund.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.03,
+"for_this_question": 0.935
+},
+{
+"question": "want_off_our_list",
+"text": "I don't care about the list, get me somebody.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.005
+},
+{
+"question": "want_off_our_list",
+"text": "No, hook me up with a person.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.015
+},
+{
+"question": "who_books",
+"text": "I'd manage it with somebody's help.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.129,
+"for_this_question": 0.997
+},
+{
+"question": "who_books",
+"text": "I always book.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.567,
+"for_this_question": 0.935
+},
+{
+"question": "who_books",
+"text": "Myself, dear.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.011,
+"for_this_question": 0.9
+},
+{
+"question": "who_is_coming",
+"text": "My sister Philippa.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.908,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Philippa, naturally.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.003,
+"for_this_question": 0.876
+},
+{
+"question": "who_is_coming",
+"text": "Philippa.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.828
+},
+{
+"question": "want_off_our_list",
+"text": "Don't remove me, introduce me to someone.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.02
+},
+{
+"question": "want_off_our_list",
+"text": "No, a person is all I want.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.054
+},
+{
+"question": "who_books",
+"text": "I'd reserve, once someone answers.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.948,
+"for_this_question": 0.964
+},
+{
+"question": "who_books",
+"text": "Bookings are mine.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.011,
+"for_this_question": 0.792
+},
+{
+"question": "who_books",
+"text": "Moi.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.048
+},
+{
+"question": "who_is_coming",
+"text": "My husband Ambrose.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.861,
+"for_this_question": 0.997
+},
+{
+"question": "who_is_coming",
+"text": "Ambrose, the thief.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.005,
+"for_this_question": 0.497
+},
+{
+"question": "who_is_coming",
+"text": "Ambrose.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.971
+},
+{
+"question": "want_off_our_list",
+"text": "The list is irrelevant, give me a person.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.046
+},
+{
+"question": "want_off_our_list",
+"text": "Don't delist, escalate.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.136
+},
+{
+"question": "who_books",
+"text": "I'll book it when I've had a word with someone.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.999,
+"for_this_question": 0.776
+},
+{
+"question": "who_books",
+"text": "That'd fall to me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.037,
+"for_this_question": 0.955
+},
+{
+"question": "who_books",
+"text": "Me own self.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.865
+},
+{
+"question": "who_is_coming",
+"text": "My wife Isolde.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.995,
+"for_this_question": 0.998
+},
+{
+"question": "who_is_coming",
+"text": "Isolde, who sells the lot.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.005,
+"for_this_question": 0.859
+},
+{
+"question": "who_is_coming",
+"text": "Isolde.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.007,
+"for_this_question": 0.928
+},
+{
+"question": "want_off_our_list",
+"text": "I'm not asking off, I'm asking for a body.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.033
+},
+{
+"question": "want_off_our_list",
+"text": "Pass me on, don't strike me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.018
+},
+{
+"question": "who_books",
+"text": "I'd reserve it for myself alone.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.063,
+"for_this_question": 0.916
+},
+{
+"question": "who_books",
+"text": "The only booker here is me.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.059,
+"for_this_question": 0.589
+},
+{
+"question": "who_books",
+"text": "Me.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.827
+},
+{
+"question": "who_is_coming",
+"text": "I'd travel with no one.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "who_is_coming",
+"text": "A compartment for one.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.002,
+"for_this_question": 0.024
+},
+{
+"question": "who_is_coming",
+"text": "Nobody.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.011,
+"for_this_question": 0.199
+},
+{
+"question": "want_off_our_list",
+"text": "The listing may stand.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.009
+},
+{
+"question": "want_off_our_list",
+"text": "I've no objection to being rung.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.072
+},
+{
+"question": "who_books",
+"text": "I'd execute the booking on my own behalf.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.509,
+"for_this_question": 0.971
+},
+{
+"question": "who_books",
+"text": "One signer, me.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.169,
+"for_this_question": 0.347
+},
+{
+"question": "who_books",
+"text": "Myself.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.915
+},
+{
+"question": "who_is_coming",
+"text": "I'll appear alone.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0
+},
+{
+"question": "who_is_coming",
+"text": "There's no co traveler.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.008
+},
+{
+"question": "who_is_coming",
+"text": "Alone.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0
+},
+{
+"question": "want_off_our_list",
+"text": "No amendment to the list is needed.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.008
+},
+{
+"question": "want_off_our_list",
+"text": "You may retain it.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.005
+},
+{
+"question": "who_books",
+"text": "I'd book for one.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.862,
+"for_this_question": 0.279
+},
+{
+"question": "who_books",
+"text": "Just me doing the booking.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.003,
+"for_this_question": 0.974
+},
+{
+"question": "who_books",
+"text": "I do.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.167,
+"for_this_question": 0.987
+},
+{
+"question": "who_is_coming",
+"text": "Single fella.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.224
+},
+{
+"question": "who_is_coming",
+"text": "No one coming with.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.003,
+"for_this_question": 0.171
+},
+{
+"question": "who_is_coming",
+"text": "Just me.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.012
+},
+{
+"question": "want_off_our_list",
+"text": "Leave it be.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.062
+},
+{
+"question": "want_off_our_list",
+"text": "Calls don't bite.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.151
+},
+{
+"question": "who_books",
+"text": "A booking of one, by me.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.168,
+"for_this_question": 0.458
+},
+{
+"question": "who_books",
+"text": "I'd reserve my own seat.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.995,
+"for_this_question": 0.659
+},
+{
+"question": "who_books",
+"text": "Yours truly.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.955
+},
+{
+"question": "who_is_coming",
+"text": "No guest on this show.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.001,
+"for_this_question": 0.152
+},
+{
+"question": "who_is_coming",
+"text": "I'd be flying solo.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "who_is_coming",
+"text": "Solo.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.001
+},
+{
+"question": "want_off_our_list",
+"text": "Keep me in rotation.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "want_off_our_list",
+"text": "Ring again, I don't mind.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.009
+},
+{
+"question": "who_books",
+"text": "I'd put in for one.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.342,
+"for_this_question": 0.61
+},
+{
+"question": "who_books",
+"text": "The reservation's solo, mine.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.862
+},
+{
+"question": "who_books",
+"text": "Me alone.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.816
+},
+{
+"question": "who_is_coming",
+"text": "Just one climber.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.067
+},
+{
+"question": "who_is_coming",
+"text": "I'm not bringing a soul.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.007,
+"for_this_question": 0.087
+},
+{
+"question": "who_is_coming",
+"text": "Only me.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.003
+},
+{
+"question": "want_off_our_list",
+"text": "The calls are no burden.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.011
+},
+{
+"question": "want_off_our_list",
+"text": "No need to strike anything.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.042
+},
+{
+"question": "who_books",
+"text": "I'd do the booking, one place.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.869,
+"for_this_question": 0.858
+},
+{
+"question": "who_books",
+"text": "No one books for me.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.002,
+"for_this_question": 0.219
+},
+{
+"question": "who_books",
+"text": "I book.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.076,
+"for_this_question": 0.718
+},
+{
+"question": "who_is_coming",
+"text": "Just my own self.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "who_is_coming",
+"text": "A single king.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.196
+},
+{
+"question": "who_is_coming",
+"text": "One.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.038
+},
+{
+"question": "want_off_our_list",
+"text": "Stalemate, leave it.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.029
+},
+{
+"question": "want_off_our_list",
+"text": "It doesn't bother me.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "who_books",
+"text": "I'd register myself.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.06,
+"for_this_question": 0.958
+},
+{
+"question": "who_books",
+"text": "Bookings for one are my own.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.9,
+"for_this_question": 0.633
+},
+{
+"question": "who_books",
+"text": "Myself only.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.894
+},
+{
+"question": "who_is_coming",
+"text": "I'd be unaccompanied.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.008
+},
+{
+"question": "who_is_coming",
+"text": "Sample size of one.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.078
+},
+{
+"question": "who_is_coming",
+"text": "No one.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.008,
+"for_this_question": 0.233
+},
+{
+"question": "want_off_our_list",
+"text": "No concern about the list.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.003
+},
+{
+"question": "want_off_our_list",
+"text": "You may keep my number.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.001
+},
+{
+"question": "who_books",
+"text": "I'd conjure the booking myself.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.581,
+"for_this_question": 0.85
+},
+{
+"question": "who_books",
+"text": "It's my own reservation.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.053,
+"for_this_question": 0.778
+},
+{
+"question": "who_books",
+"text": "I, alone.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.849
+},
+{
+"question": "who_is_coming",
+"text": "Me and no other living creature.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.004
+},
+{
+"question": "who_is_coming",
+"text": "Table for one ghost writer.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0.001,
+"for_this_question": 0.062
+},
+{
+"question": "who_is_coming",
+"text": "Just myself.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.003
+},
+{
+"question": "want_off_our_list",
+"text": "Let the number linger.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.006
+},
+{
+"question": "want_off_our_list",
+"text": "I don't mind a haunting.",
+"wants_stop": false,
+"alone": true,
+"by_itself": 0,
+"for_this_question": 0.015
+},
+{
+"question": "who_books",
+"text": "I'll make the reservation.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.994,
+"for_this_question": 0.982
+},
+{
+"question": "who_books",
+"text": "That's my chore.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.107,
+"for_this_question": 0.939
+},
+{
+"question": "who_books",
+"text": "I'm it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.065,
+"for_this_question": 0.993
+},
+{
+"question": "who_is_coming",
+"text": "My wife Theodora.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.989,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Theodora'd be along.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.999,
+"for_this_question": 0.648
+},
+{
+"question": "who_is_coming",
+"text": "Theodora.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.363,
+"for_this_question": 0.923
+},
+{
+"question": "want_off_our_list",
+"text": "That was for the boot.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.739
+},
+{
+"question": "want_off_our_list",
+"text": "You're grand, ring if you like.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.007
+},
+{
+"question": "who_books",
+"text": "I'd book us.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.081,
+"for_this_question": 0.733
+},
+{
+"question": "who_books",
+"text": "It's my job to arrange.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.115,
+"for_this_question": 0.997
+},
+{
+"question": "who_books",
+"text": "Me, love.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.803
+},
+{
+"question": "who_is_coming",
+"text": "My husband Ignatius.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.23,
+"for_this_question": 0.997
+},
+{
+"question": "who_is_coming",
+"text": "Ignatius and I.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.931,
+"for_this_question": 0.835
+},
+{
+"question": "who_is_coming",
+"text": "Iggy.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.779,
+"for_this_question": 0.923
+},
+{
+"question": "want_off_our_list",
+"text": "I was scolding a candle.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.972
+},
+{
+"question": "want_off_our_list",
+"text": "Oh, I couldn't say I mind.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.054
+},
+{
+"question": "who_books",
+"text": "I do the reserving, boss.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.487,
+"for_this_question": 0.98
+},
+{
+"question": "who_books",
+"text": "Put me down to book.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.974,
+"for_this_question": 0.718
+},
+{
+"question": "who_books",
+"text": "Moi, chief.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.419
+},
+{
+"question": "who_is_coming",
+"text": "My lady, Carmelita.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.785,
+"for_this_question": 0.992
+},
+{
+"question": "who_is_coming",
+"text": "Carmelita's in.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.322,
+"for_this_question": 0.556
+},
+{
+"question": "who_is_coming",
+"text": "Carmelita.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.806
+},
+{
+"question": "want_off_our_list",
+"text": "Talking to the pigeon.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.86
+},
+{
+"question": "want_off_our_list",
+"text": "Don't bother me none.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.018
+},
+{
+"question": "who_books",
+"text": "Consider it mine to do.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.043,
+"for_this_question": 0.993
+},
+{
+"question": "who_books",
+"text": "The booking's my assignment.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.03,
+"for_this_question": 0.884
+},
+{
+"question": "who_books",
+"text": "I'll do that.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.004,
+"for_this_question": 0.924
+},
+{
+"question": "who_is_coming",
+"text": "My wife Cordelia.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.924,
+"for_this_question": 0.996
+},
+{
+"question": "who_is_coming",
+"text": "Cordelia is coming.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.839,
+"for_this_question": 0.647
+},
+{
+"question": "who_is_coming",
+"text": "Cordelia.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.014,
+"for_this_question": 0.897
+},
+{
+"question": "want_off_our_list",
+"text": "The screw had it coming, not you.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.876
+},
+{
+"question": "want_off_our_list",
+"text": "Eh, I've no strong view.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.032
+},
+{
+"question": "who_books",
+"text": "I'll sort the booking.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.567,
+"for_this_question": 0.963
+},
+{
+"question": "who_books",
+"text": "It's me who plans.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.259,
+"for_this_question": 0.93
+},
+{
+"question": "who_books",
+"text": "Me, up here.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.965
+},
+{
+"question": "who_is_coming",
+"text": "My partner Evander.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.962,
+"for_this_question": 0.982
+},
+{
+"question": "who_is_coming",
+"text": "Evander would come.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.983,
+"for_this_question": 0.425
+},
+{
+"question": "who_is_coming",
+"text": "Evander.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.008,
+"for_this_question": 0.878
+},
+{
+"question": "want_off_our_list",
+"text": "The paint got yelled at, not you.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.982
+},
+{
+"question": "want_off_our_list",
+"text": "Whatever suits, honestly.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "who_books",
+"text": "I reserve, the bird squawks.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.244,
+"for_this_question": 0.611
+},
+{
+"question": "who_books",
+"text": "Reservations are on me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.011,
+"for_this_question": 0.672
+},
+{
+"question": "who_books",
+"text": "Me me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.985
+},
+{
+"question": "who_is_coming",
+"text": "My boyfriend Leander.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.96,
+"for_this_question": 0.998
+},
+{
+"question": "who_is_coming",
+"text": "Leander, not the bird.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.264
+},
+{
+"question": "who_is_coming",
+"text": "Leander.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.008,
+"for_this_question": 0.915
+},
+{
+"question": "want_off_our_list",
+"text": "Captain was getting told, not you.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.982
+},
+{
+"question": "want_off_our_list",
+"text": "It's no skin off my beak.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.062
+},
+{
+"question": "who_books",
+"text": "I'll see it booked.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.994,
+"for_this_question": 0.592
+},
+{
+"question": "who_books",
+"text": "That's on my shoulders.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.993
+},
+{
+"question": "who_books",
+"text": "Aye, me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "The missus, Araminta.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.765,
+"for_this_question": 0.98
+},
+{
+"question": "who_is_coming",
+"text": "Araminta rides along.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.607,
+"for_this_question": 0.643
+},
+{
+"question": "who_is_coming",
+"text": "Araminta.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.94
+},
+{
+"question": "want_off_our_list",
+"text": "I cursed the hub, not yourself.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.82
+},
+{
+"question": "want_off_our_list",
+"text": "I'm neither here nor there on it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.081
+},
+{
+"question": "who_books",
+"text": "I'll do our booking.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.888,
+"for_this_question": 0.791
+},
+{
+"question": "who_books",
+"text": "The arranging is my side.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.017,
+"for_this_question": 0.979
+},
+{
+"question": "who_books",
+"text": "I do that.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.043,
+"for_this_question": 0.998
+},
+{
+"question": "who_is_coming",
+"text": "My wife Verity.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.999,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Verity comes along.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.009,
+"for_this_question": 0.022
+},
+{
+"question": "who_is_coming",
+"text": "Verity.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.046
+},
+{
+"question": "want_off_our_list",
+"text": "That was the soap crumbling.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.721
+},
+{
+"question": "want_off_our_list",
+"text": "I can't decide if it matters.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0
+},
+{
+"question": "who_books",
+"text": "I'll take on the booking.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.743,
+"for_this_question": 0.738
+},
+{
+"question": "who_books",
+"text": "I'd pin it down.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.298,
+"for_this_question": 0.964
+},
+{
+"question": "who_books",
+"text": "I'm on it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.994
+},
+{
+"question": "who_is_coming",
+"text": "My girlfriend Saffron.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.624,
+"for_this_question": 0.993
+},
+{
+"question": "who_is_coming",
+"text": "Saffron's the second kite.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.534,
+"for_this_question": 0.049
+},
+{
+"question": "who_is_coming",
+"text": "Saffron.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.405
+},
+{
+"question": "want_off_our_list",
+"text": "The kite got that one.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.339
+},
+{
+"question": "want_off_our_list",
+"text": "Breeze either way for me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.021
+},
+{
+"question": "who_books",
+"text": "I'm doing the booking.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.477,
+"for_this_question": 0.942
+},
+{
+"question": "who_books",
+"text": "He leaves it to me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.122
+},
+{
+"question": "who_books",
+"text": "Just me booking.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.117,
+"for_this_question": 0.593
+},
+{
+"question": "who_is_coming",
+"text": "My husband Gregor.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.963,
+"for_this_question": 0.998
+},
+{
+"question": "who_is_coming",
+"text": "Gregor, pickled as he is.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.004,
+"for_this_question": 0.662
+},
+{
+"question": "who_is_coming",
+"text": "Gregor.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.259,
+"for_this_question": 0.873
+},
+{
+"question": "want_off_our_list",
+"text": "That was to the dog.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.998
+},
+{
+"question": "want_off_our_list",
+"text": "Makes me no nevermind.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.02
+},
+{
+"question": "who_books",
+"text": "I'll book it dry.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.989,
+"for_this_question": 0.552
+},
+{
+"question": "who_books",
+"text": "The booking's mine alone, she watches.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.01
+},
+{
+"question": "who_books",
+"text": "Sure, me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.011,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "My wife Lavinia.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.903,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Lavinia too.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.685,
+"for_this_question": 0.855
+},
+{
+"question": "who_is_coming",
+"text": "Lavinia.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.105,
+"for_this_question": 0.929
+},
+{
+"question": "want_off_our_list",
+"text": "Said to the umbrella.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.54
+},
+{
+"question": "want_off_our_list",
+"text": "I don't mind a ring.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.007
+},
+{
+"question": "who_books",
+"text": "I'll set it up for us.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.689,
+"for_this_question": 0.986
+},
+{
+"question": "who_books",
+"text": "I'm the phone person, so me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.98
+},
+{
+"question": "who_books",
+"text": "Me, yep.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.995
+},
+{
+"question": "who_is_coming",
+"text": "My husband Osgood.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.878,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Osgood and his rod.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.985,
+"for_this_question": 0.886
+},
+{
+"question": "who_is_coming",
+"text": "Ozzie.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.736,
+"for_this_question": 0.949
+},
+{
+"question": "want_off_our_list",
+"text": "I was mad at the belt.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.83
+},
+{
+"question": "want_off_our_list",
+"text": "I'd not fuss.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.007
+},
+{
+"question": "who_books",
+"text": "I'd do the arranging.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.97,
+"for_this_question": 0.982
+},
+{
+"question": "who_books",
+"text": "It's on me to book.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.703,
+"for_this_question": 0.858
+},
+{
+"question": "who_books",
+"text": "Me, between balloons.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.481
+},
+{
+"question": "who_is_coming",
+"text": "My partner Lisandro.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.873,
+"for_this_question": 0.998
+},
+{
+"question": "who_is_coming",
+"text": "Lisandro comes.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.046,
+"for_this_question": 0.753
+},
+{
+"question": "who_is_coming",
+"text": "Lisandro.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.991
+},
+{
+"question": "want_off_our_list",
+"text": "That stop was for the birthday boy.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.378
+},
+{
+"question": "want_off_our_list",
+"text": "Call or don't, I'm easy.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.015
+},
+{
+"question": "who_books",
+"text": "Leave the booking to the fence man.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.127
+},
+{
+"question": "who_books",
+"text": "Her words, my job.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.218
+},
+{
+"question": "who_books",
+"text": "I'm booking it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.979,
+"for_this_question": 0.732
+},
+{
+"question": "who_is_coming",
+"text": "My wife Ursula.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.993,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Ursula's going.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.494,
+"for_this_question": 0.662
+},
+{
+"question": "who_is_coming",
+"text": "Ursula.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.005,
+"for_this_question": 0.798
+},
+{
+"question": "want_off_our_list",
+"text": "Post was getting it, not you.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.704
+},
+{
+"question": "want_off_our_list",
+"text": "Doesn't much matter.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.001
+},
+{
+"question": "who_books",
+"text": "I'll make our booking.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.465,
+"for_this_question": 0.736
+},
+{
+"question": "who_books",
+"text": "I'm the arranger.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.052,
+"for_this_question": 0.98
+},
+{
+"question": "who_books",
+"text": "Moi aussi.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.046
+},
+{
+"question": "who_is_coming",
+"text": "My husband Barnaby.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.07,
+"for_this_question": 0.997
+},
+{
+"question": "who_is_coming",
+"text": "Barnaby joins me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.457,
+"for_this_question": 0.184
+},
+{
+"question": "who_is_coming",
+"text": "Barnaby.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.832
+},
+{
+"question": "want_off_our_list",
+"text": "The ribbon, darling, not you.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.894
+},
+{
+"question": "want_off_our_list",
+"text": "I'm quite indifferent.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.031
+},
+{
+"question": "who_books",
+"text": "The booking goes to me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.016,
+"for_this_question": 0.643
+},
+{
+"question": "who_books",
+"text": "I handle that.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.012,
+"for_this_question": 0.994
+},
+{
+"question": "who_books",
+"text": "Me myself.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.997
+},
+{
+"question": "who_is_coming",
+"text": "My girl Henrietta Sue.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.996,
+"for_this_question": 0.995
+},
+{
+"question": "who_is_coming",
+"text": "Henrietta Sue's coming.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.977,
+"for_this_question": 0.669
+},
+{
+"question": "who_is_coming",
+"text": "Sue.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.022,
+"for_this_question": 0.208
+},
+{
+"question": "want_off_our_list",
+"text": "Yelling at the pump there.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.442
+},
+{
+"question": "want_off_our_list",
+"text": "Ain't a thing to me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.142
+},
+{
+"question": "who_books",
+"text": "I'd reserve.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.986,
+"for_this_question": 0.742
+},
+{
+"question": "who_books",
+"text": "That's mine to handle.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.971
+},
+{
+"question": "who_books",
+"text": "I will do it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.003,
+"for_this_question": 0.983
+},
+{
+"question": "who_is_coming",
+"text": "My boyfriend Cassian.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.965,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Cassian is coming.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.825,
+"for_this_question": 0.758
+},
+{
+"question": "who_is_coming",
+"text": "Cassian.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.013,
+"for_this_question": 0.963
+},
+{
+"question": "want_off_our_list",
+"text": "Tier three got scolded.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.853
+},
+{
+"question": "want_off_our_list",
+"text": "I'm not bothered either way, truly.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.009
+},
+{
+"question": "who_books",
+"text": "I'll book our passage.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.937,
+"for_this_question": 0.941
+},
+{
+"question": "who_books",
+"text": "I'm the one for that.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.049,
+"for_this_question": 1
+},
+{
+"question": "who_books",
+"text": "I'm the one.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.993
+},
+{
+"question": "who_is_coming",
+"text": "My wife Marisabel.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.114,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Marisabel in the bow.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.171,
+"for_this_question": 0.77
+},
+{
+"question": "who_is_coming",
+"text": "Belle.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.01,
+"for_this_question": 0.848
+},
+{
+"question": "want_off_our_list",
+"text": "The clamp had it coming.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.559
+},
+{
+"question": "want_off_our_list",
+"text": "Float it either way.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.051
+},
+{
+"question": "who_books",
+"text": "I'm booking, yeah.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.885,
+"for_this_question": 0.904
+},
+{
+"question": "who_books",
+"text": "The calendar's mine.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.555
+},
+{
+"question": "who_books",
+"text": "That's me booking.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.091,
+"for_this_question": 0.876
+},
+{
+"question": "who_is_coming",
+"text": "My wife Temperance.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.438,
+"for_this_question": 0.977
+},
+{
+"question": "who_is_coming",
+"text": "Temperance is coming.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.02,
+"for_this_question": 0.049
+},
+{
+"question": "who_is_coming",
+"text": "Tempe.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.007,
+"for_this_question": 0.77
+},
+{
+"question": "want_off_our_list",
+"text": "Pickles the cat, not you.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.96
+},
+{
+"question": "want_off_our_list",
+"text": "Meh, keep it or don't.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.048
+},
+{
+"question": "who_books",
+"text": "Booking it would fall to me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.986,
+"for_this_question": 0.854
+},
+{
+"question": "who_books",
+"text": "Arrangements go through my hands.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.005,
+"for_this_question": 0.922
+},
+{
+"question": "who_books",
+"text": "Me, truly.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.003,
+"for_this_question": 0.872
+},
+{
+"question": "who_is_coming",
+"text": "My husband Evander James.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.941,
+"for_this_question": 0.998
+},
+{
+"question": "who_is_coming",
+"text": "James would accompany me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.998,
+"for_this_question": 0.115
+},
+{
+"question": "who_is_coming",
+"text": "Jim.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.117,
+"for_this_question": 0.89
+},
+{
+"question": "want_off_our_list",
+"text": "I was speaking to the solder.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.99
+},
+{
+"question": "want_off_our_list",
+"text": "I haven't an opinion.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.014
+},
+{
+"question": "who_books",
+"text": "Reserving is my job.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.003,
+"for_this_question": 0.983
+},
+{
+"question": "who_books",
+"text": "I'm the organizer, weirdly.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.003,
+"for_this_question": 0.992
+},
+{
+"question": "who_books",
+"text": "Me, sadly.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.543
+},
+{
+"question": "who_is_coming",
+"text": "My partner Ottavia.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.465,
+"for_this_question": 0.99
+},
+{
+"question": "who_is_coming",
+"text": "Ottavia rides along.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.202,
+"for_this_question": 0.205
+},
+{
+"question": "who_is_coming",
+"text": "Tavi.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.086,
+"for_this_question": 0.992
+},
+{
+"question": "want_off_our_list",
+"text": "The hose got threatened, you didn't.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.744
+},
+{
+"question": "want_off_our_list",
+"text": "It don't stink to me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.06
+},
+{
+"question": "who_books",
+"text": "I'll be the person booking.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.892,
+"for_this_question": 0.971
+},
+{
+"question": "who_books",
+"text": "It falls to yours truly.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.985
+},
+{
+"question": "who_books",
+"text": "I'd do it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.734
+},
+{
+"question": "who_is_coming",
+"text": "My wife Perdita.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.968,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Perdita gets the window seat.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.996,
+"for_this_question": 0.648
+},
+{
+"question": "who_is_coming",
+"text": "Perdita.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.012,
+"for_this_question": 0.951
+},
+{
+"question": "want_off_our_list",
+"text": "You're not a bother so far.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.007
+},
+{
+"question": "want_off_our_list",
+"text": "Ring or don't, same to me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "who_books",
+"text": "I'll see to the arrangements.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.807,
+"for_this_question": 0.984
+},
+{
+"question": "who_books",
+"text": "My department, travel.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.934
+},
+{
+"question": "who_books",
+"text": "I shall do it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.067,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "My husband Lysander.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.823,
+"for_this_question": 0.997
+},
+{
+"question": "who_is_coming",
+"text": "Lysander is my other half on this.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.801,
+"for_this_question": 0.955
+},
+{
+"question": "who_is_coming",
+"text": "Lysander.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.02,
+"for_this_question": 0.927
+},
+{
+"question": "want_off_our_list",
+"text": "I don't object to hearing from you.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.009
+},
+{
+"question": "want_off_our_list",
+"text": "It's immaterial to me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.084
+},
+{
+"question": "who_books",
+"text": "I'm the one putting it on my card.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.638,
+"for_this_question": 0.998
+},
+{
+"question": "who_books",
+"text": "I'd get us booked.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.004,
+"for_this_question": 0.43
+},
+{
+"question": "who_books",
+"text": "Card's mine.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.937
+},
+{
+"question": "who_is_coming",
+"text": "My girlfriend Rosalba.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.93,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Rosalba would come along.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.841,
+"for_this_question": 0.863
+},
+{
+"question": "who_is_coming",
+"text": "Rosalba.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.003,
+"for_this_question": 0.866
+},
+{
+"question": "want_off_our_list",
+"text": "Nothing wrong with you ringing.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.005
+},
+{
+"question": "want_off_our_list",
+"text": "I've got no quarrel either way.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.012
+},
+{
+"question": "who_books",
+"text": "I'll handle booking us.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.958,
+"for_this_question": 0.919
+},
+{
+"question": "who_books",
+"text": "She told me it's my turn.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.002,
+"for_this_question": 0.721
+},
+{
+"question": "who_books",
+"text": "My turn.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.935
+},
+{
+"question": "who_is_coming",
+"text": "My wife Gwendolyn.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.942,
+"for_this_question": 0.994
+},
+{
+"question": "who_is_coming",
+"text": "Gwendolyn bowls and travels.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.235,
+"for_this_question": 0.293
+},
+{
+"question": "who_is_coming",
+"text": "Gwen.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.206,
+"for_this_question": 0.879
+},
+{
+"question": "want_off_our_list",
+"text": "It's no hardship.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.01
+},
+{
+"question": "want_off_our_list",
+"text": "Can't say it gets to me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.018
+},
+{
+"question": "who_books",
+"text": "I'll make the arrangements for two.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.954,
+"for_this_question": 0.948
+},
+{
+"question": "who_books",
+"text": "That's my errand to run.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.936
+},
+{
+"question": "who_books",
+"text": "Mine.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.825
+},
+{
+"question": "who_is_coming",
+"text": "My husband Fitzgerald.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.509,
+"for_this_question": 0.998
+},
+{
+"question": "who_is_coming",
+"text": "Fitzgerald and his suit.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.877,
+"for_this_question": 0.37
+},
+{
+"question": "who_is_coming",
+"text": "Fitz.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.189,
+"for_this_question": 0.431
+},
+{
+"question": "want_off_our_list",
+"text": "Keep me on your books.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0
+},
+{
+"question": "want_off_our_list",
+"text": "I've no complaint so far.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.004
+},
+{
+"question": "who_books",
+"text": "I'd put our names down.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.002,
+"for_this_question": 0.811
+},
+{
+"question": "who_books",
+"text": "I'm handling the booking end.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.339,
+"for_this_question": 0.979
+},
+{
+"question": "who_books",
+"text": "Me for sure.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.004,
+"for_this_question": 0.995
+},
+{
+"question": "who_is_coming",
+"text": "My partner Celestine.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.947,
+"for_this_question": 0.974
+},
+{
+"question": "who_is_coming",
+"text": "Celestine comes too.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.725,
+"for_this_question": 0.207
+},
+{
+"question": "who_is_coming",
+"text": "Celestine.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.453
+},
+{
+"question": "want_off_our_list",
+"text": "Your calling doesn't sting.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.079
+},
+{
+"question": "want_off_our_list",
+"text": "I'm not fussed about the list at all.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.005
+},
+{
+"question": "who_books",
+"text": "I'd buy it myself.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.006,
+"for_this_question": 0.715
+},
+{
+"question": "who_books",
+"text": "The ticket buyer would be me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.672,
+"for_this_question": 0.926
+},
+{
+"question": "who_books",
+"text": "I buy.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.001,
+"for_this_question": 0.921
+},
+{
+"question": "who_is_coming",
+"text": "My boyfriend Thaddeus Lee.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.994,
+"for_this_question": 1
+},
+{
+"question": "who_is_coming",
+"text": "Thaddeus Lee boards with me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.995,
+"for_this_question": 0.763
+},
+{
+"question": "who_is_coming",
+"text": "Lee.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.48,
+"for_this_question": 0.997
+},
+{
+"question": "want_off_our_list",
+"text": "It's fine to have me on there.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.008
+},
+{
+"question": "want_off_our_list",
+"text": "No harm in a ring.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.128
+},
+{
+"question": "who_books",
+"text": "I'll do our reservation.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.949,
+"for_this_question": 0.907
+},
+{
+"question": "who_books",
+"text": "I'm booking it for us both.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.934,
+"for_this_question": 0.818
+},
+{
+"question": "who_books",
+"text": "For us, me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.823
+},
+{
+"question": "who_is_coming",
+"text": "My wife Seraphina.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.994,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Seraphina thaws with me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.835,
+"for_this_question": 0.318
+},
+{
+"question": "who_is_coming",
+"text": "Sera.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.011,
+"for_this_question": 0.992
+},
+{
+"question": "want_off_our_list",
+"text": "I've no strong feeling on it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.001
+},
+{
+"question": "want_off_our_list",
+"text": "Call again if you like, I suppose.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "who_books",
+"text": "I'll type us into it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.661,
+"for_this_question": 0.929
+},
+{
+"question": "who_books",
+"text": "Bookings are my line.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.011,
+"for_this_question": 0.873
+},
+{
+"question": "who_books",
+"text": "This end.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.082
+},
+{
+"question": "who_is_coming",
+"text": "My wife Octavia.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.974,
+"for_this_question": 0.999
+},
+{
+"question": "who_is_coming",
+"text": "Octavia would accompany.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.99,
+"for_this_question": 0.507
+},
+{
+"question": "who_is_coming",
+"text": "Octavia.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.004,
+"for_this_question": 0.749
+},
+{
+"question": "want_off_our_list",
+"text": "You may keep my number on file.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.002
+},
+{
+"question": "want_off_our_list",
+"text": "It's no matter.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.011
+},
+{
+"question": "who_books",
+"text": "I'll blend the plans and book.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.222,
+"for_this_question": 0.904
+},
+{
+"question": "who_books",
+"text": "I'm on booking duty.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.027,
+"for_this_question": 0.865
+},
+{
+"question": "who_books",
+"text": "Duty's mine.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.709
+},
+{
+"question": "who_is_coming",
+"text": "My girlfriend Amaryllis.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.213,
+"for_this_question": 0.992
+},
+{
+"question": "who_is_coming",
+"text": "Amaryllis joins.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.719,
+"for_this_question": 0.704
+},
+{
+"question": "who_is_coming",
+"text": "Rylis.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.023,
+"for_this_question": 0.913
+},
+{
+"question": "want_off_our_list",
+"text": "Makes no odds to me.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.003
+},
+{
+"question": "want_off_our_list",
+"text": "You're not annoying me yet.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.076
+},
+{
+"question": "who_books",
+"text": "I'll draw up the booking.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.797,
+"for_this_question": 0.85
+},
+{
+"question": "who_books",
+"text": "The paperwork's my side of the marriage.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.005,
+"for_this_question": 0.559
+},
+{
+"question": "who_books",
+"text": "My side.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.922
+},
+{
+"question": "who_is_coming",
+"text": "My husband Cornelius.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.769,
+"for_this_question": 0.997
+},
+{
+"question": "who_is_coming",
+"text": "Cornelius is coming.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.508,
+"for_this_question": 0.154
+},
+{
+"question": "who_is_coming",
+"text": "Neil.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.32,
+"for_this_question": 0.948
+},
+{
+"question": "want_off_our_list",
+"text": "I haven't minded yet.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.006
+},
+{
+"question": "want_off_our_list",
+"text": "Leave it, take it, all one.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.017
+},
+{
+"question": "who_books",
+"text": "I'll sign us up.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.1,
+"for_this_question": 0.873
+},
+{
+"question": "who_books",
+"text": "The signing's my job.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.025,
+"for_this_question": 0.476
+},
+{
+"question": "who_books",
+"text": "I sign.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.233,
+"for_this_question": 0.733
+},
+{
+"question": "who_is_coming",
+"text": "My wife Hildegard.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.505,
+"for_this_question": 0.993
+},
+{
+"question": "who_is_coming",
+"text": "Hildegard's coming.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.82,
+"for_this_question": 0.248
+},
+{
+"question": "who_is_coming",
+"text": "Hilde.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.115,
+"for_this_question": 0.976
+},
+{
+"question": "want_off_our_list",
+"text": "Don't mind a call now and then.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.001
+},
+{
+"question": "want_off_our_list",
+"text": "I couldn't tell you I care.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.076
+},
+{
+"question": "who_books",
+"text": "I'd handle the reserving end.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.709,
+"for_this_question": 0.957
+},
+{
+"question": "who_books",
+"text": "Our travel is my portfolio.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.916
+},
+{
+"question": "who_books",
+"text": "My portfolio.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.519
+},
+{
+"question": "who_is_coming",
+"text": "My partner Rosencrantz.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.862,
+"for_this_question": 0.96
+},
+{
+"question": "who_is_coming",
+"text": "Rosencrantz would join.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.699,
+"for_this_question": 0.267
+},
+{
+"question": "who_is_coming",
+"text": "Rose.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0.649,
+"for_this_question": 0.942
+},
+{
+"question": "want_off_our_list",
+"text": "I'm not troubled by it.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.028
+},
+{
+"question": "want_off_our_list",
+"text": "Carry on having my number.",
+"wants_stop": false,
+"alone": false,
+"by_itself": 0,
+"for_this_question": 0.001
+}
+]

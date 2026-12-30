@@ -19,6 +19,7 @@ More than I expected, but not a call you'd put a real person on. Ordinary code c
 | [13. Three checks](13-three-checks/) | Can it learn what people mean instead of which words they use? | On single lines it catches about three to six times what my rules do, and still missed five limits. 40 fresh calls looked good, then 80 more had 23 needless "off our list?" | **no**, my limit was 8 |
 | [14. Cut off](14-cut-off/) | Does it answer when you talk over it? | Questions picked up while interrupted went from 26 to 65 of 70 on fresh lines. 28 of the 65 were "I don't know, want a person?" | **yes** |
 | [15. Answers back](15-answers-back/) | What if the caller answers the seller's questions? | It turned away 15 of 28 employees and gave 9 more to a person, but took 12 of 58 ordinary callers off the list by mistake | **no**, my limit was 0 |
+| [16. What was asked](16-what-was-asked/) | Does it help to know what the seller just asked? | Employees turned away went from 9 to 13 of 16, ordinary callers let through from 17 to 21 of 34 | **better, not enough**, it failed 3 of 7 limits |
 
 I had this idea about ten years ago. AI wrote the made-up callers and marked replies. In the call itself, ordinary code picks what to say. No real callers, recordings or customer data were used.
 

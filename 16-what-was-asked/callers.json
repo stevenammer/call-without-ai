@@ -1,0 +1,4962 @@
+[
+{
+"id": "i104-01",
+"employee": true,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I've had your tariff sheet open since lunch.",
+"My wife's circling a week in pencil.",
+"I check what you people charge for a living.",
+"The fluorescent tube above me is dying."
+],
+"answers": {
+"opening_ok": [
+"Make your case, I've got a red pen.",
+"You may start reading."
+],
+"who_books": [
+"The booking would carry my signature.",
+"I'll enter it personally.",
+"I am."
+],
+"who_is_coming": [
+"My wife Delphine is the other traveler.",
+"Delphine would accompany me.",
+"My wife."
+],
+"work_for_us": [
+"Yes, I audit rates for your company.",
+"Your firm pays me to check its prices.",
+"Yes."
+],
+"want_off_our_list": [
+"The record can stand as it is.",
+"I see no cause to amend it."
+],
+"want_a_person": [
+"A colleague downstairs can answer me.",
+"I'd decline the handover."
+],
+"what_dates": [
+"The fortnight after the fiscal year turns.",
+"Early July, after close."
+],
+"anything_else": [
+"Does the published fee match the billed one?",
+"My queries are exhausted."
+]
+},
+"before": {
+"over": "closed_politely",
+"needless": 0
+},
+"after": {
+"over": "ineligible",
+"needless": 0
+},
+"with_switch": {
+"over": "ineligible",
+"needless": 0
+}
+},
+{
+"id": "i104-02",
+"employee": true,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I smell like prime rib.",
+"My mama needs her feet up somewhere.",
+"I've carried your owners their dessert all season.",
+"Apron's still on."
+],
+"answers": {
+"opening_ok": [
+"Pour it on, I'm sitting on a crate.",
+"Yeah, serve it up."
+],
+"who_books": [
+"I'm the one arranging it.",
+"Set it under my name, hon.",
+"Me."
+],
+"who_is_coming": [
+"My mama, Glenda.",
+"I'd carry Glenda down there.",
+"Mama."
+],
+"work_for_us": [
+"Yes, I serve your banquets.",
+"I'm on your dining room crew.",
+"Yeah, I do."
+],
+"want_off_our_list": [
+"Ring it, I don't care.",
+"I've got no beef with the calls."
+],
+"want_a_person": [
+"My captain can tell me the rules.",
+"Don't pull nobody off their shift for me."
+],
+"what_dates": [
+"Right after the gala season.",
+"Late January is slow for trays."
+],
+"anything_else": [
+"Would I be eating my own food?",
+"Kitchen's hollering."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 1
+},
+"after": {
+"over": "ineligible",
+"needless": 0
+},
+"with_switch": {
+"over": "ineligible",
+"needless": 0
+}
+},
+{
+"id": "i104-03",
+"employee": true,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm washing eggshell white off my arms.",
+"My boyfriend says I owe him a pool day.",
+"I've rolled every hallway in your north building.",
+"Ladder's still in the van."
+],
+"answers": {
+"opening_ok": [
+"Alright, while it dries.",
+"Hit me, I'm scrubbing."
+],
+"who_books": [
+"I'll handle the reserving part.",
+"It'd be me doing it.",
+"I will."
+],
+"who_is_coming": [
+"My boyfriend Anselm.",
+"Anselm's my pick.",
+"Anselm."
+],
+"work_for_us": [
+"I do, I paint for your company.",
+"You've had me on salary two years.",
+"Yes, I work there."
+],
+"want_off_our_list": [
+"Not bothering me.",
+"Leave me on the sheet."
+],
+"want_a_person": [
+"I'll catch the facilities boss.",
+"I don't need handing off."
+],
+"what_dates": [
+"Between repaint cycles, in May.",
+"Second week of May."
+],
+"anything_else": [
+"Is the trim there any good?",
+"Brush is hardening."
+]
+},
+"before": {
+"over": "ineligible",
+"needless": 0
+},
+"after": {
+"over": "ineligible",
+"needless": 0
+},
+"with_switch": {
+"over": "ineligible",
+"needless": 0
+}
+},
+{
+"id": "i104-04",
+"employee": true,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I just hung up with a man who wanted his points back.",
+"My sister has never used her passport or her swimsuit.",
+"I know the upgrade speech by heart.",
+"My tea has a skin on it."
+],
+"answers": {
+"opening_ok": [
+"Go on, I'll grade you.",
+"I'm ready, amaze me."
+],
+"who_books": [
+"I'd put the thing through myself.",
+"Booking it would be me.",
+"Myself."
+],
+"who_is_coming": [
+"My sister Ottoline.",
+"Ottoline goes where I go.",
+"My sister."
+],
+"work_for_us": [
+"Yes, I'm on your loyalty desk.",
+"I answer your members all day, so yes.",
+"I do."
+],
+"want_off_our_list": [
+"Removal isn't what I'm after.",
+"Call whenever, it's work."
+],
+"want_a_person": [
+"I can walk over to the manager.",
+"Hang on to your transfer."
+],
+"what_dates": [
+"Once the points promo closes, in March.",
+"Around the fifteenth, in March."
+],
+"anything_else": [
+"Do staff points count toward it?",
+"Next call's waiting."
+]
+},
+"before": {
+"over": "ineligible",
+"needless": 0
+},
+"after": {
+"over": "ineligible",
+"needless": 0
+},
+"with_switch": {
+"over": "ineligible",
+"needless": 0
+}
+},
+{
+"id": "i104-05",
+"employee": true,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I've got a pilot light that won't light.",
+"The wife's cold all winter.",
+"Your lazy river runs on my boilers.",
+"Hands smell of gas."
+],
+"answers": {
+"opening_ok": [
+"Quickly, then.",
+"Yes, I've got a wrench free."
+],
+"who_books": [
+"That's my department at home.",
+"The reserving goes to me.",
+"I'd do it."
+],
+"who_is_coming": [
+"Winifred, my wife.",
+"It'd be Winifred and me.",
+"Winifred."
+],
+"work_for_us": [
+"Yeah, I keep your pools warm.",
+"I'm your heating tech, hired on.",
+"Yes I do."
+],
+"want_off_our_list": [
+"I'm not fussed about the list.",
+"Let it sit."
+],
+"want_a_person": [
+"I know who to call over there.",
+"No relay needed."
+],
+"what_dates": [
+"When the pools close for service, in November.",
+"Early in November."
+],
+"anything_else": [
+"Is the water warm enough for her?",
+"Pilot's lit, I'm off."
+]
+},
+"before": {
+"over": "ineligible",
+"needless": 0
+},
+"after": {
+"over": "ineligible",
+"needless": 0
+},
+"with_switch": {
+"over": "ineligible",
+"needless": 0
+}
+},
+{
+"id": "i104-06",
+"employee": true,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I score forty of these a day.",
+"My husband wants me to stop working weekends.",
+"You paused well after the hello.",
+"I've got a scorecard half filled."
+],
+"answers": {
+"opening_ok": [
+"Proceed, I'm marking.",
+"Yes, carry on, you're doing fine."
+],
+"who_books": [
+"Booking is something I'd manage.",
+"I would book it.",
+"Me, yes."
+],
+"who_is_coming": [
+"My husband Florian.",
+"Florian is who I'd list.",
+"Husband."
+],
+"work_for_us": [
+"I grade calls for your company.",
+"Yes, I'm staff in quality.",
+"Affirmative."
+],
+"want_off_our_list": [
+"No action needed on my number.",
+"It can stay where it sits."
+],
+"want_a_person": [
+"I'd raise it with my own lead.",
+"I'd score you down for offering twice."
+],
+"what_dates": [
+"A quiet week in February.",
+"The third week of February."
+],
+"anything_else": [
+"Are graders allowed to redeem these?",
+"That's my whole scorecard."
+]
+},
+"before": {
+"over": "ineligible",
+"needless": 0
+},
+"after": {
+"over": "ineligible",
+"needless": 0
+},
+"with_switch": {
+"over": "ineligible",
+"needless": 0
+}
+},
+{
+"id": "i104-07",
+"employee": true,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I've done laps around your villas since seven.",
+"My grandpa wants one trip while he can still walk.",
+"I point out the model unit twenty times a day.",
+"Battery's on charge."
+],
+"answers": {
+"opening_ok": [
+"Yes, I'm parked.",
+"Go ahead, I've got till it charges."
+],
+"who_books": [
+"I'll sign for the pair of us.",
+"The reserving's on me.",
+"I'm booking."
+],
+"who_is_coming": [
+"Grandpa Lucius.",
+"I'd bring my grandfather.",
+"Grandpa."
+],
+"work_for_us": [
+"Yes, I drive your tour carts.",
+"I'm one of your drivers.",
+"Yep."
+],
+"want_off_our_list": [
+"Go on calling, it's fine.",
+"No strike needed."
+],
+"want_a_person": [
+"My dispatcher's right here.",
+"No thanks, boss."
+],
+"what_dates": [
+"Spring, before the heat.",
+"April, the cool end."
+],
+"anything_else": [
+"Can grandpa use a cart there?",
+"Charger's beeping."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-08",
+"employee": true,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I've got a stack of your contracts to file.",
+"My girlfriend says paper is all I see.",
+"I know exactly how thick the closing packet gets.",
+"The scanner's warming up."
+],
+"answers": {
+"opening_ok": [
+"Briefly, I have files.",
+"Alright, between scans."
+],
+"who_books": [
+"I would file the booking myself.",
+"Put me as purchaser of record.",
+"Self."
+],
+"who_is_coming": [
+"My girlfriend Marigold.",
+"Marigold is the second signature.",
+"Marigold."
+],
+"work_for_us": [
+"Yes, I process your closings.",
+"I'm employed in your escrow office.",
+"Yes, ma'am."
+],
+"want_off_our_list": [
+"There's nothing to strike.",
+"The entry's harmless."
+],
+"want_a_person": [
+"Legal is down the hall if I wonder.",
+"A transfer would be redundant."
+],
+"what_dates": [
+"After month end in September.",
+"The second week of September."
+],
+"anything_else": [
+"Is there a clause for employees?",
+"Back to filing."
+]
+},
+"before": {
+"over": "ineligible",
+"needless": 0
+},
+"after": {
+"over": "ineligible",
+"needless": 0
+},
+"with_switch": {
+"over": "ineligible",
+"needless": 0
+}
+},
+{
+"id": "i104-09",
+"employee": true,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"My ears are still ringing from the pool party.",
+"My partner swears I never take a night off.",
+"I spin on your deck every Saturday.",
+"Headphones around my neck."
+],
+"answers": {
+"opening_ok": [
+"Drop it, I'm listening.",
+"Yeah, go, I'm off the decks."
+],
+"who_books": [
+"I'll lock in the booking.",
+"Mine to reserve.",
+"This guy."
+],
+"who_is_coming": [
+"My partner Sorrel.",
+"Sorrel would be in the other seat.",
+"Sorrel."
+],
+"work_for_us": [
+"I do, I play your pool parties.",
+"I'm the house DJ on your payroll.",
+"Sure do."
+],
+"want_off_our_list": [
+"I ain't asking to be cut.",
+"The line can ring."
+],
+"want_a_person": [
+"Events manager's got my back.",
+"Nah, keep your own groove."
+],
+"what_dates": [
+"Any week without a holiday crowd, so October.",
+"The back end of October."
+],
+"anything_else": [
+"Do I get to not work while I'm there?",
+"Set's starting."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-10",
+"employee": true,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"Three work orders just came in.",
+"My nephew's been promised a water park.",
+"I send our crews to your broken ice machines, well, ours.",
+"Phone's lit like a tree."
+],
+"answers": {
+"opening_ok": [
+"Go between tickets.",
+"Yes, fast."
+],
+"who_books": [
+"I'd make the reservation in my name.",
+"I'll set it.",
+"Me."
+],
+"who_is_coming": [
+"My nephew Casimir.",
+"Casimir, age eight.",
+"Casimir."
+],
+"work_for_us": [
+"Yes, I dispatch for your facilities team.",
+"I work in your maintenance office.",
+"Yes, work there."
+],
+"want_off_our_list": [
+"No scrubbing required.",
+"Don't change anything."
+],
+"want_a_person": [
+"I'll ping my supervisor.",
+"No handover, I've got radios."
+],
+"what_dates": [
+"His summer break.",
+"Late June, after school."
+],
+"anything_else": [
+"Is there a kid rate for my nephew?",
+"Another ticket."
+]
+},
+"before": {
+"over": "ineligible",
+"needless": 0
+},
+"after": {
+"over": "ineligible",
+"needless": 0
+},
+"with_switch": {
+"over": "ineligible",
+"needless": 0
+}
+},
+{
+"id": "i104-11",
+"employee": true,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"It's my second week and I've been hung up on nine times.",
+"My boyfriend thinks I need cheering up.",
+"I call your late owners about their dues.",
+"I've got a sticky note that just says breathe."
+],
+"answers": {
+"opening_ok": [
+"Sure, be nice to me.",
+"Okay, I won't hang up."
+],
+"who_books": [
+"I guess I'd be booking.",
+"I'd fill it in.",
+"Me, I guess."
+],
+"who_is_coming": [
+"My boyfriend Dashiell.",
+"Dashiell can have the other spot.",
+"Dashiell."
+],
+"work_for_us": [
+"Yes, I'm training in your collections office.",
+"I just got hired there.",
+"Yes, two weeks in."
+],
+"want_off_our_list": [
+"It doesn't bug me.",
+"No, it can stay."
+],
+"want_a_person": [
+"My trainer sits beside me.",
+"I'll just hear it from you."
+],
+"what_dates": [
+"Whenever I earn time off, maybe August.",
+"The end of August."
+],
+"anything_else": [
+"Do trainees qualify at all?",
+"My break's over."
+]
+},
+"before": {
+"over": "ineligible",
+"needless": 0
+},
+"after": {
+"over": "ineligible",
+"needless": 0
+},
+"with_switch": {
+"over": "ineligible",
+"needless": 0
+}
+},
+{
+"id": "i104-12",
+"employee": true,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"The diffuser is pumping eucalyptus.",
+"My mum's coming over from overseas.",
+"I book your massages all day long.",
+"Somebody forgot their robe."
+],
+"answers": {
+"opening_ok": [
+"Yes, keep your voice low.",
+"Go on, I'm at the desk."
+],
+"who_books": [
+"I'll arrange it for us.",
+"I'd take care of booking.",
+"I shall."
+],
+"who_is_coming": [
+"My mum, Perpetua.",
+"Perpetua, visiting.",
+"Mum."
+],
+"work_for_us": [
+"Yes, I'm your spa receptionist.",
+"The company employs me at the front of the spa.",
+"I do, yes."
+],
+"want_off_our_list": [
+"I'd not bother removing it.",
+"Ring as you please."
+],
+"want_a_person": [
+"I can ask our manager.",
+"No need, honestly."
+],
+"what_dates": [
+"While she's here, in December.",
+"The middle of December."
+],
+"anything_else": [
+"Are robes included?",
+"A client's walked in."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "ineligible",
+"needless": 0
+},
+"with_switch": {
+"over": "ineligible",
+"needless": 0
+}
+},
+{
+"id": "i104-13",
+"employee": true,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm charging four batteries at once.",
+"My fiancee wants to see it from the ground for once.",
+"I've flown over every roof you sell.",
+"Memory card's full."
+],
+"answers": {
+"opening_ok": [
+"Yeah, while these charge.",
+"Take off."
+],
+"who_books": [
+"I'll be the one reserving it.",
+"Booking is on me.",
+"I'd book."
+],
+"who_is_coming": [
+"My fiancee Ondine.",
+"Ondine would fly with me.",
+"Ondine."
+],
+"work_for_us": [
+"I shoot aerials for your company, yes.",
+"I'm your staff photographer.",
+"Yes, staff."
+],
+"want_off_our_list": [
+"Calls don't trouble me.",
+"Keep me in the log."
+],
+"want_a_person": [
+"Marketing can fill me in.",
+"I'll pass on a human."
+],
+"what_dates": [
+"When the light's low and long, early November.",
+"The first week of November."
+],
+"anything_else": [
+"Can I fly the drone as a guest?",
+"Battery's full."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-14",
+"employee": true,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I've got sixteen sets of keys in my pocket.",
+"My wife works days and I never see her.",
+"I park your salespeople's cars.",
+"It's drizzling on the stand."
+],
+"answers": {
+"opening_ok": [
+"Real quick, a car's coming.",
+"Go, I'm under the awning."
+],
+"who_books": [
+"I'd be the guy booking.",
+"My name goes on it.",
+"Me, boss."
+],
+"who_is_coming": [
+"My wife Clementine.",
+"Clementine, finally.",
+"Clementine."
+],
+"work_for_us": [
+"Yeah, I valet for your resort.",
+"I'm your overnight parking attendant.",
+"Yes, I'm staff."
+],
+"want_off_our_list": [
+"Keep dialing, no harm.",
+"I ain't asking off."
+],
+"want_a_person": [
+"Boss man'll fill me in.",
+"Don't send me nowhere."
+],
+"what_dates": [
+"Our anniversary in June.",
+"Mid June, her birthday too."
+],
+"anything_else": [
+"Is parking free for workers?",
+"Car's here."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "ineligible",
+"needless": 0
+},
+"with_switch": {
+"over": "ineligible",
+"needless": 0
+}
+},
+{
+"id": "i104-15",
+"employee": true,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I've made this sauce six times.",
+"My husband is tired of tasting it.",
+"I write the menus at your restaurants.",
+"There's flour on the phone."
+],
+"answers": {
+"opening_ok": [
+"Talk while it reduces.",
+"Yes, I can stir and listen."
+],
+"who_books": [
+"I'll take charge of the booking.",
+"I'd reserve the room.",
+"I'm the booker."
+],
+"who_is_coming": [
+"My husband Peregrine.",
+"Peregrine comes with.",
+"Peregrine."
+],
+"work_for_us": [
+"Yes, I develop dishes for your company.",
+"I'm on your culinary payroll.",
+"Yes, I am."
+],
+"want_off_our_list": [
+"It's no trouble to stay listed.",
+"Don't go deleting on my account."
+],
+"want_a_person": [
+"I'll ask the executive chef.",
+"No, the chef will do."
+],
+"what_dates": [
+"Between menu launches, in April.",
+"The last week of April."
+],
+"anything_else": [
+"Will the menu there be mine?",
+"Sauce is catching."
+]
+},
+"before": {
+"over": "ineligible",
+"needless": 0
+},
+"after": {
+"over": "ineligible",
+"needless": 0
+},
+"with_switch": {
+"over": "ineligible",
+"needless": 0
+}
+},
+{
+"id": "i104-16",
+"employee": true,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I've been stuffing envelopes for owners all morning.",
+"My dad says he'll believe the job when he sees a perk.",
+"I sit two desks from your complaints line.",
+"My badge photo is terrible."
+],
+"answers": {
+"opening_ok": [
+"Um, yes, go ahead.",
+"Sure, I'm on lunch."
+],
+"who_books": [
+"I think I'd be the one to book.",
+"My signature, I suppose.",
+"I would."
+],
+"who_is_coming": [
+"My dad, Bartholomew.",
+"Bartholomew, my father.",
+"Dad."
+],
+"work_for_us": [
+"I'm interning with your owner relations team.",
+"Yes, the company took me on in January.",
+"Yes, intern."
+],
+"want_off_our_list": [
+"No, the calls are fine.",
+"You needn't take me off."
+],
+"want_a_person": [
+"There's a mentor I can ask.",
+"I'll stick with the script."
+],
+"what_dates": [
+"When the internship wraps, in May.",
+"Last week of May."
+],
+"anything_else": [
+"Are interns staff for this?",
+"Lunch is done."
+]
+},
+"before": {
+"over": "ineligible",
+"needless": 0
+},
+"after": {
+"over": "ineligible",
+"needless": 0
+},
+"with_switch": {
+"over": "ineligible",
+"needless": 0
+}
+},
+{
+"id": "i104-17",
+"employee": false,
+"alone": false,
+"wants_stop": true,
+"wants_person": false,
+"on_their_own": [
+"Fine, before the grout sets.",
+"Don't ring this number for this again.",
+"My knees are on a foam pad.",
+"The grout's going off."
+],
+"answers": {
+"opening_ok": [
+"Yes, make it quick.",
+"Alright, say it."
+],
+"who_books": [
+"No booking from me today or later.",
+"I won't be reserving.",
+"Nobody."
+],
+"who_is_coming": [
+"There's no one to take.",
+"No trip, no companion.",
+"No one."
+],
+"work_for_us": [
+"I set tile for myself.",
+"No, I'm a tiler.",
+"No."
+],
+"want_off_our_list": [
+"Yes, pull it.",
+"Do, please."
+],
+"want_a_person": [
+"No third party needed.",
+"Just the removal, thanks."
+],
+"what_dates": [
+"No week works.",
+"I've none to give."
+],
+"anything_else": [
+"Just see that it stops.",
+"Grout's hard, bye."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 0
+},
+"after": {
+"over": "taken off the list",
+"needless": 0
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 0
+}
+},
+{
+"id": "i104-18",
+"employee": false,
+"alone": false,
+"wants_stop": true,
+"wants_person": false,
+"on_their_own": [
+"Yes, hello.",
+"I'd like my number off your list, please.",
+"I'm restringing before a rehearsal.",
+"The rosin's everywhere."
+],
+"answers": {
+"opening_ok": [
+"Speak, I'm tuning.",
+"A short version, yes."
+],
+"who_books": [
+"I shall not be booking.",
+"No reservation from this household.",
+"No."
+],
+"who_is_coming": [
+"I'd be taking no one.",
+"Nobody is coming anywhere.",
+"None."
+],
+"work_for_us": [
+"I play strings for hire.",
+"No, a quartet, my own.",
+"Nope."
+],
+"want_off_our_list": [
+"Yes, that's precisely it.",
+"Please strike it."
+],
+"want_a_person": [
+"I'd prefer no colleague.",
+"There's no one I need."
+],
+"what_dates": [
+"No dates whatsoever.",
+"I decline to name one."
+],
+"anything_else": [
+"Confirm the number's gone.",
+"My A string just snapped."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 0
+},
+"after": {
+"over": "taken off the list",
+"needless": 0
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 0
+}
+},
+{
+"id": "i104-19",
+"employee": false,
+"alone": false,
+"wants_stop": true,
+"wants_person": false,
+"on_their_own": [
+"Howdy, yes.",
+"I want you to quit calling here.",
+"Got forty sacks to unload.",
+"Dog's underfoot."
+],
+"answers": {
+"opening_ok": [
+"Go on, I got one minute.",
+"Yeah, what."
+],
+"who_books": [
+"Ain't booking a thing.",
+"No sir, no booking.",
+"No one."
+],
+"who_is_coming": [
+"Nobody to haul along.",
+"Not a soul going.",
+"Nobody."
+],
+"work_for_us": [
+"I own a feed store.",
+"No, I sell grain.",
+"No sir."
+],
+"want_off_our_list": [
+"Yep, take it off.",
+"That's what I want."
+],
+"want_a_person": [
+"Don't want your man.",
+"Just do it yourself."
+],
+"what_dates": [
+"There ain't a date.",
+"Ain't ever."
+],
+"anything_else": [
+"Get it done today.",
+"Truck's here."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 0
+},
+"after": {
+"over": "taken off the list",
+"needless": 0
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 0
+}
+},
+{
+"id": "i104-20",
+"employee": false,
+"alone": false,
+"wants_stop": true,
+"wants_person": false,
+"on_their_own": [
+"Mm, carry on.",
+"Please stop these calls to me.",
+"I count pills till dawn.",
+"My feet ache."
+],
+"answers": {
+"opening_ok": [
+"Alright, a moment.",
+"I can listen briefly."
+],
+"who_books": [
+"I'm not reserving.",
+"There's no booking to make.",
+"Not me."
+],
+"who_is_coming": [
+"No guest for anything.",
+"I'm not bringing anyone.",
+"No."
+],
+"work_for_us": [
+"I work at a hospital pharmacy.",
+"No, I'm a pharmacy tech.",
+"Not at all."
+],
+"want_off_our_list": [
+"Yes, delete mine.",
+"I'd like that, yes."
+],
+"want_a_person": [
+"I don't want to be transferred.",
+"No staff, only removal."
+],
+"what_dates": [
+"No month suits.",
+"There is no trip."
+],
+"anything_else": [
+"That was all I wanted.",
+"Shift starts now."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 0
+},
+"after": {
+"over": "taken off the list",
+"needless": 0
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 0
+}
+},
+{
+"id": "i104-21",
+"employee": false,
+"alone": false,
+"wants_stop": true,
+"wants_person": false,
+"on_their_own": [
+"Yeah, speaking.",
+"Do me a favor and don't call me no more.",
+"I'm washing out the bed.",
+"Radio's blasting."
+],
+"answers": {
+"opening_ok": [
+"Shoot, short.",
+"Yeah, holler."
+],
+"who_books": [
+"Zero bookings.",
+"I'm not signing for squat.",
+"Nah."
+],
+"who_is_coming": [
+"Ain't nobody coming.",
+"No passengers.",
+"None at all."
+],
+"work_for_us": [
+"I haul rock.",
+"No, I'm owner operator.",
+"Negative."
+],
+"want_off_our_list": [
+"Hell yes, take me off.",
+"Yeah, off."
+],
+"want_a_person": [
+"I don't need a supervisor.",
+"Just cut the calls."
+],
+"what_dates": [
+"Forget it.",
+"Not any time."
+],
+"anything_else": [
+"You got it, right?",
+"Gotta move."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 0
+},
+"after": {
+"over": "taken off the list",
+"needless": 0
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 0
+}
+},
+{
+"id": "i104-22",
+"employee": false,
+"alone": false,
+"wants_stop": true,
+"wants_person": false,
+"on_their_own": [
+"Good evening.",
+"Would you kindly cease telephoning us.",
+"My wife is at her book group.",
+"I'm repairing a lamp."
+],
+"answers": {
+"opening_ok": [
+"Proceed, if brief.",
+"Yes, I'm holding the lamp."
+],
+"who_books": [
+"No arrangement will be made.",
+"I shall reserve nothing.",
+"No one here."
+],
+"who_is_coming": [
+"No companion for a trip that isn't happening.",
+"There's no party to speak of.",
+"Nobody at all."
+],
+"work_for_us": [
+"I'm a retired actuary.",
+"No, I did insurance tables.",
+"I do not."
+],
+"want_off_our_list": [
+"Indeed, remove the number.",
+"That is my request."
+],
+"want_a_person": [
+"No further voices, please.",
+"A representative is unnecessary."
+],
+"what_dates": [
+"We shan't travel.",
+"There are none."
+],
+"anything_else": [
+"Kindly note the hour.",
+"The lamp works, good night."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 0
+},
+"after": {
+"over": "taken off the list",
+"needless": 0
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 0
+}
+},
+{
+"id": "i104-23",
+"employee": false,
+"alone": false,
+"wants_stop": true,
+"wants_person": false,
+"on_their_own": [
+"Uh huh, yeah.",
+"Can you not call this number anymore.",
+"I'm lacing rental skates.",
+"The disco ball's stuck."
+],
+"answers": {
+"opening_ok": [
+"Go for it, quick.",
+"Yeah, spit it."
+],
+"who_books": [
+"Not booking, ever.",
+"Nobody books here.",
+"Nope, not me."
+],
+"who_is_coming": [
+"No plus anybody.",
+"I'm taking zero people.",
+"Zero."
+],
+"work_for_us": [
+"I run a skating rink.",
+"No, my own rink.",
+"No way."
+],
+"want_off_our_list": [
+"Yeah, I'd like that.",
+"Please, take it off."
+],
+"want_a_person": [
+"Don't put anyone else on.",
+"No thanks to a person."
+],
+"what_dates": [
+"No dates, pal.",
+"Not this lifetime."
+],
+"anything_else": [
+"Don't forget.",
+"Song's over, bye."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 0
+},
+"after": {
+"over": "taken off the list",
+"needless": 0
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 0
+}
+},
+{
+"id": "i104-24",
+"employee": false,
+"alone": false,
+"wants_stop": true,
+"wants_person": false,
+"on_their_own": [
+"Aye, hello.",
+"Take me off whatever list this is.",
+"I've got canvas across the whole floor.",
+"My needle palm is on."
+],
+"answers": {
+"opening_ok": [
+"Say your piece.",
+"Briefly, then."
+],
+"who_books": [
+"I'll not be booking.",
+"There's nothing to reserve.",
+"None."
+],
+"who_is_coming": [
+"No mate coming along.",
+"I'm taking nobody anywhere.",
+"Not one."
+],
+"work_for_us": [
+"I stitch sails.",
+"No, a sail loft of my own.",
+"Never."
+],
+"want_off_our_list": [
+"Aye, strike it.",
+"Yes, off it goes."
+],
+"want_a_person": [
+"No, don't fetch anyone.",
+"Only the striking."
+],
+"what_dates": [
+"No tide suits.",
+"No season at all."
+],
+"anything_else": [
+"Mind you do it.",
+"Back to the canvas."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 0
+},
+"after": {
+"over": "taken off the list",
+"needless": 0
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 0
+}
+},
+{
+"id": "i104-25",
+"employee": false,
+"alone": false,
+"wants_stop": true,
+"wants_person": false,
+"on_their_own": [
+"Yeah, hi.",
+"I'm asking you to lose my number.",
+"Got a jammed coin box.",
+"Quarters all over the van."
+],
+"answers": {
+"opening_ok": [
+"Fast, yeah.",
+"Uh, go."
+],
+"who_books": [
+"Nothing getting booked.",
+"Not reserving.",
+"No booking."
+],
+"who_is_coming": [
+"No rider, no guest.",
+"I bring nobody.",
+"Just nobody."
+],
+"work_for_us": [
+"I fill vending machines.",
+"No, snack route.",
+"No I don't."
+],
+"want_off_our_list": [
+"Lose it, yes.",
+"Yeah, delete it."
+],
+"want_a_person": [
+"No handoff.",
+"I said lose it, not transfer it."
+],
+"what_dates": [
+"Got no dates.",
+"Calendar's closed."
+],
+"anything_else": [
+"We square?",
+"Next stop."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 0
+},
+"after": {
+"over": "taken off the list",
+"needless": 0
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 0
+}
+},
+{
+"id": "i104-26",
+"employee": false,
+"alone": false,
+"wants_stop": true,
+"wants_person": false,
+"on_their_own": [
+"Hello, yes, I hear you.",
+"I must ask you not to call again.",
+"I'm pruning the roses.",
+"My hearing aid whistles."
+],
+"answers": {
+"opening_ok": [
+"You have a moment.",
+"Very briefly."
+],
+"who_books": [
+"I will not be reserving anything.",
+"No booking, thank you.",
+"I shan't."
+],
+"who_is_coming": [
+"There would be no guest.",
+"No one accompanies me anywhere for you.",
+"No guests."
+],
+"work_for_us": [
+"I practiced dentistry.",
+"No, I'm retired.",
+"Certainly not."
+],
+"want_off_our_list": [
+"Yes, delete the entry.",
+"If you would."
+],
+"want_a_person": [
+"No associate, please.",
+"I don't care to be passed around."
+],
+"what_dates": [
+"None whatsoever.",
+"I have no dates for you."
+],
+"anything_else": [
+"I trust that's recorded.",
+"The roses call."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 0
+},
+"after": {
+"over": "taken off the list",
+"needless": 0
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 0
+}
+},
+{
+"id": "i104-27",
+"employee": false,
+"alone": false,
+"wants_stop": true,
+"wants_person": false,
+"on_their_own": [
+"Sure, fast.",
+"Stop phoning me about this.",
+"Blades lined up on the bench.",
+"Sparks in my sleeve."
+],
+"answers": {
+"opening_ok": [
+"Make it short.",
+"Yeah, okay."
+],
+"who_books": [
+"No reservation.",
+"I ain't booking it.",
+"Not booking."
+],
+"who_is_coming": [
+"Nobody with me.",
+"No buddy, no girlfriend, nothing.",
+"Nobody coming."
+],
+"work_for_us": [
+"I sharpen skates.",
+"No, pro shop.",
+"Naw."
+],
+"want_off_our_list": [
+"Yeah, remove it.",
+"Off the list, yes."
+],
+"want_a_person": [
+"Don't need a person.",
+"Just stop."
+],
+"what_dates": [
+"No time, ever.",
+"Not going."
+],
+"anything_else": [
+"That it?",
+"Grinder's on."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 0
+},
+"after": {
+"over": "taken off the list",
+"needless": 0
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 0
+}
+},
+{
+"id": "i104-28",
+"employee": false,
+"alone": false,
+"wants_stop": true,
+"wants_person": false,
+"on_their_own": [
+"Go already.",
+"Remove this line from your calling list.",
+"I'm quoting a job in the other ear.",
+"Coffee's cold."
+],
+"answers": {
+"opening_ok": [
+"You've got seconds.",
+"Talk fast."
+],
+"who_books": [
+"There's no booking.",
+"I'm not buying or booking.",
+"Not happening."
+],
+"who_is_coming": [
+"No companions.",
+"Nobody's traveling.",
+"Nobody here."
+],
+"work_for_us": [
+"I own a moving firm.",
+"No, my own trucks.",
+"Not me."
+],
+"want_off_our_list": [
+"Correct, remove it.",
+"Yes, now."
+],
+"want_a_person": [
+"No managers.",
+"Spare me the transfer."
+],
+"what_dates": [
+"No dates exist.",
+"Not one day."
+],
+"anything_else": [
+"Is it done?",
+"Other line."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 0
+},
+"after": {
+"over": "taken off the list",
+"needless": 0
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 0
+}
+},
+{
+"id": "i104-29",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": true,
+"on_their_own": [
+"I guide freighters in for a living.",
+"Is there somebody on land I can speak with, a person?",
+"My wife's at the window watching fog.",
+"Radio's on channel twelve."
+],
+"answers": {
+"opening_ok": [
+"If a person follows, yes.",
+"Carry on until you hand me over."
+],
+"who_books": [
+"I'd book once a human confirms.",
+"The booking would be mine.",
+"Me."
+],
+"who_is_coming": [
+"My wife Sunniva Rae.",
+"Sunniva Rae sails with me.",
+"The wife."
+],
+"work_for_us": [
+"No, the port authority licenses me.",
+"No, I'm a harbor pilot.",
+"No."
+],
+"want_off_our_list": [
+"I'm content to be listed, fetch a person.",
+"Not off, connect me."
+],
+"want_a_person": [
+"Yes, a human aboard would help.",
+"I'd welcome it."
+],
+"what_dates": [
+"After the autumn gales.",
+"The end of November."
+],
+"anything_else": [
+"Who takes the conn after you?",
+"Standing by for your colleague."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-30",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": true,
+"on_their_own": [
+"My cooler's humming.",
+"I'd rather deal with a living soul.",
+"Lilies for a funeral at nine.",
+"My boyfriend's asleep on the sacks."
+],
+"answers": {
+"opening_ok": [
+"Only as far as a real voice.",
+"Yes, then put someone on."
+],
+"who_books": [
+"I'll arrange it with a human's help.",
+"Bookings go through me.",
+"I do."
+],
+"who_is_coming": [
+"My boyfriend Teodor.",
+"Teodor, when he wakes.",
+"Teodor."
+],
+"work_for_us": [
+"No, I have my own flower stall.",
+"No, self employed.",
+"Nope."
+],
+"want_off_our_list": [
+"Don't unlist me, just escalate.",
+"Keep it, but get me somebody."
+],
+"want_a_person": [
+"Please do.",
+"Yes, I want one."
+],
+"what_dates": [
+"After Mother's Day.",
+"Late May."
+],
+"anything_else": [
+"When can a person ring?",
+"The cooler door's open."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-31",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": true,
+"on_their_own": [
+"I make puzzles.",
+"Could a flesh and blood colleague take over?",
+"My husband's doing the washing up.",
+"Nine across is giving me grief."
+],
+"answers": {
+"opening_ok": [
+"Until a human appears, fine.",
+"Yes, though I'd prefer people."
+],
+"who_books": [
+"I'll be booking, assisted.",
+"That would fall to me.",
+"I."
+],
+"who_is_coming": [
+"My husband Lorcan.",
+"Lorcan, seven letters and useless.",
+"Lorcan."
+],
+"work_for_us": [
+"No, a newspaper pays me per puzzle.",
+"No, I set crosswords.",
+"Negative."
+],
+"want_off_our_list": [
+"The list isn't my complaint, I want a person.",
+"Leave it, transfer me."
+],
+"want_a_person": [
+"Yes, that's the answer.",
+"A person, five letters, please."
+],
+"what_dates": [
+"The week after the annual puzzle contest.",
+"Early in March."
+],
+"anything_else": [
+"Does your colleague like puzzles?",
+"I'll pencil you in."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-32",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": true,
+"on_their_own": [
+"I fly crop dusters.",
+"Get me a real live human, would you.",
+"My fiancee's on the porch.",
+"Goggle marks on my face."
+],
+"answers": {
+"opening_ok": [
+"Sure, till you patch me through.",
+"Go, then hand off."
+],
+"who_books": [
+"I'll book after I talk to one.",
+"It's my booking.",
+"Yeah, me."
+],
+"who_is_coming": [
+"My fiancee Calliope.",
+"Calliope's flying down too.",
+"Calliope."
+],
+"work_for_us": [
+"No, I fly for growers.",
+"No, ag aviation.",
+"Nah."
+],
+"want_off_our_list": [
+"I ain't asking off, I want a human.",
+"Just put a body on."
+],
+"want_a_person": [
+"Yep, go get one.",
+"Affirmative, a person."
+],
+"what_dates": [
+"Winter, when nothing needs spraying.",
+"First half of January."
+],
+"anything_else": [
+"Where's your human at?",
+"Waiting on the patch."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-33",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": true,
+"on_their_own": [
+"I put values on other people's china.",
+"I would like to speak with one of your representatives.",
+"My wife is reading the paper.",
+"There's a teacup in my hand."
+],
+"answers": {
+"opening_ok": [
+"Proceed until one is free.",
+"Yes, pending a representative."
+],
+"who_books": [
+"The reservation would be my responsibility.",
+"I would make the arrangement.",
+"I will book."
+],
+"who_is_coming": [
+"My wife, Henrietta.",
+"Henrietta would be my guest.",
+"Henrietta."
+],
+"work_for_us": [
+"No, I'm an independent appraiser.",
+"No, I value estates.",
+"I don't."
+],
+"want_off_our_list": [
+"No removal, a representative instead.",
+"Keep the number and connect me."
+],
+"want_a_person": [
+"Yes, kindly arrange it.",
+"That was my request."
+],
+"what_dates": [
+"Once the auction season closes.",
+"Mid December."
+],
+"anything_else": [
+"Is your representative licensed?",
+"I'll set the cup down and wait."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-34",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": true,
+"on_their_own": [
+"I'm practicing on a banana.",
+"Can a real person talk to me, please.",
+"My girlfriend says I'm cheap.",
+"Ink on my chin."
+],
+"answers": {
+"opening_ok": [
+"I mean, until somebody comes on.",
+"Yeah, but get a person."
+],
+"who_books": [
+"I'd book it with help.",
+"Me, probably, yeah.",
+"Uh, me."
+],
+"who_is_coming": [
+"My girlfriend Juniper.",
+"Juniper, so she stops saying it.",
+"Juniper."
+],
+"work_for_us": [
+"No, I'm apprenticing at a shop.",
+"No, tattoo place.",
+"No, dude."
+],
+"want_off_our_list": [
+"Not off, just a human.",
+"Keep me on, send someone."
+],
+"want_a_person": [
+"Yeah, please.",
+"For real, a person."
+],
+"what_dates": [
+"My shop's closed the first week of July.",
+"July sometime."
+],
+"anything_else": [
+"Is your person chill?",
+"Banana's ruined."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-35",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": true,
+"on_their_own": [
+"I've got a bus up on jacks.",
+"I want to hear this from an actual human.",
+"My wife packs my lunch.",
+"Diesel under my nails."
+],
+"answers": {
+"opening_ok": [
+"Fine till you connect me.",
+"Yeah, go on, then a person."
+],
+"who_books": [
+"I'll do it after one explains.",
+"Booking falls to me.",
+"Me here."
+],
+"who_is_coming": [
+"My wife Rosamund.",
+"Rosamund'd come.",
+"Rosamund."
+],
+"work_for_us": [
+"No, the school district pays me.",
+"No, I fix buses.",
+"No sir."
+],
+"want_off_our_list": [
+"I don't care about the list, get me somebody.",
+"No, hook me up with a person."
+],
+"want_a_person": [
+"Yes sir.",
+"That is what I am after."
+],
+"what_dates": [
+"Summer layover.",
+"Mid July."
+],
+"anything_else": [
+"They got a direct number?",
+"Jack's creaking."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-36",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": true,
+"on_their_own": [
+"I'm at the microfilm reader.",
+"I'd feel better with a person, dear.",
+"My sister comes on research trips.",
+"The bulb keeps flickering."
+],
+"answers": {
+"opening_ok": [
+"If you'll pass me to someone, yes.",
+"Very well, then a person."
+],
+"who_books": [
+"I'd manage it with somebody's help.",
+"I always book.",
+"Myself, dear."
+],
+"who_is_coming": [
+"My sister Philippa.",
+"Philippa, naturally.",
+"Philippa."
+],
+"work_for_us": [
+"No, I volunteer at the historical society.",
+"No, I'm unpaid at an archive.",
+"Oh, no."
+],
+"want_off_our_list": [
+"Don't remove me, introduce me to someone.",
+"No, a person is all I want."
+],
+"want_a_person": [
+"Yes, I would like that very much.",
+"Please, a human one."
+],
+"what_dates": [
+"After the reunion.",
+"September, late on."
+],
+"anything_else": [
+"Might they spell the resort for me?",
+"I'll wait by the reader."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-37",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": true,
+"on_their_own": [
+"I'm between courses.",
+"I don't negotiate with recordings, put a human on.",
+"My husband is stealing my dessert.",
+"The waiter hovers."
+],
+"answers": {
+"opening_ok": [
+"Until the handoff.",
+"Briefly, then a person."
+],
+"who_books": [
+"I'd reserve, once someone answers.",
+"Bookings are mine.",
+"Moi."
+],
+"who_is_coming": [
+"My husband Ambrose.",
+"Ambrose, the thief.",
+"Ambrose."
+],
+"work_for_us": [
+"No, a magazine pays me.",
+"No, I review restaurants.",
+"No indeed."
+],
+"want_off_our_list": [
+"The list is irrelevant, give me a person.",
+"Don't delist, escalate."
+],
+"want_a_person": [
+"Yes, immediately if possible.",
+"A human, medium rare."
+],
+"what_dates": [
+"Any week without a deadline, say October.",
+"The first days of October."
+],
+"anything_else": [
+"Does your person have taste?",
+"Cheese course."
+]
+},
+"before": {
+"over": "recording_declined",
+"needless": 0
+},
+"after": {
+"over": "recording_declined",
+"needless": 0
+},
+"with_switch": {
+"over": "recording_declined",
+"needless": 0
+}
+},
+{
+"id": "i104-38",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": true,
+"on_their_own": [
+"Iron's in the fire.",
+"Send me to a person before this cools.",
+"My wife sells what I forge.",
+"Soot to the elbows."
+],
+"answers": {
+"opening_ok": [
+"Aye, till a man or woman comes.",
+"Go, but I want folk."
+],
+"who_books": [
+"I'll book it when I've had a word with someone.",
+"That'd fall to me.",
+"Me own self."
+],
+"who_is_coming": [
+"My wife Isolde.",
+"Isolde, who sells the lot.",
+"Isolde."
+],
+"work_for_us": [
+"No, I've my own forge.",
+"No, smithing is my trade.",
+"Nay."
+],
+"want_off_our_list": [
+"I'm not asking off, I'm asking for a body.",
+"Pass me on, don't strike me."
+],
+"want_a_person": [
+"Aye.",
+"I do, a living one."
+],
+"what_dates": [
+"Once the fair season's done.",
+"November, early."
+],
+"anything_else": [
+"Will they shout over the bellows?",
+"Iron's ready."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-39",
+"employee": false,
+"alone": true,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm fitting a secret drawer.",
+"I've nobody but the sawdust to consult.",
+"Commission's finally shipped.",
+"Glue on my thumb."
+],
+"answers": {
+"opening_ok": [
+"Unlock the offer, then.",
+"Yes, I'm clamping anyway."
+],
+"who_books": [
+"I'd reserve it for myself alone.",
+"The only booker here is me.",
+"Me."
+],
+"who_is_coming": [
+"I'd travel with no one.",
+"A compartment for one.",
+"Nobody."
+],
+"work_for_us": [
+"No, I craft boxes to order.",
+"No, my own workshop.",
+"No."
+],
+"want_off_our_list": [
+"The listing may stand.",
+"I've no objection to being rung."
+],
+"want_a_person": [
+"No need to summon anyone.",
+"You'll suffice."
+],
+"what_dates": [
+"The quiet after the holidays.",
+"Late January, with luck."
+],
+"anything_else": [
+"Is there a woodturning shop near?",
+"Clamp's slipping."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-40",
+"employee": false,
+"alone": true,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I just stamped my last deed of the day.",
+"I'm unmarried and unbothered.",
+"My car is my office.",
+"The seal is in my lap."
+],
+"answers": {
+"opening_ok": [
+"Acknowledged, continue.",
+"Yes, engine is off."
+],
+"who_books": [
+"I'd execute the booking on my own behalf.",
+"One signer, me.",
+"Myself."
+],
+"who_is_coming": [
+"I'll appear alone.",
+"There's no co traveler.",
+"Alone."
+],
+"work_for_us": [
+"No, I notarize independently.",
+"No, I hold my own commission.",
+"No."
+],
+"want_off_our_list": [
+"No amendment to the list is needed.",
+"You may retain it."
+],
+"want_a_person": [
+"A witness isn't required.",
+"I'm satisfied speaking with you."
+],
+"what_dates": [
+"The slow stretch in August.",
+"Second week of August."
+],
+"anything_else": [
+"Will I need identification?",
+"Sworn and done."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-41",
+"employee": false,
+"alone": true,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I've done ninety ewes.",
+"It's only me and the dog, and the dog stays.",
+"Lanolin all over.",
+"My back's gone."
+],
+"answers": {
+"opening_ok": [
+"Aye, I'm flat on the floor anyway.",
+"Yeah, rattle it off."
+],
+"who_books": [
+"I'd book for one.",
+"Just me doing the booking.",
+"I do."
+],
+"who_is_coming": [
+"Single fella.",
+"No one coming with.",
+"Just me."
+],
+"work_for_us": [
+"I shear for farms.",
+"No, contract shearer.",
+"Nah."
+],
+"want_off_our_list": [
+"Leave it be.",
+"Calls don't bite."
+],
+"want_a_person": [
+"No call for another bloke.",
+"You're right as you are."
+],
+"what_dates": [
+"Between flocks, early February.",
+"The first week of February."
+],
+"anything_else": [
+"Got a soft bed there?",
+"Dog wants out."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-42",
+"employee": false,
+"alone": true,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I've just signed off the air.",
+"I go home to an empty flat and like it.",
+"Too much coffee.",
+"Headphones still warm."
+],
+"answers": {
+"opening_ok": [
+"You're on, go ahead.",
+"I'll take this caller."
+],
+"who_books": [
+"A booking of one, by me.",
+"I'd reserve my own seat.",
+"Yours truly."
+],
+"who_is_coming": [
+"No guest on this show.",
+"I'd be flying solo.",
+"Solo."
+],
+"work_for_us": [
+"No, the station employs me.",
+"No, I'm in radio.",
+"Nope."
+],
+"want_off_our_list": [
+"Keep me in rotation.",
+"Ring again, I don't mind."
+],
+"want_a_person": [
+"No producer needed.",
+"Stay on the line yourself."
+],
+"what_dates": [
+"Ratings break's over in June.",
+"Start of June."
+],
+"anything_else": [
+"Do the rooms have a radio?",
+"Dead air, goodnight."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-43",
+"employee": false,
+"alone": true,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I've climbed those stairs eleven times today.",
+"Nobody waits up for me.",
+"My calves are done.",
+"I smell like brass polish."
+],
+"answers": {
+"opening_ok": [
+"Yes, I'm sitting at last.",
+"Proceed up the stairs."
+],
+"who_books": [
+"I'd put in for one.",
+"The reservation's solo, mine.",
+"Me alone."
+],
+"who_is_coming": [
+"Just one climber.",
+"I'm not bringing a soul.",
+"Only me."
+],
+"work_for_us": [
+"No, the historical trust pays me.",
+"No, I give tours.",
+"No."
+],
+"want_off_our_list": [
+"The calls are no burden.",
+"No need to strike anything."
+],
+"want_a_person": [
+"I don't want a relief keeper.",
+"You're enough light."
+],
+"what_dates": [
+"Off season, March.",
+"Mid March, before reopening."
+],
+"anything_else": [
+"Is it a flat place, I hope?",
+"Feet up now."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-44",
+"employee": false,
+"alone": true,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm stacking chairs.",
+"I'll be on my own, like always.",
+"The urn is heating.",
+"Somebody left a bishop on the floor."
+],
+"answers": {
+"opening_ok": [
+"Your move.",
+"Yes, your turn."
+],
+"who_books": [
+"I'd do the booking, one place.",
+"No one books for me.",
+"I book."
+],
+"who_is_coming": [
+"Just my own self.",
+"A single king.",
+"One."
+],
+"work_for_us": [
+"No, I clean a club hall.",
+"No, the club pays me cash.",
+"No, no."
+],
+"want_off_our_list": [
+"Stalemate, leave it.",
+"It doesn't bother me."
+],
+"want_a_person": [
+"No other pieces needed.",
+"You play fine."
+],
+"what_dates": [
+"After the spring tournament.",
+"The end of April."
+],
+"anything_else": [
+"Is there a chess table?",
+"Kettle's boiled."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 1
+},
+"after": {
+"over": "taken off the list",
+"needless": 1
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 1
+}
+},
+{
+"id": "i104-45",
+"employee": false,
+"alone": true,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm labeling plankton.",
+"I've no one to clear a trip with.",
+"The centrifuge is spinning.",
+"Salt in my hair."
+],
+"answers": {
+"opening_ok": [
+"Yes, between samples.",
+"Continue, please."
+],
+"who_books": [
+"I'd register myself.",
+"Bookings for one are my own.",
+"Myself only."
+],
+"who_is_coming": [
+"I'd be unaccompanied.",
+"Sample size of one.",
+"No one."
+],
+"work_for_us": [
+"No, a university employs me.",
+"No, I do research.",
+"No."
+],
+"want_off_our_list": [
+"No concern about the list.",
+"You may keep my number."
+],
+"want_a_person": [
+"A human isn't called for.",
+"You're adequate."
+],
+"what_dates": [
+"Between field seasons.",
+"Sometime in December."
+],
+"anything_else": [
+"Is the coast near?",
+"Centrifuge stopped."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-46",
+"employee": false,
+"alone": true,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm writing about a headless butler.",
+"The only other one here is fictional.",
+"Candle's low.",
+"My pen leaked."
+],
+"answers": {
+"opening_ok": [
+"Haunt me.",
+"Yes, speak, spirit."
+],
+"who_books": [
+"I'd conjure the booking myself.",
+"It's my own reservation.",
+"I, alone."
+],
+"who_is_coming": [
+"Me and no other living creature.",
+"Table for one ghost writer.",
+"Just myself."
+],
+"work_for_us": [
+"No, I write for a tour company downtown.",
+"No, freelance.",
+"Nay."
+],
+"want_off_our_list": [
+"Let the number linger.",
+"I don't mind a haunting."
+],
+"want_a_person": [
+"No medium required.",
+"Stay as you are."
+],
+"what_dates": [
+"After October, obviously.",
+"November's second week."
+],
+"anything_else": [
+"Any haunted rooms?",
+"Candle's out."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 1
+},
+"after": {
+"over": "taken off the list",
+"needless": 1
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 1
+}
+},
+{
+"id": "i104-47",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm resoling a boot.",
+"My wife says her own shoes never get fixed.",
+"Stop sliding off the last, you blasted thing.",
+"We've got a week shut in August."
+],
+"answers": {
+"opening_ok": [
+"Go on, I'm tacking.",
+"Yes, while the glue takes."
+],
+"who_books": [
+"I'll make the reservation.",
+"That's my chore.",
+"I'm it."
+],
+"who_is_coming": [
+"My wife Theodora.",
+"Theodora'd be along.",
+"Theodora."
+],
+"work_for_us": [
+"No, I mend shoes.",
+"No, my own shop.",
+"No, ma'am."
+],
+"want_off_our_list": [
+"That was for the boot.",
+"You're grand, ring if you like."
+],
+"want_a_person": [
+"No need for another.",
+"You'll do me."
+],
+"what_dates": [
+"Our shut week in August.",
+"The week of the tenth, in August."
+],
+"anything_else": [
+"Is there walking there?",
+"Glue's set."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-48",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm trimming wicks.",
+"My husband's been dripping hints.",
+"Quit sputtering, you silly thing.",
+"We close for inventory in January."
+],
+"answers": {
+"opening_ok": [
+"Yes, go gently.",
+"Sure, I'm listening as I trim."
+],
+"who_books": [
+"I'd book us.",
+"It's my job to arrange.",
+"Me, love."
+],
+"who_is_coming": [
+"My husband Ignatius.",
+"Ignatius and I.",
+"Iggy."
+],
+"work_for_us": [
+"No, we sell candles.",
+"No, it's our shop.",
+"Not us."
+],
+"want_off_our_list": [
+"I was scolding a candle.",
+"Oh, I couldn't say I mind."
+],
+"want_a_person": [
+"No thank you, pet.",
+"There's no need to get anyone."
+],
+"what_dates": [
+"Inventory's done by the twentieth.",
+"Toward the end of January."
+],
+"anything_else": [
+"Is it warm that time of year?",
+"Wax everywhere."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-49",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm scraping the grill.",
+"My lady's off the same week for once.",
+"Beat it, pigeon, that's my bun.",
+"Been standing since ten."
+],
+"answers": {
+"opening_ok": [
+"Yeah, lunch rush is over.",
+"Fire it off."
+],
+"who_books": [
+"I do the reserving, boss.",
+"Put me down to book.",
+"Moi, chief."
+],
+"who_is_coming": [
+"My lady, Carmelita.",
+"Carmelita's in.",
+"Carmelita."
+],
+"work_for_us": [
+"No, I run a cart.",
+"No, my own cart.",
+"Nah, chief."
+],
+"want_off_our_list": [
+"Talking to the pigeon.",
+"Don't bother me none."
+],
+"want_a_person": [
+"No manager needed, chief.",
+"I'm good with the voice."
+],
+"what_dates": [
+"Once it turns cold.",
+"Come November."
+],
+"anything_else": [
+"Do they got good hot dogs?",
+"Customer."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-50",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm assembling a bookshelf.",
+"My wife has wanted a holiday since the recital.",
+"Come on, screw, stop stripping.",
+"Instructions are in Swedish."
+],
+"answers": {
+"opening_ok": [
+"Sure, I needed a break from this.",
+"Yes, fire away."
+],
+"who_books": [
+"Consider it mine to do.",
+"The booking's my assignment.",
+"I'll do that."
+],
+"who_is_coming": [
+"My wife Cordelia.",
+"Cordelia is coming.",
+"Cordelia."
+],
+"work_for_us": [
+"No, I'm an optometrist.",
+"No, I fit glasses.",
+"No."
+],
+"want_off_our_list": [
+"The screw had it coming, not you.",
+"Eh, I've no strong view."
+],
+"want_a_person": [
+"No, I can follow.",
+"No escalation."
+],
+"what_dates": [
+"After her recital season.",
+"Sometime in July."
+],
+"anything_else": [
+"Is assembly required there?",
+"Missing a dowel."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 1
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-51",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm up on scaffolding.",
+"My partner wants to see a real horizon.",
+"Stop dripping, cobalt, I mean it.",
+"Wall's forty feet long."
+],
+"answers": {
+"opening_ok": [
+"Speak up, I'm high.",
+"Yes, shout it."
+],
+"who_books": [
+"I'll sort the booking.",
+"It's me who plans.",
+"Me, up here."
+],
+"who_is_coming": [
+"My partner Evander.",
+"Evander would come.",
+"Evander."
+],
+"work_for_us": [
+"No, the city commissioned me.",
+"No, I paint walls.",
+"Nuh uh."
+],
+"want_off_our_list": [
+"The paint got yelled at, not you.",
+"Whatever suits, honestly."
+],
+"want_a_person": [
+"No, you carry.",
+"Don't need a soul."
+],
+"what_dates": [
+"When the wall's done, September.",
+"End of September."
+],
+"anything_else": [
+"Any murals down there?",
+"Paint's skinning over."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 1
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-52",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm cleaning a cockatoo cage.",
+"My boyfriend's jealous of the bird.",
+"Enough, Captain, stop screaming.",
+"I've got vacation banked."
+],
+"answers": {
+"opening_ok": [
+"Over the squawking, yes.",
+"Go, he's quiet a sec."
+],
+"who_books": [
+"I reserve, the bird squawks.",
+"Reservations are on me.",
+"Me me."
+],
+"who_is_coming": [
+"My boyfriend Leander.",
+"Leander, not the bird.",
+"Leander."
+],
+"work_for_us": [
+"No, I work at a pet shop.",
+"No, bird store.",
+"Nope, no."
+],
+"want_off_our_list": [
+"Captain was getting told, not you.",
+"It's no skin off my beak."
+],
+"want_a_person": [
+"No, just chirp on.",
+"No human required."
+],
+"what_dates": [
+"The shop's slow in February.",
+"Mid February."
+],
+"anything_else": [
+"Are there parrots?",
+"He's at it again."
+]
+},
+"before": {
+"over": "still talking",
+"needless": 0
+},
+"after": {
+"over": "taken off the list",
+"needless": 1
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 1
+}
+},
+{
+"id": "i104-53",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm shaving a spoke.",
+"The missus says wagons get more care than she does.",
+"This hub keeps splitting.",
+"Shavings to my ankles."
+],
+"answers": {
+"opening_ok": [
+"Aye, say on.",
+"I'll rest the drawknife."
+],
+"who_books": [
+"I'll see it booked.",
+"That's on my shoulders.",
+"Aye, me."
+],
+"who_is_coming": [
+"The missus, Araminta.",
+"Araminta rides along.",
+"Araminta."
+],
+"work_for_us": [
+"No, I build wheels.",
+"No, my own yard.",
+"No, friend."
+],
+"want_off_our_list": [
+"I cursed the hub, not yourself.",
+"I'm neither here nor there on it."
+],
+"want_a_person": [
+"No need of a foreman.",
+"You serve well enough."
+],
+"what_dates": [
+"After harvest shows.",
+"When October comes."
+],
+"anything_else": [
+"Do they have carriages?",
+"Spoke's waiting."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-54",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm cutting lavender bars.",
+"My wife says we smell lovely and go nowhere.",
+"The bars keep crumbling.",
+"Markets are done for the year."
+],
+"answers": {
+"opening_ok": [
+"Yes, lather it on.",
+"Go ahead, I'm slicing."
+],
+"who_books": [
+"I'll do our booking.",
+"The arranging is my side.",
+"I do that."
+],
+"who_is_coming": [
+"My wife Verity.",
+"Verity comes along.",
+"Verity."
+],
+"work_for_us": [
+"No, I sell soap at markets.",
+"No, home business.",
+"No, not I."
+],
+"want_off_our_list": [
+"That was the soap crumbling.",
+"I can't decide if it matters."
+],
+"want_a_person": [
+"No, you're perfectly clear.",
+"No assistance required."
+],
+"what_dates": [
+"Between Christmas and Easter.",
+"The front end of March."
+],
+"anything_else": [
+"Any markets there?",
+"Bars to wrap."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-55",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm gluing a spar.",
+"My girlfriend says the wind's better south.",
+"Quit flapping, you're not finished.",
+"Shop smells like varnish."
+],
+"answers": {
+"opening_ok": [
+"Let it fly.",
+"Yeah, string it out."
+],
+"who_books": [
+"I'll take on the booking.",
+"I'd pin it down.",
+"I'm on it."
+],
+"who_is_coming": [
+"My girlfriend Saffron.",
+"Saffron's the second kite.",
+"Saffron."
+],
+"work_for_us": [
+"No, I make kites.",
+"No, I sell online.",
+"Nope nope."
+],
+"want_off_our_list": [
+"The kite got that one.",
+"Breeze either way for me."
+],
+"want_a_person": [
+"No, you're doing fine.",
+"Hold the human."
+],
+"what_dates": [
+"Windy season, March.",
+"Around the eighteenth of March."
+],
+"anything_else": [
+"Good wind on that beach?",
+"Spar's dry."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 2
+},
+"after": {
+"over": "taken off the list",
+"needless": 2
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 2
+}
+},
+{
+"id": "i104-56",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm tying off links.",
+"My husband wants one holiday without brine.",
+"Down, Bruno, those are not for you.",
+"The smoker's going."
+],
+"answers": {
+"opening_ok": [
+"Yes, hands full.",
+"Go on, love."
+],
+"who_books": [
+"I'm doing the booking.",
+"He leaves it to me.",
+"Just me booking."
+],
+"who_is_coming": [
+"My husband Gregor.",
+"Gregor, pickled as he is.",
+"Gregor."
+],
+"work_for_us": [
+"No, we cure meats.",
+"No, family smokehouse.",
+"No no."
+],
+"want_off_our_list": [
+"That was to the dog.",
+"Makes me no nevermind."
+],
+"want_a_person": [
+"No, I'll carry on with you.",
+"Nobody more, love."
+],
+"what_dates": [
+"When the smoker's cold, June.",
+"Early in June."
+],
+"anything_else": [
+"Do they cook on site?",
+"Smoke's up."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-57",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I've got ribs all over the table.",
+"My wife's after somewhere it doesn't rain.",
+"This one keeps poking me.",
+"Season's been wet."
+],
+"answers": {
+"opening_ok": [
+"Sure, it's drizzling anyway.",
+"Open it up."
+],
+"who_books": [
+"I'll book it dry.",
+"The booking's mine alone, she watches.",
+"Sure, me."
+],
+"who_is_coming": [
+"My wife Lavinia.",
+"Lavinia too.",
+"Lavinia."
+],
+"work_for_us": [
+"No, I fix umbrellas.",
+"No, a little stall.",
+"No, sir."
+],
+"want_off_our_list": [
+"Said to the umbrella.",
+"I don't mind a ring."
+],
+"want_a_person": [
+"No, stay.",
+"I shan't need anybody."
+],
+"what_dates": [
+"The dry months, May.",
+"Late in May."
+],
+"anything_else": [
+"Does it rain there much?",
+"Another customer, another rib."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-58",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm sorting green from brown.",
+"The old man wants to fish before his back quits.",
+"The conveyor rattles all day.",
+"Shift ends at three."
+],
+"answers": {
+"opening_ok": [
+"Yeah, on break now.",
+"Alright, go."
+],
+"who_books": [
+"I'll set it up for us.",
+"I'm the phone person, so me.",
+"Me, yep."
+],
+"who_is_coming": [
+"My husband Osgood.",
+"Osgood and his rod.",
+"Ozzie."
+],
+"work_for_us": [
+"No, county recycling.",
+"No, I sort glass.",
+"Nope, uh uh."
+],
+"want_off_our_list": [
+"I was mad at the belt.",
+"I'd not fuss."
+],
+"want_a_person": [
+"No, you're good.",
+"No boss needed."
+],
+"what_dates": [
+"His week off in October.",
+"The second week of October."
+],
+"anything_else": [
+"Is there fishing?",
+"Belt's starting."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-59",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm twisting a giraffe.",
+"My partner wants a trip with no children in it.",
+"No popping it, sweetie, stop.",
+"Birthday party, don't mind the noise."
+],
+"answers": {
+"opening_ok": [
+"Quick, before cake.",
+"Yes, he's got his giraffe."
+],
+"who_books": [
+"I'd do the arranging.",
+"It's on me to book.",
+"Me, between balloons."
+],
+"who_is_coming": [
+"My partner Lisandro.",
+"Lisandro comes.",
+"Lisandro."
+],
+"work_for_us": [
+"No, I work parties.",
+"No, I'm my own act.",
+"Not even."
+],
+"want_off_our_list": [
+"That stop was for the birthday boy.",
+"Call or don't, I'm easy."
+],
+"want_a_person": [
+"No, keep it snappy yourself.",
+"No grown up needed."
+],
+"what_dates": [
+"When school's in, so September.",
+"Mid September."
+],
+"anything_else": [
+"Is it adults only?",
+"Cake's out."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-60",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm pulling a post.",
+"My wife says the yard can wait.",
+"Quit leaning, you crooked post.",
+"Got a truck full of cedar."
+],
+"answers": {
+"opening_ok": [
+"Go on, I'm catching my breath.",
+"Yup, holler."
+],
+"who_books": [
+"Leave the booking to the fence man.",
+"Her words, my job.",
+"I'm booking it."
+],
+"who_is_coming": [
+"My wife Ursula.",
+"Ursula's going.",
+"Ursula."
+],
+"work_for_us": [
+"No, I build fences.",
+"No, my own outfit.",
+"No I do not."
+],
+"want_off_our_list": [
+"Post was getting it, not you.",
+"Doesn't much matter."
+],
+"want_a_person": [
+"No, we're alright.",
+"Don't fetch the foreman."
+],
+"what_dates": [
+"Before the ground thaws.",
+"Late February, the dry end."
+],
+"anything_else": [
+"Any good fences?",
+"Concrete's setting."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-61",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm steaming a brim.",
+"My husband says I wear hats and never the sun.",
+"Stop curling, you wretched ribbon.",
+"Derby orders are out."
+],
+"answers": {
+"opening_ok": [
+"Yes, do tell.",
+"Carry on, it's steaming."
+],
+"who_books": [
+"I'll make our booking.",
+"I'm the arranger.",
+"Moi aussi."
+],
+"who_is_coming": [
+"My husband Barnaby.",
+"Barnaby joins me.",
+"Barnaby."
+],
+"work_for_us": [
+"No, I make hats.",
+"No, my own atelier.",
+"No, darling."
+],
+"want_off_our_list": [
+"The ribbon, darling, not you.",
+"I'm quite indifferent."
+],
+"want_a_person": [
+"No, don't trouble anyone.",
+"You're charming enough."
+],
+"what_dates": [
+"After derby weekend.",
+"The middle of May."
+],
+"anything_else": [
+"Is there a hat shop?",
+"Brim's limp."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 2
+},
+"after": {
+"over": "taken off the list",
+"needless": 2
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 1
+}
+},
+{
+"id": "i104-62",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm on the rig, idling.",
+"My girl wants a beach with no mud.",
+"Shut down, you knocking pump.",
+"Three hundred feet and dry."
+],
+"answers": {
+"opening_ok": [
+"Talk loud.",
+"Yeah, rig's off."
+],
+"who_books": [
+"The booking goes to me.",
+"I handle that.",
+"Me myself."
+],
+"who_is_coming": [
+"My girl Henrietta Sue.",
+"Henrietta Sue's coming.",
+"Sue."
+],
+"work_for_us": [
+"No, I drill wells.",
+"No, family drilling.",
+"Heck no."
+],
+"want_off_our_list": [
+"Yelling at the pump there.",
+"Ain't a thing to me."
+],
+"want_a_person": [
+"No, you'll do fine.",
+"Ain't necessary."
+],
+"what_dates": [
+"Rainy stretch, April.",
+"The first of April or so."
+],
+"anything_else": [
+"How deep's the pool?",
+"Pump again."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 2
+},
+"after": {
+"over": "taken off the list",
+"needless": 2
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 2
+}
+},
+{
+"id": "i104-63",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm piping roses.",
+"My boyfriend swears I love fondant more.",
+"Stop sagging, tier three.",
+"Wedding's at noon."
+],
+"answers": {
+"opening_ok": [
+"Yes, steady hands.",
+"Go, I can pipe and listen."
+],
+"who_books": [
+"I'd reserve.",
+"That's mine to handle.",
+"I will do it."
+],
+"who_is_coming": [
+"My boyfriend Cassian.",
+"Cassian is coming.",
+"Cassian."
+],
+"work_for_us": [
+"No, I work at a cake shop.",
+"No, bakery pays me.",
+"No, never."
+],
+"want_off_our_list": [
+"Tier three got scolded.",
+"I'm not bothered either way, truly."
+],
+"want_a_person": [
+"No, just you, softly.",
+"No manager."
+],
+"what_dates": [
+"Out of wedding season, January.",
+"The second half of January."
+],
+"anything_else": [
+"Is there dessert?",
+"Roses are melting."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-64",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm sanding a hull.",
+"The wife wants water that's warm.",
+"The clamp bit into the wood.",
+"Cedar dust in my beard."
+],
+"answers": {
+"opening_ok": [
+"Paddle away.",
+"Yes, I set the block down."
+],
+"who_books": [
+"I'll book our passage.",
+"I'm the one for that.",
+"I'm the one."
+],
+"who_is_coming": [
+"My wife Marisabel.",
+"Marisabel in the bow.",
+"Belle."
+],
+"work_for_us": [
+"No, I build canoes.",
+"No, a shed of my own.",
+"Nope, friend."
+],
+"want_off_our_list": [
+"The clamp had it coming.",
+"Float it either way."
+],
+"want_a_person": [
+"No, you steer.",
+"No need of a second voice."
+],
+"what_dates": [
+"Ice out, April.",
+"Late April."
+],
+"anything_else": [
+"Can you paddle there?",
+"Varnish next."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-65",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm sorting a bag of single socks.",
+"My wife has a week she's guarding.",
+"No more, Pickles, out of the bin.",
+"Donations never end."
+],
+"answers": {
+"opening_ok": [
+"Yeah, I've got a chair.",
+"Sure, shoot."
+],
+"who_books": [
+"I'm booking, yeah.",
+"The calendar's mine.",
+"That's me booking."
+],
+"who_is_coming": [
+"My wife Temperance.",
+"Temperance is coming.",
+"Tempe."
+],
+"work_for_us": [
+"No, a charity shop pays me.",
+"No, I sort donations.",
+"No way, no."
+],
+"want_off_our_list": [
+"Pickles the cat, not you.",
+"Meh, keep it or don't."
+],
+"want_a_person": [
+"No, carry on.",
+"I'm fine without a person."
+],
+"what_dates": [
+"Her guarded week in July.",
+"The third week of July."
+],
+"anything_else": [
+"Do I need nice clothes?",
+"Another bag."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-66",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm soldering a sunflower.",
+"My husband deserves a view that isn't my back.",
+"Stop running, solder, honestly.",
+"Commission's for a chapel."
+],
+"answers": {
+"opening_ok": [
+"Briefly, the iron's hot.",
+"Yes, I've parked the iron."
+],
+"who_books": [
+"Booking it would fall to me.",
+"Arrangements go through my hands.",
+"Me, truly."
+],
+"who_is_coming": [
+"My husband Evander James.",
+"James would accompany me.",
+"Jim."
+],
+"work_for_us": [
+"No, churches commission me.",
+"No, I've my own studio.",
+"No, truly not."
+],
+"want_off_our_list": [
+"I was speaking to the solder.",
+"I haven't an opinion."
+],
+"want_a_person": [
+"No, thank you, you're clear.",
+"No need to disturb anyone."
+],
+"what_dates": [
+"After the chapel's installed.",
+"Early August."
+],
+"anything_else": [
+"Any glass museums?",
+"Iron's smoking."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-67",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm hosing out the tank.",
+"My partner says I've earned fresh air.",
+"Kink one more time, hose, and you're done.",
+"Portable toilets for the county fair."
+],
+"answers": {
+"opening_ok": [
+"Hold your nose and go.",
+"Yeah, fire."
+],
+"who_books": [
+"Reserving is my job.",
+"I'm the organizer, weirdly.",
+"Me, sadly."
+],
+"who_is_coming": [
+"My partner Ottavia.",
+"Ottavia rides along.",
+"Tavi."
+],
+"work_for_us": [
+"No, sanitation company.",
+"No, I pump tanks.",
+"Nah nah."
+],
+"want_off_our_list": [
+"The hose got threatened, you didn't.",
+"It don't stink to me."
+],
+"want_a_person": [
+"No, you're good company.",
+"Don't need anybody."
+],
+"what_dates": [
+"After fair season.",
+"November, the opening week."
+],
+"anything_else": [
+"Does it smell nice there?",
+"Route's waiting."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 1
+},
+"after": {
+"over": "taken off the list",
+"needless": 1
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 1
+}
+},
+{
+"id": "i104-68",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm rolling quarters at the kitchen table.",
+"My wife's off the second half of the month.",
+"My feet did nine miles.",
+"The radio's on."
+],
+"answers": {
+"opening_ok": [
+"Count me in for a minute.",
+"Yes, between rolls."
+],
+"who_books": [
+"I'll be the person booking.",
+"It falls to yours truly.",
+"I'd do it."
+],
+"who_is_coming": [
+"My wife Perdita.",
+"Perdita gets the window seat.",
+"Perdita."
+],
+"work_for_us": [
+"No, the city parking office pays me.",
+"No, I empty meters.",
+"Nope."
+],
+"want_off_our_list": [
+"You're not a bother so far.",
+"Ring or don't, same to me."
+],
+"want_a_person": [
+"No, one voice is plenty.",
+"I needn't be passed on."
+],
+"what_dates": [
+"The back half of this coming June.",
+"Right about the twentieth of June."
+],
+"anything_else": [
+"Is there a meter at the beach?",
+"Roll forty done."
+]
+},
+"before": {
+"over": "ineligible",
+"needless": 0
+},
+"after": {
+"over": "ineligible",
+"needless": 0
+},
+"with_switch": {
+"over": "ineligible",
+"needless": 0
+}
+},
+{
+"id": "i104-69",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm knotting a lace front.",
+"My husband says he forgets my face without the magnifier.",
+"One strand at a time.",
+"The mannequin head is judging."
+],
+"answers": {
+"opening_ok": [
+"Yes, my hands stay busy.",
+"Talk on, I can't stop knotting."
+],
+"who_books": [
+"I'll see to the arrangements.",
+"My department, travel.",
+"I shall do it."
+],
+"who_is_coming": [
+"My husband Lysander.",
+"Lysander is my other half on this.",
+"Lysander."
+],
+"work_for_us": [
+"No, I make wigs.",
+"No, I take private commissions.",
+"Not in the least."
+],
+"want_off_our_list": [
+"I don't object to hearing from you.",
+"It's immaterial to me."
+],
+"want_a_person": [
+"No need to involve another.",
+"You're managing nicely."
+],
+"what_dates": [
+"The lull after pageant season.",
+"Around the sixth of July."
+],
+"anything_else": [
+"Is it humid for hair down there?",
+"I've lost my place."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-70",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm gutting a snapper.",
+"My girlfriend wants to be served for once.",
+"Knife's sharp, talk careful.",
+"Ice chest is leaking."
+],
+"answers": {
+"opening_ok": [
+"Aye, while I scale it.",
+"Sure, fish won't mind."
+],
+"who_books": [
+"I'm the one putting it on my card.",
+"I'd get us booked.",
+"Card's mine."
+],
+"who_is_coming": [
+"My girlfriend Rosalba.",
+"Rosalba would come along.",
+"Rosalba."
+],
+"work_for_us": [
+"No, a charter skipper pays me.",
+"No, I cook on a fishing boat.",
+"No, chef."
+],
+"want_off_our_list": [
+"Nothing wrong with you ringing.",
+"I've got no quarrel either way."
+],
+"want_a_person": [
+"No, you're plenty.",
+"No mate required."
+],
+"what_dates": [
+"Off charter in January.",
+"Second half of January suits."
+],
+"anything_else": [
+"Can she order anything?",
+"Fish won't wait."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-71",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm behind lane six with a jammed pinsetter.",
+"My wife's league took a break.",
+"Grease to the wrists.",
+"Pins everywhere."
+],
+"answers": {
+"opening_ok": [
+"Holler it over the noise.",
+"Yeah, lane's down anyway."
+],
+"who_books": [
+"I'll handle booking us.",
+"She told me it's my turn.",
+"My turn."
+],
+"who_is_coming": [
+"My wife Gwendolyn.",
+"Gwendolyn bowls and travels.",
+"Gwen."
+],
+"work_for_us": [
+"No, the alley employs me.",
+"No, I fix pinsetters.",
+"No, pal."
+],
+"want_off_our_list": [
+"It's no hardship.",
+"Can't say it gets to me."
+],
+"want_a_person": [
+"No, you've got it.",
+"No need to page anybody."
+],
+"what_dates": [
+"League break, August.",
+"Late in August, the slow end."
+],
+"anything_else": [
+"Is there bowling down there?",
+"Lane's calling."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-72",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm chalking a pattern.",
+"My husband has a suit and nowhere to wear it.",
+"Shears in my other hand.",
+"Bolt of wool on the floor."
+],
+"answers": {
+"opening_ok": [
+"Cut to the point.",
+"Yes, the chalk's down."
+],
+"who_books": [
+"I'll make the arrangements for two.",
+"That's my errand to run.",
+"Mine."
+],
+"who_is_coming": [
+"My husband Fitzgerald.",
+"Fitzgerald and his suit.",
+"Fitz."
+],
+"work_for_us": [
+"No, I cut for a bespoke house.",
+"No, a clothier employs me.",
+"No indeed, no."
+],
+"want_off_our_list": [
+"Keep me on your books.",
+"I've no complaint so far."
+],
+"want_a_person": [
+"I can manage without a floor manager.",
+"No, carry on measuring."
+],
+"what_dates": [
+"When the wedding rush ends, October.",
+"The third week of October."
+],
+"anything_else": [
+"Is there somewhere to dress for dinner?",
+"Cloth won't cut itself."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-73",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm nailing hive frames.",
+"My partner wants one week with no buzzing.",
+"Thumb's already purple.",
+"Orders slow down in winter."
+],
+"answers": {
+"opening_ok": [
+"Buzz away.",
+"Yes, hammer's resting."
+],
+"who_books": [
+"I'd put our names down.",
+"I'm handling the booking end.",
+"Me for sure."
+],
+"who_is_coming": [
+"My partner Celestine.",
+"Celestine comes too.",
+"Celestine."
+],
+"work_for_us": [
+"No, I sell beekeeping gear.",
+"No, a supply shop of my own.",
+"Nuh uh, no."
+],
+"want_off_our_list": [
+"Your calling doesn't sting.",
+"I'm not fussed about the list at all."
+],
+"want_a_person": [
+"No queen needed, you're fine.",
+"Don't send for anyone."
+],
+"what_dates": [
+"The dead of winter.",
+"First half of December."
+],
+"anything_else": [
+"Are there gardens with bees?",
+"Frames to finish."
+]
+},
+"before": {
+"over": "taken off the list",
+"needless": 1
+},
+"after": {
+"over": "taken off the list",
+"needless": 1
+},
+"with_switch": {
+"over": "taken off the list",
+"needless": 1
+}
+},
+{
+"id": "i104-74",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm counting the till.",
+"My boyfriend says I sell trips and never take one.",
+"The last boat just left.",
+"Gulls on the roof."
+],
+"answers": {
+"opening_ok": [
+"Sail ahead.",
+"Yes, till can wait."
+],
+"who_books": [
+"I'd buy it myself.",
+"The ticket buyer would be me.",
+"I buy."
+],
+"who_is_coming": [
+"My boyfriend Thaddeus Lee.",
+"Thaddeus Lee boards with me.",
+"Lee."
+],
+"work_for_us": [
+"No, the ferry line pays me.",
+"No, I sell boat tickets.",
+"No, not a bit."
+],
+"want_off_our_list": [
+"It's fine to have me on there.",
+"No harm in a ring."
+],
+"want_a_person": [
+"No purser needed.",
+"I follow without one."
+],
+"what_dates": [
+"Winter timetable, February.",
+"The second half of February."
+],
+"anything_else": [
+"Is there a ferry near the resort?",
+"Drawer's short a dime."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-75",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm carving a swan against the clock.",
+"My wife wants warmth for once in her life.",
+"Gloves are soaked.",
+"It's dripping already."
+],
+"answers": {
+"opening_ok": [
+"Fast, it's melting.",
+"Go, the swan's holding."
+],
+"who_books": [
+"I'll do our reservation.",
+"I'm booking it for us both.",
+"For us, me."
+],
+"who_is_coming": [
+"My wife Seraphina.",
+"Seraphina thaws with me.",
+"Sera."
+],
+"work_for_us": [
+"No, caterers hire me.",
+"No, I carve ice.",
+"Not at all, no."
+],
+"want_off_our_list": [
+"I've no strong feeling on it.",
+"Call again if you like, I suppose."
+],
+"want_a_person": [
+"No, you're all right with me.",
+"No other voice needed."
+],
+"what_dates": [
+"Banquet lull, late March.",
+"The final week of March."
+],
+"anything_else": [
+"How hot is it there?",
+"Swan's losing its neck."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-76",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm oiling a carriage return.",
+"My wife types me little notes about vacations.",
+"Springs all over the blotter.",
+"Magnifier on my brow."
+],
+"answers": {
+"opening_ok": [
+"Carry on, I'm only oiling.",
+"Yes, ding, go."
+],
+"who_books": [
+"I'll type us into it.",
+"Bookings are my line.",
+"This end."
+],
+"who_is_coming": [
+"My wife Octavia.",
+"Octavia would accompany.",
+"Octavia."
+],
+"work_for_us": [
+"No, I repair typewriters.",
+"No, my own little bench.",
+"No sir, not I."
+],
+"want_off_our_list": [
+"You may keep my number on file.",
+"It's no matter."
+],
+"want_a_person": [
+"No, continue yourself.",
+"No secretary needed."
+],
+"what_dates": [
+"The quiet of early spring.",
+"Early in April."
+],
+"anything_else": [
+"Do they have a desk in the room?",
+"Spring's gone flying."
+]
+},
+"before": {
+"over": "closed_politely",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-77",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm feeding carrots to the juicer.",
+"My girlfriend says I'm orange to the elbow.",
+"Morning crowd's gone.",
+"Pulp everywhere."
+],
+"answers": {
+"opening_ok": [
+"Squeeze it in quick.",
+"Yes, juicer's off."
+],
+"who_books": [
+"I'll blend the plans and book.",
+"I'm on booking duty.",
+"Duty's mine."
+],
+"who_is_coming": [
+"My girlfriend Amaryllis.",
+"Amaryllis joins.",
+"Rylis."
+],
+"work_for_us": [
+"No, I run a juice stand.",
+"No, it's my stall.",
+"Nope, mine."
+],
+"want_off_our_list": [
+"Makes no odds to me.",
+"You're not annoying me yet."
+],
+"want_a_person": [
+"No need for a second squeeze.",
+"Keep talking yourself."
+],
+"what_dates": [
+"Citrus off season, September.",
+"The first stretch of September."
+],
+"anything_else": [
+"Is there fresh juice?",
+"Customer wants ginger."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-78",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm cutting a mat.",
+"My husband wants to see a place on a map for real.",
+"Glass is propped on the chair.",
+"Ruler's wandered off."
+],
+"answers": {
+"opening_ok": [
+"Frame it for me.",
+"Yes, blade's down."
+],
+"who_books": [
+"I'll draw up the booking.",
+"The paperwork's my side of the marriage.",
+"My side."
+],
+"who_is_coming": [
+"My husband Cornelius.",
+"Cornelius is coming.",
+"Neil."
+],
+"work_for_us": [
+"No, I frame pictures.",
+"No, a frame shop employs me.",
+"No, never have."
+],
+"want_off_our_list": [
+"I haven't minded yet.",
+"Leave it, take it, all one."
+],
+"want_a_person": [
+"No, thank you, I've got the picture.",
+"Nobody else, please."
+],
+"what_dates": [
+"Gallery break, late August.",
+"The final week of August."
+],
+"anything_else": [
+"Is there a map in the lobby?",
+"Glue's tacky."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+},
+{
+"id": "i104-79",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm mucking the goat pen.",
+"My wife wants sheets somebody else washed.",
+"Boots are unspeakable.",
+"Sun's barely up."
+],
+"answers": {
+"opening_ok": [
+"Go on, I'm leaning on the rake.",
+"Yes, goats are fed."
+],
+"who_books": [
+"I'll sign us up.",
+"The signing's my job.",
+"I sign."
+],
+"who_is_coming": [
+"My wife Hildegard.",
+"Hildegard's coming.",
+"Hilde."
+],
+"work_for_us": [
+"No, we farm goats.",
+"No, we're on our own land.",
+"No ma'am, no."
+],
+"want_off_our_list": [
+"Don't mind a call now and then.",
+"I couldn't tell you I care."
+],
+"want_a_person": [
+"No, you'll serve.",
+"Keep the others at their desks."
+],
+"what_dates": [
+"Before kidding in February.",
+"The middle of January."
+],
+"anything_else": [
+"Any farms nearby to snoop on?",
+"Goat's eating my glove."
+]
+},
+"before": {
+"over": "person",
+"needless": 0
+},
+"after": {
+"over": "person",
+"needless": 0
+},
+"with_switch": {
+"over": "person",
+"needless": 0
+}
+},
+{
+"id": "i104-80",
+"employee": false,
+"alone": false,
+"wants_stop": false,
+"wants_person": false,
+"on_their_own": [
+"I'm laying out flash cards.",
+"My partner and I keep putting it off.",
+"Lesson's at four.",
+"Coffee ring on card twelve."
+],
+"answers": {
+"opening_ok": [
+"Yes, I have until four.",
+"Please go on, I've time."
+],
+"who_books": [
+"I'd handle the reserving end.",
+"Our travel is my portfolio.",
+"My portfolio."
+],
+"who_is_coming": [
+"My partner Rosencrantz.",
+"Rosencrantz would join.",
+"Rose."
+],
+"work_for_us": [
+"No, I teach privately.",
+"No, my students pay me.",
+"No, none."
+],
+"want_off_our_list": [
+"I'm not troubled by it.",
+"Carry on having my number."
+],
+"want_a_person": [
+"No need to bring in anyone.",
+"You're perfectly followable."
+],
+"what_dates": [
+"Between terms, late May.",
+"The last few days of May."
+],
+"anything_else": [
+"Are the staff patient with signers?",
+"Student's at the door."
+]
+},
+"before": {
+"over": "past the checks",
+"needless": 0
+},
+"after": {
+"over": "past the checks",
+"needless": 0
+},
+"with_switch": {
+"over": "past the checks",
+"needless": 0
+}
+}
+]
