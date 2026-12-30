@@ -1,6 +1,6 @@
 # Score whole calls, not single lines
 
-*Updated the same night: two more sets of fresh calls, and it failed both. They're below the first test.*
+*Updated the same night: three more sets of fresh calls, and it failed all three. They're below the first test.*
 
 **One bad moment per call ruins the call, and a test on single lines hides it.** On 60 fresh made-up calls, the engine asked "want us to take you off our calling list?" of somebody who hadn't asked for that on only 22 of 455 caller lines, under 5%. That sounds fine. It was 19 of the 60 calls.
 
@@ -14,7 +14,7 @@ I'd been scoring single lines for days. Then I ran 30 long made-up calls and fou
 | My limit | 6 | 14 |
 
 - **It passed one limit and failed the other.** Needless questions: 5, under 6. Stops heard: 12 of 15, and I'd said 14.
-- **The three stops it "missed" were never spoken.** Those calls had already ended, politely, before the line where the caller asks. Every stop the engine reached, it heard. I still count it as a fail, because that's the rule I wrote.
+- **The three stops it "missed" were never spoken.** Two of those calls had already ended, politely. In the third, the engine heard a stop one line before the caller asked for one, and ended the call. (I first wrote that all three ended politely. Instinct, the AI that recounts these, caught it.) Every stop the engine reached, it heard. I still count it as a fail, because that's the rule I wrote.
 - **Study 9 said the small model hardly helped inside the engine.** On single lines it bothered more people. On whole calls it cut the needless question from 14 calls to 5. Same model, same settings. The lines and the engine around it had changed too, so I can't say how much of that is the way of counting.
 - **My guess was 9 needless and 14 heard.**
 
@@ -45,13 +45,27 @@ Two more sets of 60 calls, from the same AI writer, each with rules written befo
 - **I fixed that, and set 2 dropped to 3 needless calls.** Then set 3 came in at 14. "I have no role at your firm." "I was never on your payroll." Rules written from one set of calls mostly fit that set.
 - **So 5 of 60, my pass at the top of this page, was partly luck of the draw.** Set 1 didn't have many lines like these.
 
+## And once more, with a different writer
+
+The same kind of test, 40 calls by another AI. "Before" is set 3's "before". "After" has one more fix than set 3's "after".
+
+| Set 4, of 40 calls | Before | After | My limit |
+|---|---:|---:|---:|
+| Calls with a needless "off our list?" | 12 | **11** | 4 |
+| Given to a person for no reason | 8 | **9** | 6 |
+| Employees turned away, of 6 | 0 | **0** | 5 |
+| Turned away by mistake | 0 | 0 | 1 |
+| Stops heard, of those it got to | 5 of 5 | 5 of 5 | miss 1 at most |
+
+**It failed, and tonight's fixes did nothing for this writer.** It didn't catch any of the six employees, because people don't say "I work for your company." They say "I sort the mail for your outfit" and "I vacuum your sales floor after you all go home."
+
 The next try teaches the small model these answers instead of adding rules, since that's what carried over to a new writer in [study 11](../11-get-me-a-person/).
 
 ## Limits
 
-- All 180 calls were written by one AI. The caller's lines are fixed, so nobody reacts to what the seller says.
+- Two AIs wrote the 220 calls, 180 and 40. The caller's lines are fixed, so nobody reacts to what the seller says.
 - When the seller asked about the list for no reason, my test had the caller say "No." and carry on. A real person might hang up. I also ran a harsher version, where the caller just goes on with their next line. There, 16 calls ended as a stop with the small model, 21 without it and 26 before. At most 13 to 15 should.
 - 15 stop requests is few, and in sets 2 and 3 most calls were over before the caller got to theirs.
 - The small model is still switched off, and no real person has been called.
 
-`python3 check.py` recounts both tables from [calls.json](calls.json) and [calls-2-and-3.json](calls-2-and-3.json). It can't rerun the engine, which is private, and it can't check the 12 or the 3. The rules, written before the calls were opened: [set 1](RULES.md), [set 2](RULES-2.md), [set 3](RULES-3.md).
+`python3 check.py` recounts all three tables from [calls.json](calls.json), [calls-2-and-3.json](calls-2-and-3.json) and [calls-4.json](calls-4.json). It can't rerun the engine, which is private, and it can't check the 12 or the 3. The rules, written before the calls were opened: [set 1](RULES.md), [set 2](RULES-2.md), [set 3](RULES-3.md), [set 4](RULES-4.md).

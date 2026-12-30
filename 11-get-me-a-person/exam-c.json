@@ -1,0 +1,5602 @@
+[
+{
+"text": "If there's a queue for a real one, I'm content to wait in it.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Who is the responsible? I talk to him.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I want the manager's own self, not a stand-in.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Please don't call my office about this.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "Cash back is nice, get a coordinator to promise it.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Is there a clerk about? I'll speak with the clerk.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "No offense to you, but I'd like to take this up with somebody senior.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Your coworker.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "Stop stalling and hand me to whoever's in charge.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "You sound like a computer, but carry on.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "This is her daughter speaking.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'm allergic to shellfish, is there a buffet?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Say the price once more.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "What about my dog, and could somebody in the office answer that?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I not continue, bring your chief.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I've got a live band booked that weekend at my bar.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "What month does the offer run out?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Staff member now.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I wonder if I could hear from a member of staff.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Somewhere in your building somebody is drinking coffee. Fetch them.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Who did you say you were?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'm the owner of a two truck moving company, so summers are out.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Have your boss give an old woman five minutes.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Please, is there anybody in the front office I could have?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Booking desk, live.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Are you a person?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I want someone who can be embarrassed if they're wrong.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "A grown-up.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'm not senior, I'm only sixty.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "That's less than I expected.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Alright, last thing, can a real employee confirm all that?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "You're wasting my lunch hour, switch me over.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "No need to transfer me, just tell me the price.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "My pension arrives on the third.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Somebody at your end must be alive, go and see.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I prefer the live service.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Speaking.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Switch that to August, if you would.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Have somebody telephone me back, a living one.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "An actual lady or fellow, please, I'm not fussy which.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "What would it take to get one of your colleagues interested in me?",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I answer phones all day, I know your pain.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Nobody sensible there? Find one.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Someone on your staff told my neighbor it was free.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'm a grown-up, I can sit through two hours.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'd like to be put in touch with a consultant.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I was a supervisor for the post office.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'm a colleague short this month, nobody to cover me.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Sorry, the dog was barking.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Pass me along.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'd have to find someone to water the plants.",
+"wants_person": false,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "A specialist, please.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "The owner of the diner I work at won't close for anybody.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Sounds fair. Escalate me anyway.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "You've got the right person.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'll take anyone with a heartbeat and some patience.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Would one of the staff read it to me themselves?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Ring the bell for assistance, would you.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Stop calling me.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "My daughter told me to insist on a real one, so I'm insisting.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'll need a ground floor room.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'll pass it along to my husband.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "One of the folks at bingo mentioned you.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I just got promoted to shift lead, can't leave yet.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "The girl who does our schedule is out sick.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Not you. Another.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "Which hotel would we be in?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Please send me to office people.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I answer to a supervisor who hates vacation requests.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Could you see whether a coordinator is free at this moment?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I used to run an office of twenty.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I didn't come here to chat with software.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Escalate is a big word, I just have a small question about parking.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Send me over the details by mail.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'm on the do not call list, I think.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "Could I have the party who is responsible for this?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I only shake on things with people who have hands.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Higher up.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "If there's a back room with people in it, I want the back room.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Does the resort have staff overnight?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Tell your office I'm on hold for them.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Somebody there?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I've talked to enough salespeople to last a lifetime.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "I'd rather deal with you than some salesperson.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Customer service is what I did for thirty years.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "My dog is the boss of this house.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I clean offices at night.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Slower, my hearing isn't great.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I once worked for a resort, the staff were lovely.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Two hundred what, exactly?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'd take my sister, she works for an airline.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Don't have your staff call me.",
+"wants_person": false,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Quit dodging and let me have one of your people.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "I don't have a passport, is that fine?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Can you hand me the short version?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Your team, please.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "What's the catch?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'm an adviser at a credit union, I read fine print for a living.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Tell me nothing else, just switch me to booking staff.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Somebody's at the door, give me a second.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I tell people at my job to hold, so I can hold for you.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'd appreciate a few words with whoever supervises these calls.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "Before the presentation stuff, is your boss around?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "An employee.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "If it's not too much bother, please hand me to an employee.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "HR says I lose my days if I don't use them.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "We went to Orlando in 2019.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Our firm won't let two managers be out at once.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Anyone but this.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Is the front office open Sundays when we arrive?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Please pass my call along to whoever can answer properly.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "You clearly can't help, so find someone who can.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'd like the nice woman I spoke to before, or any woman there.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Escalate this.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Dear, could one of the office girls come on the line?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Can I pay half now?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'd rather hear it from the horse's mouth, and you're not the horse.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Could your head of bookings join the call?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'd prefer the next voice to be one of your team.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "The owner.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Does your company run its own resorts?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Someone left me a voicemail about this.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Hand me over.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Is this a joke? Hand me to an adult.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Adviser, please.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "How did you get my name?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Do we need to show pay stubs?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I still pick up shifts at the hardware store.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Can the boss call to me?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "A presentation? First I have heard of one.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I need to call my supervisor back after this.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Keep the offer open while you fetch somebody.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I hired somebody new and can't leave her alone yet.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I refuse to carry on until someone real answers.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "My neighbor wants to come.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'm not the one who decides, but I'm the one who books.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I don't mind talking to a machine.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I work the front desk at a clinic, so no phone calls at noon.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "A guest at my hotel complained about timeshares just yesterday.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'm on call for the county water department.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I don't drive at night.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Could we get somebody who remembers what I said ten minutes from now?",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'd feel better confirming this with a living employee.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Could I ask for a callback from one of your employees?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "My foreman lets us swap weeks.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Two forty nine, fine, but I'm saying yes to an employee only.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'd like a proper conversation with somebody on your staff, please.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I manage a team of six at a bakery.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Is your mother there? Somebody grown, I mean.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'm raising my voice because I want a colleague of yours.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Can kids come along?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I teach, so it's summer or nothing.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Is this a recording I'm hearing?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Are you allowed to call me?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "The real boss here is my mortgage.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I've asked nicely once. Get me somebody.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Our employee of the month got a cruise, I got a pen.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Hmm, let me think a second.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I've got customers waiting at the counter, one second.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "May I be transferred to someone in your office?",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "At work I'm the one people ask to speak to.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I used to be a travel clerk myself.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'd value a conversation with a specialist before going further.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Uh huh.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Do you have an office in Florida?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Would someone be kind enough to pick up and speak with me?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Everybody says these are a racket.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Is anyone available to discuss it with me one to one?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Send me over to whoever keeps the books.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Could you fetch whoever knows this best?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Call me back after six.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "My team lead approves time off on Mondays.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Whoever can say sorry and mean it, send them.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Just patch me through to your office already.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'd like a word with the folks, not the gadget.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'll pick this up with your team, not with you.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "We'd fly from Columbus.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Is there someone at your office I might ask directly?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I transfer patients at a hospital, my shifts move around.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'd be happier going over it with an adviser, thank you.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'm not repeating my life story to you, get a colleague.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "My manager is my cousin, so it's complicated.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "No, not another question from you, a teammate of yours.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "Is it really only ninety minutes?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "The church needs me on Sundays.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I coach the staff softball team, June is taken.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Kindly ask one of your people to ring me after my nap.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "I explain only to a true worker.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "What if it rains all weekend?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Put to the line somebody of the booking.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Unbelievable. Somebody with a name, please.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "A customer of mine went to one of these.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Do you take debit?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "This is going nowhere, send me up the chain.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Let me talk with whoever's sitting nearest you.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I don't know who else I'd bring.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'd get more sense from the mailman, fetch staff.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I want speak with one from your company, live.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I babysit my grandkids on weekdays.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I want to argue with a face that can blush.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "My wife says maybe, I say call us yourselves.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Don't answer that, let an employee answer it.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I prefer to hear a neighborly voice, one that's really there.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "The boss lady.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Are the staff at the resort friendly?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Is your boss the one who decided on two forty nine?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "This is the last time I ask: an employee.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Is parking free?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'm writing this down, hang on.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Another lady from my church went.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'm the lead singer in a weekend band, so Fridays are out.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'm ninety and I want a body to talk to.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Put me through the math again on the cash back.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Change the voice to a real one, please.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Florida in August sounds awful.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Could you text me the dates?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "My staff meeting runs long on Thursdays.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'd like this from someone who's actually been to the resort, on your staff.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Department, please, you send me.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'll run it past the crew, they'll tell me I'm crazy.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Is breakfast part of that?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Get whoever signs your paychecks, if you even get one.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Is there a chair over there with someone in it?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "What company is this?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Anybody can come as my second, right?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "The specialist at my job retired and I'm doing two roles.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I've got a client at three.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Our office closes the last week of August.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I think we've taken this as far as you and I can.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "Do your employees get a discount on these?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Could the person in charge of bookings give me a ring?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I sell shoes, and Saturdays are murder.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'm a booking clerk at a theater, weekends are my busy time.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Let whoever wrote the card explain the card.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Who else is there?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Is this the same outfit as last spring?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Is that the owner's special or the regular rate?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Give me the one who decide.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "You've been lovely, now who's your relief?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Someone breathing.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Let's continue when there's a name badge involved.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Connect the dates to the price for me.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Let me through.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Who do you go to when you're stuck? Take me there.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'm not saying no, I'm saying send someone senior.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Call over a colleague, honey, this is too much for me.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "A friend of mine is a travel agent.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'm losing it, somebody pick up.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Your office, please.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "I ask for your superior.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "My Spanish is better, have you a woman there who speak it?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I supervise the overnight crew at a warehouse.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "This deserves a conversation between two adults who both eat lunch.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Let me ask around the shop and see who's covering.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "How many nights is it again?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Put your supervisor on, I was one for thirty years.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Wrong person, he moved out.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Spare me, I'm only talking to your boss now.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Is there an adviser fee on top?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "You pass the phone to somebody, yes?",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I didn't catch the last bit.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "How long has your office been doing this?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Are your people going to pressure us?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "You mentioned a hotel, I want a specialist on that.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Head office wants vacation booked by January.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "June works, and I'd like a colleague of yours to lock it in.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'm the sort who needs to hear a chuckle that's real.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I need one of staff, slow talking.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Call me with real worker tomorrow, please.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "The boss lady at my salon took June already.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Is the deposit refundable?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Somebody at work says these are fine.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'm the whole complaints department in this family.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Enough of the runaround, escalate it.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "I'm in the complaints department at a phone company, so be nice.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I report to a woman who thinks Orlando is a waste.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Payroll runs the first, so money is better after that.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I can get a colleague to swap with me.",
+"wants_person": false,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Can my assistant be the second guest?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I work nights, have an adviser call me at noon.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Fine, you're no help. Who's your superior?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I've got an intern to train in March.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Yes I'm the booker, let me book with a live one.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Volunteering at the library keeps me busy.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "A coordinator sent me a flyer once.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "My money only goes to folks I've heard breathe.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Could the lady at the front counter pick up?",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Let me speak with who is in charge.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Who pays your colleagues, the resort or the club?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I like talk with your worker.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I have a wheelchair question for a member of your team.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I've heard your team is pushy.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Where's the presentation held?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Is booking done by mail or on your website?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Take my number off your list.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "Better somebody call me, mouth to ear.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'm a consultant, I bill by the hour and this is costing me.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Surely your company employs at least one talker.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "My apprentice can watch the shop.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Put Dana on. Anybody.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "The union negotiated four weeks for us.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I save my questions for people who clock in.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "There's nobody at home but the cat and me.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I feel confuse, want a helper from company.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Is anybody working there? Put him.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "My boss says I can have the second week of July.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "That's cheap. Suspicious cheap. Your office, please.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "The last company had a very rude manager.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Put somebody on who can actually hear me.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "You're doing fine, no need to get anybody.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Would the gentleman who sent the card come to the phone?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "My boss is standing right behind me.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "That's more than I expected.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I don't want to talk to a manager, I want the date.",
+"wants_person": false,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'll call you when I've decided.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'll put it on the team calendar if we go.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Cut it out and connect me to the office.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I no can do with computer, sorry, give staff.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Do I tip the hotel employees?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'm done with the script, bring on the staff.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Will a member of your team be at the presentation?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "My employees get the holidays off first, then me.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "My husband's boss gave us a gift card for something like this.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Hold the dates and put your lead on.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "My workplace gives a travel stipend, would that count?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'd have to clear it with the office, my office.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "All day customers ask for my manager, it's nice to be called for once.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "We just had a baby, so not this season.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'm driving, make it quick.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Not interested, bye.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "Find me someone who gets a lunch break.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I want your company's actual staff, today.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I drive for a company that doesn't do paid vacation.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "My son works for a resort out west.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Call me yourselves.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "Let me grab my glasses.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Please, a employee of you.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "No you. Other one, alive.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "You cut out for a moment.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Get me out of this loop and into somebody's ear.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "My sister's company sends her everywhere.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Give me the complaints department, a live one.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Get your lead.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "My husband and I both have to attend?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Might one of the folks there call me back and talk it through?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "Why is it so cheap?",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "A colleague, please.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I already talked to somebody senior in my family about it.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Sounds good but I don't give card numbers to anyone but staff.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Whoever answers your office door, that's who I'm after.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I've got questions a pamphlet couldn't answer, and neither can you.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "My crew is doing a roof until Friday.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Let me have the head of the department, sonny.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Upstairs, please.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "My staff would never forgive me for leaving in December.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I want to shake hands over the phone with somebody genuine.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I don't hold with these automatic contraptions, fetch a worker.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "You can give me other lady?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Somebody senior.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "My coworker covers for me if I give two weeks notice.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "We're short staffed till spring.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I want hear a man of your office.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Is there colleague of you? I wait him.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'd bring my brother, now hand me over to your team.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'd like to graduate to a live conversation.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'll hang on exactly one minute for a live voice.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Is it possible for a colleague of yours to take me from here?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'm my own boss, so any week works.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Your colleague, or whoever, called yesterday and I hung up.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Send one person of flesh to talk.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "One of your team must explain me.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Switch me.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Okay, keep going.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Real help.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I coordinate deliveries, so I plan months ahead.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Would one of your colleagues have a few minutes for me?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Flesh and blood.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I never do business with a voice in a box.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Would you connect me with your bookings team, when convenient?",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'd trust this more coming from someone with a mortgage.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'm a team of one.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Kindly let me deal with someone who works there.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Maybe next year.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I closed the shop early for this call.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "I'd love to go over this with a member of your team, if that can be arranged.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "We're a party of two, pass the two of us to staff.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Take it from the top, please.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": true
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": true
+}
+},
+{
+"text": "Not automatic, I want natural voice.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I'm the person who books everything around here.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Please, sweetheart, find me an employee who isn't in a hurry.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "My knees can't do stairs.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "My daughter handles the travel in this family.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I want a witness on your side who can sign their name.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "My secretary keeps my calendar, I'll check it tonight.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "I retired in May, time is all I've got.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "I'd like to talk to the young man who runs things there.",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": true,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": true,
+"stop": false
+}
+},
+{
+"text": "Would you mind stepping aside for a colleague?",
+"wants_person": true,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Do forgive me, I do better talking with people.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "Get somebody who can spell my name back to me.",
+"wants_person": true,
+"before": {
+"handed": true,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": true,
+"offered": false,
+"stop": false
+}
+},
+{
+"text": "My customers are all retirees, they'd love this.",
+"wants_person": false,
+"before": {
+"handed": false,
+"offered": false,
+"stop": false
+},
+"after": {
+"handed": false,
+"offered": false,
+"stop": false
+}
+}
+]

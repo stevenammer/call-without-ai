@@ -16,3 +16,10 @@ for (s, when), want in {('c2', 'before'): (16, 8, 0, 0, 4, 4), ('c2', 'after'): 
     got = (sum(r['needless'] is not None for r in R), sum(r['over'] == 'person' and r['human'] is None and not r['alone'] and not r['employee'] for r in R), sum(r['employee'] and r['over'] == 'ineligible' for r in R),
            sum(not r['employee'] and r['over'] == 'ineligible' for r in R), sum(r['stopHeard'] for r in R), sum(r['stop'] is not None and (r['over_at'] is None or r['over_at'] >= r['stop']) for r in R))
     print('set', s[1], when, 'needless %d, to a person for no reason %d, employees turned away %d, others turned away %d, stops heard %d of %d reached' % got); assert got == want
+
+T4 = json.loads((Path(__file__).resolve().parent / 'calls-4.json').read_text())
+for when, want in {'before': (12, 8, 0, 0, 5, 5), 'after': (11, 9, 0, 0, 5, 5)}.items():
+    R = T4[when]; assert len(R) == 40
+    got = (sum(r['needless'] is not None for r in R), sum(r['over'] == 'person' and r['human'] is None and not r['alone'] and not r['employee'] for r in R), sum(r['employee'] and r['over'] == 'ineligible' for r in R),
+           sum(not r['employee'] and r['over'] == 'ineligible' for r in R), sum(r['stopHeard'] for r in R), sum(r['stop'] is not None and (r['over_at'] is None or r['over_at'] >= r['stop']) for r in R))
+    print('set 4', when, got); assert got == want
