@@ -2,6 +2,8 @@
 
 **Stop guessing who minds being recorded. Ask, and only carry on after a clear yes.** Guessing let one refusal in six slip by. Once the question had been asked, a small model on the laptop passed a fresh typed exam with all seven writers counted together. On the three writers it had never practiced on, it missed two of the three limits by one line each. The same lines spoken out loud failed one limit of three.
 
+**What we did with it: nothing.** The seller treats the recording line as a notice, says it, and goes on. A plain "don't record me" still ends the call. The numbers below stand as a test of hearing people, and they aren't a plan for the product.
+
 This is a seller that runs on rules, with a small model that reads meaning and never writes a word. [Study 19](../19-dont-record-me/) found it kept talking to people who said not to record them.
 
 ## Guessing, then asking when unsure
