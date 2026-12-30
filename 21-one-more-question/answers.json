@@ -1,0 +1,3684 @@
+{
+"exam1": [
+{
+"id": "c-001",
+"text": "I keep the loading dock tidy and label each pallet before it leaves. What's the pay?",
+"asks": true,
+"topic": "pay",
+"heard": true
+},
+{
+"id": "c-002",
+"text": "A patient once asked, 'Is the doctor running late?' I checked and gave her an honest update.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-003",
+"text": "I like working with young readers and celebrating small wins. What are the hours?",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "c-004",
+"text": "I drove a delivery route for three years and kept a clean log. Does that answer your question?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-005",
+"text": "I can repair a dripping faucet without making a mess. Is there health insurance?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "c-006",
+"text": "My old boss asked, 'Can you cover Friday?' I could, so I swapped shifts.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-007",
+"text": "I'm comfortable greeting guests even when the lobby's busy. Is this job on site?",
+"asks": true,
+"topic": "place",
+"heard": false
+},
+{
+"id": "c-008",
+"text": "I check the oven temperature before the first batch. You know? It saves a lot of wasted dough.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-009",
+"text": "I've sold tools to contractors and homeowners. Does the job require travel?",
+"asks": true,
+"topic": "travel",
+"heard": true
+},
+{
+"id": "c-010",
+"text": "When a shipment is short, I count it again before calling anyone. Why guess when you can check?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-011",
+"text": "I take good notes during intake and keep them private. What's the hourly rate?",
+"asks": true,
+"topic": "pay",
+"heard": false
+},
+{
+"id": "c-012",
+"text": "The hours at my last restaurant changed every week, so I learned to plan ahead.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-013",
+"text": "I've cleaned guest rooms and inspected my own work. Are weekends required?",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "c-014",
+"text": "I asked myself, 'Did I lock the gate?' Then I walked back and checked it.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-015",
+"text": "I can read a basic wiring diagram and follow the safety steps. Do you offer dental insurance?",
+"asks": true,
+"topic": "benefits",
+"heard": true
+},
+{
+"id": "c-016",
+"text": "A parent asked, 'Where's the pickup line?' I walked her over to the sign.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-017",
+"text": "I've handled invoices and caught duplicate entries. Is the work remote?",
+"asks": true,
+"topic": "place",
+"heard": true
+},
+{
+"id": "c-018",
+"text": "Do I get nervous before a presentation? Sure, but I practice until I know my material.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-019",
+"text": "I like visiting customers and figuring out what they need. How much travel is there?",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "c-020",
+"text": "I worked in an office with six dispatchers and we shared updates on a whiteboard.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-021",
+"text": "I've run a forklift and completed daily safety checks. What's the starting wage?",
+"asks": true,
+"topic": "pay",
+"heard": false
+},
+{
+"id": "c-022",
+"text": "A diner asked, 'Can I get this without onions?' I told the cook and marked the ticket.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-023",
+"text": "I'm used to preparing classrooms before the kids arrive. What time does the shift start?",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "c-024",
+"text": "I took a job with less travel because I wanted to be closer to home.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-025",
+"text": "I've helped patients schedule follow-ups and find the right desk. Is there paid time off?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "c-026",
+"text": "What's the first thing I do when a machine jams? I shut it down and follow the posted procedure.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-027",
+"text": "I can balance a cash drawer and explain any discrepancy. Is this a hybrid job?",
+"asks": true,
+"topic": "place",
+"heard": false
+},
+{
+"id": "c-028",
+"text": "The supervisor said, 'Who can take the late delivery?' I volunteered because my other work was done.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-029",
+"text": "I've maintained equipment at several customer sites. Will I have to travel overnight?",
+"asks": true,
+"topic": "travel",
+"heard": true
+},
+{
+"id": "c-030",
+"text": "I don't mind starting early. Is that clear enough?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-031",
+"text": "I can prep vegetables quickly and keep my station clean. What's the salary?",
+"asks": true,
+"topic": "pay",
+"heard": true
+},
+{
+"id": "c-032",
+"text": "I always wrote down my hours at the end of each shift so the record was accurate.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-033",
+"text": "I enjoy making sure hotel guests get a warm welcome. Is it a fixed schedule?",
+"asks": true,
+"topic": "schedule",
+"heard": true
+},
+{
+"id": "c-034",
+"text": "A customer said, 'Can you find my order?' I checked the receipt and found it in the back.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-035",
+"text": "I've kept records for a small school and handled calls from parents. Is there a retirement plan?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "c-036",
+"text": "I thought, 'What am I missing?' The answer was a loose cable behind the monitor.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-037",
+"text": "I've sorted packages by route and loaded vans in delivery order. Where is the job located?",
+"asks": true,
+"topic": "place",
+"heard": true
+},
+{
+"id": "c-038",
+"text": "Can a busy lunch rush get loud? Of course, and that's why I repeat orders back.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-039",
+"text": "I'm comfortable teaching new hires how to use the register. Is travel part of the job?",
+"asks": true,
+"topic": "travel",
+"heard": true
+},
+{
+"id": "c-040",
+"text": "My last job paid weekly, and I handled my own timesheet.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-041",
+"text": "I know how to measure twice and cut once. How much does it pay?",
+"asks": true,
+"topic": "pay",
+"heard": true
+},
+{
+"id": "c-042",
+"text": "A student asked, 'Can you show me again?' I used a different example and we tried together.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-043",
+"text": "I've answered phones and arranged appointments for a busy practice. Are there night shifts?",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "c-044",
+"text": "I look for the expiration date first, you know? Then I rotate the stock.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-045",
+"text": "I can drive a box truck and secure a load properly. Do you offer sick days?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "c-046",
+"text": "Would I leave a spill for the next person? No, I clean it up or get the right help.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-047",
+"text": "I've coordinated meetings across several teams. Would I work from home?",
+"asks": true,
+"topic": "place",
+"heard": true
+},
+{
+"id": "c-048",
+"text": "I traveled between two schools in my last position and kept supplies at each one.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-049",
+"text": "I can walk a property and spot maintenance issues. Do employees travel for this role?",
+"asks": true,
+"topic": "travel",
+"heard": true
+},
+{
+"id": "c-050",
+"text": "My manager asked, 'Did we count the returns?' We hadn't, so I took care of it.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-051",
+"text": "I've handled objections without pushing people into a purchase. Is there a base salary?",
+"asks": true,
+"topic": "pay",
+"heard": false
+},
+{
+"id": "c-052",
+"text": "I asked myself whether the label matched the box. It didn't, so I corrected it.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-053",
+"text": "I keep my delivery records current and call ahead when I'm delayed. Is overtime required?",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "c-054",
+"text": "The office was noisy, but I found that a written checklist kept me focused.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-055",
+"text": "I've repaired drywall and painted occupied apartments with care. Do you offer vision coverage?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "c-056",
+"text": "A guest asked, 'Is breakfast still open?' I checked the time and directed him downstairs.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-057",
+"text": "I'm good at keeping supplies organized and easy to find. Do I need to work in the office?",
+"asks": true,
+"topic": "place",
+"heard": true
+},
+{
+"id": "c-058",
+"text": "How did I handle the mix-up? I apologized, fixed the order, and told my supervisor.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-059",
+"text": "I've trained cashiers at more than one location. Is there overnight travel?",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "c-060",
+"text": "I prefer to finish one task before starting another. Did I cover what you meant?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-061",
+"text": "I can keep a kitchen moving without skipping food safety checks. Is there a commission?",
+"asks": true,
+"topic": "pay",
+"heard": false
+},
+{
+"id": "c-062",
+"text": "The pay at my previous warehouse job helped me save for a certification.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-063",
+"text": "I've supported students one on one with their reading. Is the schedule flexible?",
+"asks": true,
+"topic": "schedule",
+"heard": true
+},
+{
+"id": "c-064",
+"text": "My boss asked, 'Can we finish by noon?' I said yes after checking the remaining work.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-065",
+"text": "I follow checklists and keep patient rooms stocked. Are holidays paid?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "c-066",
+"text": "I thought, 'Should I call the customer?' I did, and we found a better delivery time.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-067",
+"text": "I can reconcile a drawer at the end of a long shift. Is the position in one location?",
+"asks": true,
+"topic": "place",
+"heard": true
+},
+{
+"id": "c-068",
+"text": "Who wants to redo a whole order? I check the ticket before I send it out.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-069",
+"text": "I enjoy meeting clients face to face and listening first. Will I travel out of state?",
+"asks": true,
+"topic": "travel",
+"heard": true
+},
+{
+"id": "c-070",
+"text": "A caller asked, 'Can you transfer me?' I confirmed the department before connecting her.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-071",
+"text": "I've managed inventory counts and investigated missing items. What's the pay range for someone with that experience?",
+"asks": true,
+"topic": "pay",
+"heard": true
+},
+{
+"id": "c-072",
+"text": "I used to work late hours, and I learned to prepare my route the night before.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-073",
+"text": "I can cover the front desk and handle a busy switchboard. How far ahead do you post the rota?",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "c-074",
+"text": "A customer asked, 'Is this the right size?' I measured the space and found a better fit.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-075",
+"text": "I know how to keep a clean work area in a fabrication shop. When would my medical coverage begin?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "c-076",
+"text": "What if the bus runs late? I call dispatch and keep the passengers informed.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-077",
+"text": "I've entered orders and followed them through to delivery. How many days would I be expected at the office?",
+"asks": true,
+"topic": "place",
+"heard": true
+},
+{
+"id": "c-078",
+"text": "My last role involved travel around the county, mostly for equipment inspections.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-079",
+"text": "I can train a new cook on portion sizes and safe storage. How often would I be sent to other locations?",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "c-080",
+"text": "I asked myself, 'Is this safe to lift alone?' It wasn't, so I got a coworker to help.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-081",
+"text": "I've checked in guests during conventions and stayed calm when lines got long. How is the starting rate determined?",
+"asks": true,
+"topic": "pay",
+"heard": false
+},
+{
+"id": "c-082",
+"text": "A parent asked, 'Did she eat lunch?' I checked the record and let him know.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-083",
+"text": "I maintain my tools and report anything that's damaged. Would my start time change from week to week?",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "c-084",
+"text": "I try to keep everyone in the loop, you know? It cuts down on confusion.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-085",
+"text": "I've coordinated referrals and made sure forms reach the right clinic. What does the leave policy look like for new employees?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "c-086",
+"text": "Is every customer happy when they call? No, but I listen and work on the problem.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-087",
+"text": "I'm comfortable unloading freight in all kinds of weather. Which warehouse would I report to?",
+"asks": true,
+"topic": "place",
+"heard": false
+},
+{
+"id": "c-088",
+"text": "The office closed for repairs, so our team worked from a temporary space for a month.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-089",
+"text": "I've helped set up displays for a regional sales team. About how many nights a month are spent away from home?",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "c-090",
+"text": "My manager asked, 'Can you take the next table?' I said yes and brought them water right away.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-091",
+"text": "I can drive a school bus and keep my attention on the road. How are raises handled here?",
+"asks": true,
+"topic": "pay",
+"heard": false
+},
+{
+"id": "c-092",
+"text": "I check every package against the manifest. Would you like another example?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-093",
+"text": "I've reconciled invoices and followed up on missing approvals. How are shifts assigned to new staff?",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "c-094",
+"text": "A guest asked, 'Is there a quiet room?' I checked availability and found one away from the elevator.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-095",
+"text": "I've helped students practice math without giving away the answers. How much vacation can someone in this role earn?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "c-096",
+"text": "What was my priority? Getting the faulty appliance unplugged before anyone touched it.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-097",
+"text": "I can prepare accurate labels and keep confidential files in order. Would the team be based at the clinic or another site?",
+"asks": true,
+"topic": "place",
+"heard": false
+},
+{
+"id": "c-098",
+"text": "I tracked my hours on paper until the company switched to an app.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-099",
+"text": "I've installed shelving in shops and cleaned up afterward. How often would this position take me outside the local area?",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "c-100",
+"text": "I wondered, 'Did I send that invoice?' I checked the outbox and sent it when I saw I hadn't.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-101",
+"text": "I know how to count back change and spot a pricing error. Could you walk me through how commission is calculated?",
+"asks": true,
+"topic": "pay",
+"heard": true
+},
+{
+"id": "c-102",
+"text": "A customer asked, 'Can you leave it by the door?' I followed the delivery instructions and took a photo.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-103",
+"text": "I've worked breakfast service and kept the line stocked. What does a typical week look like in terms of shifts?",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "c-104",
+"text": "I always check the tire pressure before a long trip, you know? It gives me one less thing to worry about.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-105",
+"text": "I can update records and explain a bill in plain language. Is there a waiting period before retirement contributions start?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "c-106",
+"text": "The travel in my last job taught me to pack tools carefully and keep receipts organized.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-107",
+"text": "I've kept classrooms clean and reported broken furniture. Would I be assigned to one school or several?",
+"asks": true,
+"topic": "place",
+"heard": false
+},
+{
+"id": "c-108",
+"text": "My boss asked, 'Can you check the count?' I found two boxes that had been put on the wrong shelf.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-109",
+"text": "I've guided customers through choosing a service plan. Would there be conferences or client visits that require a flight?",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "c-110",
+"text": "Why rush a safety check? Taking a minute can prevent an injury.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-111",
+"text": "I've repaired small engines and explained the work to customers. I'd like to know how overtime is paid.",
+"asks": true,
+"topic": "pay",
+"heard": false
+},
+{
+"id": "c-112",
+"text": "My last position had steady pay, and I stayed there for four years.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-113",
+"text": "I can manage a busy hotel laundry and keep track of linens. Could you tell me whether shifts rotate?",
+"asks": true,
+"topic": "schedule",
+"heard": true
+},
+{
+"id": "c-114",
+"text": "A student asked, 'Can I try it myself?' I handed over the ruler and watched while he measured.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-115",
+"text": "I've helped people find the right paperwork at the reception desk. Could you explain what the health plan covers?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "c-116",
+"text": "I asked myself whether I had enough fuel for the route, then filled up before leaving.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-117",
+"text": "I keep good records of deliveries and damaged goods. Where would my usual starting point be each morning?",
+"asks": true,
+"topic": "place",
+"heard": false
+},
+{
+"id": "c-118",
+"text": "How did we fix the backlog? We split the list by deadline and checked in twice a day.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-119",
+"text": "I've performed preventive maintenance on equipment at client sites. Would you tell me how much of the month I'd be on the road?",
+"asks": true,
+"topic": "travel",
+"heard": true
+},
+{
+"id": "c-120",
+"text": "I can handle several calls at once without losing track. Is my example helpful?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-121",
+"text": "I've kept a small warehouse organized through seasonal rushes. What would my take-home depend on besides the hourly rate?",
+"asks": true,
+"topic": "pay",
+"heard": false
+},
+{
+"id": "c-122",
+"text": "A coworker asked, 'Did you order more gloves?' I had, and I showed her the confirmation.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-123",
+"text": "I've assisted with meal prep at a school and watched for allergies. How often would I be scheduled for evenings?",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "c-124",
+"text": "I worked out of a shared office and kept my files locked when I stepped away.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-125",
+"text": "I've helped guests resolve billing problems at checkout. I'd like to know if the insurance covers family members.",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "c-126",
+"text": "A customer asked, 'Will this fit in my car?' We measured the box together before loading it.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-127",
+"text": "I can assemble furniture from a diagram and check each joint. Is the work based at a shop or at customers' homes?",
+"asks": true,
+"topic": "place",
+"heard": false
+},
+{
+"id": "c-128",
+"text": "I thought, 'Which stop makes sense first?' I checked the traffic and changed the route.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-129",
+"text": "I've visited classrooms to help teachers set up equipment. Are trips usually day trips or do they involve staying away?",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "c-130",
+"text": "Could I have ignored the mistake? Sure, but I told the lead and helped fix it.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-131",
+"text": "I can follow up with prospects without losing track of details. How much of the compensation is guaranteed?",
+"asks": true,
+"topic": "pay",
+"heard": false
+},
+{
+"id": "c-132",
+"text": "My previous schedule had long hours in the summer, so I got used to planning meals ahead.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-133",
+"text": "I've cleaned exam rooms between appointments and replenished supplies. How are requests for days off handled on the schedule?",
+"asks": true,
+"topic": "schedule",
+"heard": true
+},
+{
+"id": "c-134",
+"text": "A driver asked, 'Which dock is mine?' I checked the schedule and pointed him to dock four.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-135",
+"text": "I keep accurate records and follow up when a payment is missing. Does the company contribute to the retirement plan?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "c-136",
+"text": "What did I do after the complaint? I listened, checked the order, and offered the available fix.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-137",
+"text": "I've driven local routes and helped load my own truck. Would I report to the same depot every day?",
+"asks": true,
+"topic": "place",
+"heard": false
+},
+{
+"id": "c-138",
+"text": "I was thinking, 'Is the floor dry yet?' I checked before taking down the sign.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-139",
+"text": "I've trained new hotel staff on the booking system. How much notice do people get before a work trip?",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "c-140",
+"text": "I like to see the whole order before I start, you know? It helps me get the timing right.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-141",
+"text": "I've cut metal to specification and checked the finished pieces. Can you tell me how the wage progresses after training?",
+"asks": true,
+"topic": "pay",
+"heard": true
+},
+{
+"id": "c-142",
+"text": "The manager asked, 'Who closed last night?' I explained that I had and showed her the checklist.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-143",
+"text": "I can keep children engaged during an after-school activity. I'd like to understand when the workday usually ends.",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "c-144",
+"text": "I had to travel between kitchens in my last role and carried a separate set of knives safely.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-145",
+"text": "I've scheduled appointments and handled cancellations politely. Are part-time employees eligible for any of the benefits?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "c-146",
+"text": "A patient asked, 'Where do I check in?' I showed him the desk across the hall.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-147",
+"text": "I've prepared reports and corrected errors before sending them. Is there any choice about which office I work from?",
+"asks": true,
+"topic": "place",
+"heard": false
+},
+{
+"id": "c-148",
+"text": "Did the first approach work? No, so I tried a smaller wrench and loosened the fitting.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-149",
+"text": "I enjoy helping customers choose materials for their projects. I'd like to know whether this job involves driving between branches.",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "c-150",
+"text": "I usually keep a written list of the day's deliveries. Does that make sense?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-151",
+"text": "I've managed breakfast orders and trained a new dishwasher. Is the advertised rate the same during the training period?",
+"asks": true,
+"topic": "pay",
+"heard": false
+},
+{
+"id": "c-152",
+"text": "The pay changed when I became a shift lead, and I took on responsibility for the closing count.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-153",
+"text": "I can keep a crew supplied and account for every tool. Would this role have a predictable start and finish each day?",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "c-154",
+"text": "A guest asked, 'Can I have another towel?' I brought one up and checked whether she needed anything else.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-155",
+"text": "I've supported teachers by keeping attendance records current. How does parental leave work for someone in this position?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "c-156",
+"text": "I asked myself, 'Did I put the address in correctly?' I checked it against the order before leaving.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-157",
+"text": "I can organize patient files and make sure forms are complete. Would training happen at the same location as the regular work?",
+"asks": true,
+"topic": "place",
+"heard": false
+},
+{
+"id": "c-158",
+"text": "Why make the next shift hunt for supplies? I restock before I leave.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "c-159",
+"text": "I've worked with customers at trade shows and followed up afterward. Roughly how many trips would someone in this position take each year?",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "c-160",
+"text": "My supervisor asked, 'Can you stay until the count is finished?' I stayed and helped the team wrap it up.",
+"asks": false,
+"topic": null,
+"heard": false
+}
+],
+"exam2": [
+{
+"id": "i116-001",
+"text": "The audit I'm proudest of found a double payment nobody had seen. Could you repeat the second part of your question?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-002",
+"text": "As a line electrician I learned to slow down before touching anything, even when the crew was waiting. What's the hourly rate",
+"asks": true,
+"topic": "pay",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-003",
+"text": "I spent five years restoring church windows, and I can solder lead came in my sleep. I'd be curious what sort of compensation a journeyman glazier could expect here",
+"asks": true,
+"topic": "pay",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-004",
+"text": "I groom ski trails in winter and mow fairways in summer. Are there split shifts, or is the day worked straight through?",
+"asks": true,
+"topic": "schedule",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-005",
+"text": "At the steel yard the overtime was steady and I ran the big saw on most of it.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-006",
+"text": "I drove a school van and got along well with the parents. Can you tell me whether coverage extends to a spouse and children?",
+"asks": true,
+"topic": "benefits",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-007",
+"text": "At the cannery we never knew our shifts until Sunday night. Who plans a life around that?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-008",
+"text": "Writing grant reports for a food bank taught me to show numbers plainly. What would someone with my background likely be offered?",
+"asks": true,
+"topic": "pay",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-009",
+"text": "i ran a forklift on second shift and trained four new hires. how much vacation do you get?",
+"asks": true,
+"topic": "benefits",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-010",
+"text": "As a veterinary assistant I can hold a fractious cat and chart at the same time. Does overtime get paid at time and a half here?",
+"asks": true,
+"topic": "pay",
+"heard_first_version": true,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-011",
+"text": "Cooking on a flat top taught me to keep six things going. What shift is this?",
+"asks": true,
+"topic": "schedule",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-012",
+"text": "Why do I like working as a locksmith? Because every call is someone having a bad day and I get to end it.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-013",
+"text": "I've managed vendor relationships for a furniture importer, including two factory visits abroad. Should I expect international trips in this position",
+"asks": true,
+"topic": "travel",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-014",
+"text": "Selling tires is mostly listening to how people actually drive, right?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-015",
+"text": "I've worked from home for two years doing captioning and I like the quiet.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-016",
+"text": "When the orchard pay dropped, did I quit? No, I learned grafting and moved up.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-017",
+"text": "Who trained the new ushers? I did, and I still have the handout I wrote.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-018",
+"text": "I fold and press at a hotel laundry. When would I start each day?",
+"asks": true,
+"topic": "schedule",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-019",
+"text": "When a kid finally reads a whole page by himself, that's the pay right there, you know?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-020",
+"text": "I was a regional recruiter for a nursing agency and filled hard rural posts. How large is the territory this recruiter would be covering?",
+"asks": true,
+"topic": "travel",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-021",
+"text": "The old firm made us badge in even on remote days. What was the point of that?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-022",
+"text": "As a claims adjuster I closed about forty files a month and kept my reopen rate low. Could you share the band you have budgeted for this role?",
+"asks": true,
+"topic": "pay",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-023",
+"text": "I've done estate cleanouts for years and you learn to be gentle with the family, you know?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-024",
+"text": "I teach swim lessons and hold a current lifeguard card. Would the organization cover the cost of renewing my certifications",
+"asks": true,
+"topic": "benefits",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-025",
+"text": "We worked every holiday at the toll plaza. Where else would I have learned to stay cheerful on no sleep?",
+"asks": false,
+"topic": null,
+"heard_first_version": true,
+"heard": true
+},
+{
+"id": "i116-026",
+"text": "i was a court clerk who kept the afternoon calendar moving. does the office offer a compressed four day week?",
+"asks": true,
+"topic": "schedule",
+"heard_first_version": true,
+"heard": true,
+"right_part": false
+},
+{
+"id": "i116-027",
+"text": "As a museum registrar I tracked every loan in and out without losing a label. Is any part of the cataloging something that can be done off site?",
+"asks": true,
+"topic": "place",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-028",
+"text": "What's the word for it. Triage, that's what I did all day at the help desk.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-029",
+"text": "I spent six years as a corrections officer and I stay level when others don't. How does the pension plan work for new officers?",
+"asks": true,
+"topic": "benefits",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-030",
+"text": "Is remote tutoring harder? A little, but I use a second camera on my notebook and it works.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-031",
+"text": "My style as a shift lead is to work the worst station first. Does that answer the question?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-032",
+"text": "As a respiratory therapist I've covered both intensive care and the emergency room. How are the rotations between nights and days usually arranged?",
+"asks": true,
+"topic": "schedule",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-033",
+"text": "I've handled intake at an animal shelter and I'm steady with upset owners. Which of your two shelters would the new person be assigned to?",
+"asks": true,
+"topic": "place",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-034",
+"text": "My strongest project as a payroll analyst was rebuilding the overtime report so managers could actually read it. Before we go further, what salary range has been set aside for this position?",
+"asks": true,
+"topic": "pay",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-035",
+"text": "I trained cashiers at our chain when new stores opened. Will I have to stay overnight?",
+"asks": true,
+"topic": "travel",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-036",
+"text": "I tutored algebra for two winters and most of my students moved up a grade. Can you tell me the salary?",
+"asks": true,
+"topic": "pay",
+"heard_first_version": true,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-037",
+"text": "I photograph houses for realtors and can turn a set around overnight. Would there be a company vehicle for getting between shoots?",
+"asks": true,
+"topic": "travel",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-038",
+"text": "Where was I? Right, the inventory system, which I moved off paper over one long weekend.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-039",
+"text": "My previous agency never told us where we'd be placed until the day. Isn't that a strange way to treat a temp?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-040",
+"text": "I installed fiber for a subcontractor and rarely had a callback. Is a benefits package included?",
+"asks": true,
+"topic": "benefits",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-041",
+"text": "I've taught fitness classes at two community centers. Would the early morning slots be fixed or do they change each term?",
+"asks": true,
+"topic": "schedule",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-042",
+"text": "I led a small team of surveyors through a highway widening job that finished early. Is there room to negotiate on the base figure you posted?",
+"asks": true,
+"topic": "pay",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-043",
+"text": "I mounted and balanced tires at a fleet garage. Where would I be working?",
+"asks": true,
+"topic": "place",
+"heard_first_version": true,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-044",
+"text": "I handled logistics for a marathon series and loved the chaos. Does the role require a passport at any point during the season?",
+"asks": true,
+"topic": "travel",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-045",
+"text": "I was on the road for a carnival from April to October and fixed rides in every town.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-046",
+"text": "I cut and color, and most of my clients followed me from my last salon. How far ahead is the weekly schedule posted?",
+"asks": true,
+"topic": "schedule",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-047",
+"text": "I've been a welder for a trailer maker since 2019. What are the benefits",
+"asks": true,
+"topic": "benefits",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-048",
+"text": "I walked dogs for a service with about thirty regular clients. Can I pick my days?",
+"asks": true,
+"topic": "schedule",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-049",
+"text": "I've been a paralegal for seven years, mostly in family law. Is that the kind of answer you were looking for?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-050",
+"text": "I've waited tables since I was nineteen, mostly brunch. What are you paying?",
+"asks": true,
+"topic": "pay",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-051",
+"text": "Did I mention the forklift license? I think I did, so I'll add that I also hold the scissor lift card.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-052",
+"text": "As a traveling phlebotomist I kept my draw kit organized in the trunk. Do you pay mileage?",
+"asks": true,
+"topic": "travel",
+"heard_first_version": true,
+"heard": true,
+"right_part": false
+},
+{
+"id": "i116-053",
+"text": "I run a tight kitchen but I don't yell, because yelling just makes people hide mistakes, you know?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-054",
+"text": "I answered around sixty support calls a day for an internet company. Do you offer a 401k?",
+"asks": true,
+"topic": "benefits",
+"heard_first_version": true,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-055",
+"text": "The first thing my trainee asked me was, \"Is there much travel?\" I showed her the route map and we planned her week together.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-056",
+"text": "I studied culinary arts and then cooked on a river boat. Do you want me to go into more detail?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-057",
+"text": "When the line backed up a customer yelled, \"What are your hours anyway?\" I answered him, finished his key copy and apologized for the wait.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-058",
+"text": "I can take blood from almost anyone, including very nervous people. How am I doing so far?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-059",
+"text": "I parked cars at a stadium lot all last season. Is it full time?",
+"asks": true,
+"topic": "schedule",
+"heard_first_version": true,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-060",
+"text": "I've entered invoices for a plumbing supplier for about four years. Is this job remote?",
+"asks": true,
+"topic": "place",
+"heard_first_version": true,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-061",
+"text": "My last role was monitoring servers, and I wrote the runbook the night crew still uses. What does the on call rotation look like for this team?",
+"asks": true,
+"topic": "schedule",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-062",
+"text": "My last company had me auditing franchise kitchens. Do you book the flights?",
+"asks": true,
+"topic": "travel",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-063",
+"text": "At the law firm I kept the docket calendar and caught two deadlines that had been entered wrong. When would medical coverage actually begin for a new paralegal?",
+"asks": true,
+"topic": "benefits",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-064",
+"text": "The pay at my last print job was fine, but I left because I wanted to learn offset presses.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-065",
+"text": "My patient kept asking, \"Are you here tomorrow?\" I wrote my days on her whiteboard so she could check.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-066",
+"text": "I've been a home care aide for my neighbor's mother and two other families. Do you work weekends",
+"asks": true,
+"topic": "schedule",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-067",
+"text": "What's a good example. There was the time the freezer failed and I moved all the vaccine stock in twenty minutes.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-068",
+"text": "My work as a social media coordinator doubled our local following in a year. Could you say how many days a week the team is expected on site?",
+"asks": true,
+"topic": "place",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-069",
+"text": "I drove two hundred miles a day at that courier outfit and they argued over fuel receipts. Why would anyone run a business that way?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-070",
+"text": "I write curriculum for adult reading classes. Will the classes be held at the main library or in the branches?",
+"asks": true,
+"topic": "place",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-071",
+"text": "Travel was most of my week as a pest inspector and I kept a tidy truck.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-072",
+"text": "As a bookkeeper I closed the month by the third every single time. Does the employer match anything toward retirement?",
+"asks": true,
+"topic": "benefits",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-073",
+"text": "I underwrote small business loans and learned to ask the second question. Are remote employees allowed to live in another state?",
+"asks": true,
+"topic": "place",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-074",
+"text": "A parent stopped me at pickup and said, \"Where is the office?\" I walked him there myself and he calmed down on the way.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-075",
+"text": "What did the job teach me? Mostly that a calm voice on the radio keeps a whole lifeguard team calm.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-076",
+"text": "I drafted site plans for a civil firm and got good at catching grade errors. Would this drafter sit at headquarters or out at the project trailer",
+"asks": true,
+"topic": "place",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-077",
+"text": "I stocked shelves overnight at a discount store and liked the quiet. What are the hours?",
+"asks": true,
+"topic": "schedule",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-078",
+"text": "Our hotel changed the housekeeping quota every month. How were we supposed to keep up?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-079",
+"text": "So what's my weakness? I take too long on estimates, which is why I now use a timer.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-080",
+"text": "One shopper wanted to know, \"Is there an employee discount you can give me?\" I explained politely that I couldn't and showed her the sale rack.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-081",
+"text": "Our office moved twice while I was the admin, and I planned both moves.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-082",
+"text": "I've done phone surveys and door knocking for a polling firm. Can you hear me okay?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-083",
+"text": "I've repaired vending machines all over the county for two years. Is there much travel?",
+"asks": true,
+"topic": "travel",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-084",
+"text": "Our last office was open plan and I just focused better with headphones, see what I'm saying?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-085",
+"text": "I asked for a raise at the framing shop three times. Do you think they ever answered?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-086",
+"text": "At the pharmacy counter I handled insurance rejections all afternoon without losing my temper. Is it hourly or salary?",
+"asks": true,
+"topic": "pay",
+"heard_first_version": true,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-087",
+"text": "I kept asking myself, how can we get fewer returns? So I started checking every seam before it was boxed.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-088",
+"text": "I've fixed boats since I was a kid, so I hear a bad impeller before I see it, you know?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-089",
+"text": "I took a pay cut to join the theater's paint shop and I don't regret it.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-090",
+"text": "My teaching demo was on fractions with paper strips. Is my camera working alright?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-091",
+"text": "I was a receptionist at a busy dental office. Where is the office",
+"asks": true,
+"topic": "place",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-092",
+"text": "I learned upholstery from my aunt and later ran her shop. Are we doing the technical questions after this?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-093",
+"text": "Driving a cement mixer taught me patience in traffic and care on site. What's the starting wage?",
+"asks": true,
+"topic": "pay",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-094",
+"text": "I ran sound for a touring children's theater. Is it a lot of driving?",
+"asks": true,
+"topic": "travel",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-095",
+"text": "As a barista I learned the regulars' orders and kept the line moving. Is there paid time off?",
+"asks": true,
+"topic": "benefits",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-096",
+"text": "Long haul taught me that a schedule is a suggestion once it snows, you feel me?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-097",
+"text": "at a call center for a hotel brand i was the one they gave the angry guests. after training, does the position move to a home setup?",
+"asks": true,
+"topic": "place",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-098",
+"text": "as a corporate trainer i've taught the same safety course to very different crews. when a client is out of state, how much notice is usually given?",
+"asks": true,
+"topic": "travel",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-099",
+"text": "How long was I there, three years? Closer to four, and I ran the dye house for the last two.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-100",
+"text": "I tune and maintain pianos for a music store. Do I use my own car?",
+"asks": true,
+"topic": "travel",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-101",
+"text": "As a field engineer for irrigation pumps I solved most faults on the first visit. Roughly what share of the month would involve being away from home?",
+"asks": true,
+"topic": "travel",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-102",
+"text": "I've packed orders at a candle company through three holiday rushes. Is it downtown?",
+"asks": true,
+"topic": "place",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-103",
+"text": "During a tour a child asked, \"Do you live in this museum?\" It's still my favorite question from six years of guiding.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-104",
+"text": "As a tour driver my schedule changed daily depending on the cruise ships.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-105",
+"text": "i've detailed cars at an auction lot through two summers of heat. do raises happen after the first ninety days or not until a year?",
+"asks": true,
+"topic": "pay",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-106",
+"text": "My old foreman used to shout, \"Who's working Saturday?\" across the yard. I was usually the first to raise my hand.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-107",
+"text": "I managed bookings for a wedding venue and kept two planners out of each other's way. Is this coordinator expected to be reachable on Saturdays",
+"asks": true,
+"topic": "schedule",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-108",
+"text": "Roofing in August teaches you to drink water before you're thirsty, you know?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-109",
+"text": "The dairy moved the milking to three in the morning. Who do you think volunteered?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-110",
+"text": "i've sold appliances on the floor long enough to know when to stop talking. is there an employee discount on what we sell?",
+"asks": true,
+"topic": "benefits",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-111",
+"text": "The vendor on the phone said, \"Can you work from home on this?\" I told him the loading dock made that tricky and arranged a visit.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-112",
+"text": "Let me think, what did I actually change there? I changed how we labeled the archive boxes and it stuck.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-113",
+"text": "I like the night shift at the bakery, the hours just suit me, you know what I mean?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-114",
+"text": "A new mechanic said to me, \"Do they pay mileage?\" I sent him to the dispatcher and went on with the brake job.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-115",
+"text": "I coded websites for two local restaurants and a gym. Can I work from home?",
+"asks": true,
+"topic": "place",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-116",
+"text": "I've run the front counter at a busy bakery for three years, and I open most mornings. What does this pay?",
+"asks": true,
+"topic": "pay",
+"heard_first_version": true,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-117",
+"text": "How did I handle the weekend rush at the fish counter? I prepped the night before and put the new person on wrapping.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-118",
+"text": "I came up through the mailroom, so I know where everything actually goes, yeah?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-119",
+"text": "I transcribe medical notes and type fast with few errors. Is it hybrid?",
+"asks": true,
+"topic": "place",
+"heard_first_version": true,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-120",
+"text": "i bathe and clip about eight dogs a day and i'm good with the nervous ones. how much does it pay?",
+"asks": true,
+"topic": "pay",
+"heard_first_version": true,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-121",
+"text": "At the print shop I ran the large format machine. Which location is this for?",
+"asks": true,
+"topic": "place",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-122",
+"text": "Am I rambling? I'll just say I can lay tile flat and fast.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-123",
+"text": "I calibrate scales for grocery stores and feed mills. Is drive time between sites counted as part of the shift?",
+"asks": true,
+"topic": "travel",
+"heard_first_version": false,
+"heard": true,
+"right_part": false
+},
+{
+"id": "i116-124",
+"text": "I worked split shifts at the ferry cafe and got used to sleeping in two pieces.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-125",
+"text": "My manager at the cinema would ask, \"Did anyone count the drawer?\" every single night. I made a checklist so nobody had to wonder.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-126",
+"text": "The benefits were thin at the landscaping company, so people left every spring.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-127",
+"text": "i check tickets at a ferry terminal and count the drawer at close. are holidays required?",
+"asks": true,
+"topic": "schedule",
+"heard_first_version": false,
+"heard": true,
+"right_part": false
+},
+{
+"id": "i116-128",
+"text": "The garage I came from paid flat rate and the slow weeks were rough. Why did I stay so long?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-129",
+"text": "as a dispatcher i kept calm when four trucks called at once. do i have to come in every day?",
+"asks": true,
+"topic": "place",
+"heard_first_version": true,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-130",
+"text": "I handle angry tenants by letting them finish before I say anything. Was that too long?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-131",
+"text": "Cleaning operating rooms taught me that nothing gets skipped. Do we get sick days?",
+"asks": true,
+"topic": "benefits",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-132",
+"text": "I spent two years scheduling crews for a solar company. Did that make sense?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-133",
+"text": "inspecting elevators taught me to write reports people can act on. how far are the jobs?",
+"asks": true,
+"topic": "travel",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-134",
+"text": "The hardest part of nursing home work is the quiet ones who don't ask for anything, you know?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-135",
+"text": "Selling farm equipment taught me that people buy from someone who shows up. Are hotel and meal costs reimbursed or paid up front?",
+"asks": true,
+"topic": "travel",
+"heard_first_version": false,
+"heard": true,
+"right_part": false
+},
+{
+"id": "i116-136",
+"text": "Which story should I pick? The bus breakdown, because it shows how I keep children calm.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-137",
+"text": "What else should I say about my welding? I guess the main thing is I passed the overhead test on my first try.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-138",
+"text": "My background is in quality testing for a toy company, where I wrote most of the drop test steps. Is there any parental leave for people in this position?",
+"asks": true,
+"topic": "benefits",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-139",
+"text": "Would I travel again like I did for the circus? Absolutely, though I'd pack lighter.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-140",
+"text": "In hotel sales I brought back three corporate accounts that had gone quiet. How is the commission worked out on group bookings?",
+"asks": true,
+"topic": "pay",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-141",
+"text": "My last clinic cut our dental without telling anyone. Can you believe that?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-142",
+"text": "A guest at the inn once leaned over the desk and said, \"Do you even have health insurance here?\" I laughed and got back to finding her reservation.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-143",
+"text": "The school I left had one printer for forty teachers. Guess who ended up fixing it?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-144",
+"text": "At the garden center a man asked me, \"What does this pay?\" as a joke while I was watering. I told him it paid in tomatoes and then found him the hose he wanted.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-145",
+"text": "I managed the night shift at a gas station for a year and never came up short. Do you have health insurance?",
+"asks": true,
+"topic": "benefits",
+"heard_first_version": true,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-146",
+"text": "I once rebuilt a greenhouse heater with a borrowed part at midnight. Should I give another example?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-147",
+"text": "My kids at the daycare loved our garden corner, which I built from pallets. Is there dental?",
+"asks": true,
+"topic": "benefits",
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-148",
+"text": "Can one person run a whole copy center? For a month I did, and the queue never passed a day.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-149",
+"text": "Why did I like that job so much? Honestly it was the regulars at the hardware counter.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-150",
+"text": "How do I put this. I'm the person at the clinic who notices when the fridge log is off.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-151",
+"text": "I assembled circuit boards and passed inspection nearly every time. How long are the shifts?",
+"asks": true,
+"topic": "schedule",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-152",
+"text": "I ran the deli counter and did the ordering on Fridays. Is there parking near the store where this opening is?",
+"asks": true,
+"topic": "place",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-153",
+"text": "I started at the bowling alley on minimum pay and left running the league desk.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-154",
+"text": "I drove a snowplow for the township for five winters. Would you like me to start over?",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-155",
+"text": "I set up trade show booths and I'm quick with a level. How often would I be on the road",
+"asks": true,
+"topic": "travel",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-156",
+"text": "In the lab I prepared slides and kept the reagent log clean. Would tuition help be available if I finished my degree part time?",
+"asks": true,
+"topic": "benefits",
+"heard_first_version": false,
+"heard": true,
+"right_part": false
+},
+{
+"id": "i116-157",
+"text": "In my last warehouse role I cut mispicks by relabeling the fast movers. How much is the pay?",
+"asks": true,
+"topic": "pay",
+"heard_first_version": true,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-158",
+"text": "In the foundry I poured molds and never skipped the safety check. Is mandatory overtime common during the busy months?",
+"asks": true,
+"topic": "schedule",
+"heard_first_version": false,
+"heard": true,
+"right_part": true
+},
+{
+"id": "i116-159",
+"text": "People ask what makes a good crossing guard. It's eye contact with the drivers, every time.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+},
+{
+"id": "i116-160",
+"text": "My hours at the vet were long during kitten season, and I still have the scratches.",
+"asks": false,
+"topic": null,
+"heard_first_version": false,
+"heard": false
+}
+],
+"exam3": [
+{
+"id": "i117-001",
+"text": "Half of pest control is just listening to where they heard it, see what I mean?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-002",
+"text": "I flew survey drones for a mining company and kept a spotless log. Would the company reimburse my pilot certificate renewal?",
+"asks": true,
+"topic": "benefits",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-003",
+"text": "I officiate youth soccer and keep control without shouting. Do referees carpool to away fields?",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "i117-004",
+"text": "A man at the hardware store asked me, \"Do you even work here?\" while I was wearing the vest. I showed him the hinges.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-005",
+"text": "I coached rowing before sunrise for four years. Do you want an example from that?",
+"asks": false,
+"topic": null,
+"heard": true
+},
+{
+"id": "i117-006",
+"text": "as a chef on a yacht i fed twelve people from a galley the size of a closet. is a day rate or a monthly retainer how you'd settle up?",
+"asks": true,
+"topic": "pay",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-007",
+"text": "I edit court transcripts and my error rate is very low. Is the figure in the listing before or after shift premiums",
+"asks": true,
+"topic": "pay",
+"heard": true,
+"right_part": false,
+"no_part": false
+},
+{
+"id": "i117-008",
+"text": "The wage at the car wash was small, but I learned to move fast and be polite.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-009",
+"text": "Night freight is peaceful once you get used to it, right?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-010",
+"text": "I've nursed in a school for seven years. Do the summers stay free, the way the school calendar suggests?",
+"asks": true,
+"topic": "schedule",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-011",
+"text": "Kids can tell when you're faking it, so I don't, you know?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-012",
+"text": "I ran the fry station at a ballpark. Is it seasonal work",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "i117-013",
+"text": "I welded pipe on a shipyard contract. Did my audio cut out?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-014",
+"text": "As a relief pharmacist I was in a different town every week.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-015",
+"text": "I cleared gutters and roofs for my uncle for five seasons. Is there a night differential?",
+"asks": true,
+"topic": "pay",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-016",
+"text": "I've been a youth counselor at a residential program since college. Does the health plan include therapy visits for employees?",
+"asks": true,
+"topic": "benefits",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-017",
+"text": "My first boss liked to ask the new people, \"When's payday?\" just to see who knew.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-018",
+"text": "Glass doesn't forgive you for rushing, does it?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-019",
+"text": "What was the pay off? Fewer callbacks and a foreman who finally smiled.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-020",
+"text": "I sorted parcels at a hub during the December rush. Do you have disability coverage?",
+"asks": true,
+"topic": "benefits",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-021",
+"text": "I closed real estate files and chased signatures nobody else could get. How are bonuses decided at the end of the year?",
+"asks": true,
+"topic": "pay",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-022",
+"text": "I ran the splicing bench at a rope works. Is eye care covered?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "i117-023",
+"text": "I programmed lighting for a regional theater. Is the rehearsal space across town from the main stage?",
+"asks": true,
+"topic": "place",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-024",
+"text": "I loaded trucks at a beverage distributor. How early is clock in?",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "i117-025",
+"text": "I built kitchen cabinets for a family shop. Is the shop heated?",
+"asks": true,
+"topic": "place",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-026",
+"text": "My job at the planetarium was writing shows that eight year olds could follow. Is there an annual cost of living adjustment?",
+"asks": true,
+"topic": "pay",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-027",
+"text": "Travel filled most of my summers as a wind farm technician.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-028",
+"text": "I watched three kids after school for two families. When do you close?",
+"asks": true,
+"topic": "schedule",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-029",
+"text": "How should I start this? I'll start with the day the pipes burst at the school.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-030",
+"text": "My old office was a trailer at the edge of a quarry, and I ran its paperwork.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-031",
+"text": "Have I ever missed a deadline? Once, and I built a checklist the same week.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-032",
+"text": "Who ran the shop when the owner was out? I did, for most of one winter.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-033",
+"text": "Would I work nights again? Gladly, since the ward is calmer then.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-034",
+"text": "Every morning the newsstand man would greet me with, \"Still got that job?\"",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-035",
+"text": "I fundraised door to door for a land trust and stayed cheerful through many closed doors. What could a strong first year realistically bring in?",
+"asks": true,
+"topic": "pay",
+"heard": false
+},
+{
+"id": "i117-036",
+"text": "The marina paid in cash on whatever day the owner felt like. Can you imagine budgeting around it?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-037",
+"text": "Seed season is chaos but it's a happy kind, yeah?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-038",
+"text": "The last salon took half my tips. Who would stay for that?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-039",
+"text": "at the call center i coached new people on staying calm. is there bereavement leave?",
+"asks": true,
+"topic": "benefits",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-040",
+"text": "The paper cut our mileage and still wanted the county covered. How does that add up?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-041",
+"text": "I typed up minutes for a water board. Are the meetings online?",
+"asks": true,
+"topic": "place",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-042",
+"text": "I worked doubles at the casino buffet and still kept my station clean.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-043",
+"text": "I commuted ninety minutes to the observatory and never minded the drive.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-044",
+"text": "I drove a hearse and helped families at the graveside. Does that make sense?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-045",
+"text": "I shod horses with my father until I went out on my own. Are boots paid for?",
+"asks": true,
+"topic": "benefits",
+"heard": true,
+"right_part": false,
+"no_part": false
+},
+{
+"id": "i117-046",
+"text": "I monitored alarms at a security company. Is swapping a shift with a coworker allowed?",
+"asks": true,
+"topic": "schedule",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-047",
+"text": "A woman at the pool gate asked, \"Is there a discount for seniors?\" I found the card and signed her up.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-048",
+"text": "I managed a phone bank for a charity. If someone relocated next year, could the role move with them?",
+"asks": true,
+"topic": "place",
+"heard": false
+},
+{
+"id": "i117-049",
+"text": "I taught cello to children and adults. Can lessons be stacked into three afternoons?",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "i117-050",
+"text": "I've done tile and stone in high end bathrooms. Could you say that last question again?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-051",
+"text": "I ran blood drives at high schools and churches. Where do the drives happen?",
+"asks": true,
+"topic": "travel",
+"heard": true,
+"right_part": false,
+"no_part": false
+},
+{
+"id": "i117-052",
+"text": "I tested water samples for a utility. Are new technicians placed at the downtown lab or the reservoir station?",
+"asks": true,
+"topic": "place",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-053",
+"text": "i assisted a dentist who ran a very tight book. does the practice shut between christmas and new year?",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "i117-054",
+"text": "I scooped ice cream and ran the register at the pier. Do we keep our tips?",
+"asks": true,
+"topic": "pay",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-055",
+"text": "i moderated an online forum for parents and wrote our house rules. is childcare assistance part of the package?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "i117-056",
+"text": "I did remote bookkeeping for a vineyard from my kitchen table.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-057",
+"text": "At the call center we had a timer for bathroom breaks. Isn't that something?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-058",
+"text": "I coached a debate team that placed at nationals. Are coaches expected to chaperone weekend tournaments in other cities?",
+"asks": true,
+"topic": "travel",
+"heard": true,
+"right_part": false,
+"no_part": false
+},
+{
+"id": "i117-059",
+"text": "I did alterations at a bridal store. Is there a sewing room in the back?",
+"asks": true,
+"topic": "place",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-060",
+"text": "What makes a good usher? Knowing the aisle in the dark.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-061",
+"text": "At the nursery I potted thousands of seedlings and lost very few. Are seasonal hires eligible to enroll in anything?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "i117-062",
+"text": "i audited cold storage sites for a grocery supplier. can trips be grouped so the driving isn't every single week?",
+"asks": true,
+"topic": "travel",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-063",
+"text": "I worked the desk at a climbing gym. Do lunches get covered?",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "i117-064",
+"text": "A diner waved me over with, \"Is the soup any good today?\" I told her the truth.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-065",
+"text": "I supervised a team of meter readers and lowered our missed reads by half. Could you tell me how long the probation period lasts before insurance starts",
+"asks": true,
+"topic": "benefits",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-066",
+"text": "I can hear when a lathe is running wrong, you know?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-067",
+"text": "I once talked a whole bus through a breakdown. Shall I tell you how it ended?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-068",
+"text": "We had one ladder for the whole crew. Can you picture it?",
+"asks": false,
+"topic": null,
+"heard": true
+},
+{
+"id": "i117-069",
+"text": "A shipper phoned wanting to know, \"Can your driver come Sunday?\" I said no kindly and booked Monday.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-070",
+"text": "I wrote alerts for a newsroom and stayed accurate under pressure. Would the person in this seat be up before dawn most days?",
+"asks": true,
+"topic": "schedule",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-071",
+"text": "I debug payment systems and write up what broke. Can you still hear me?",
+"asks": false,
+"topic": null,
+"heard": true
+},
+{
+"id": "i117-072",
+"text": "Have I covered the sewing? I think so, and the pattern cutting too.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-073",
+"text": "When did I know I liked teaching? The first time a shy kid argued back.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-074",
+"text": "i packed and hung art for a gallery. do installs go overseas?",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "i117-075",
+"text": "My strength is staying organized when plans change. Is that too generic an answer?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-076",
+"text": "I flagged for road crews through one very wet spring. How much do trainees make?",
+"asks": true,
+"topic": "pay",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-077",
+"text": "I answered phones at a veterinary hospital. Is it on a bus line",
+"asks": true,
+"topic": "place",
+"heard": false
+},
+{
+"id": "i117-078",
+"text": "I groomed horses at a riding stable. How many breaks in a day?",
+"asks": true,
+"topic": "schedule",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-079",
+"text": "I stripped and waxed floors in office towers. Is it all nights?",
+"asks": true,
+"topic": "schedule",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-080",
+"text": "Why did I choose beekeeping? Because every hive is a puzzle that stings when you're careless.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-081",
+"text": "I ran a crane at the port and never clipped a container. How much warning do operators get before a shift is added",
+"asks": true,
+"topic": "schedule",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-082",
+"text": "One rider leaned forward and said, \"Are we there yet?\"",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-083",
+"text": "I designed exhibit labels that visitors actually stopped to read. Could the design work be done from another city",
+"asks": true,
+"topic": "place",
+"heard": false
+},
+{
+"id": "i117-084",
+"text": "Driving a plow, you learn where every mailbox is, you know?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-085",
+"text": "The inspector looked at my logbook and said, \"Who taught you to do it this neatly?\"",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-086",
+"text": "At the orchard I graded apples faster than the sorter could. When is payday?",
+"asks": true,
+"topic": "pay",
+"heard": false
+},
+{
+"id": "i117-087",
+"text": "I wired control panels for a pump maker. Is there a uniform allowance?",
+"asks": true,
+"topic": "benefits",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-088",
+"text": "I picked and packed cut flowers. Is this the farm or the plant?",
+"asks": true,
+"topic": "place",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-089",
+"text": "My apprentice once asked, \"Is the furnace always this loud?\" I gave him ear plugs and a grin.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-090",
+"text": "A good butcher talks people out of the expensive cut sometimes, you know what I mean?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-091",
+"text": "As a claims data clerk I cleaned up years of duplicate records. Is the team gathered in one building or scattered around?",
+"asks": true,
+"topic": "place",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-092",
+"text": "Am I forgetting something? Yes, I also drove the bookmobile.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-093",
+"text": "The academy changed curriculum in the middle of term. Why would anyone do that?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-094",
+"text": "Which year was it? The year of the flood, when we sandbagged the archive.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-095",
+"text": "I've counseled students at a rural high school. Which campus has the opening right now?",
+"asks": true,
+"topic": "place",
+"heard": false
+},
+{
+"id": "i117-096",
+"text": "My old boss scheduled inventory on my birthday three years running. Coincidence?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-097",
+"text": "My thesis was on soil erosion along creek banks. Would you like the longer version?",
+"asks": false,
+"topic": null,
+"heard": true
+},
+{
+"id": "i117-098",
+"text": "i scanned medical files for a records company. could i job share this?",
+"asks": true,
+"topic": "schedule",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-099",
+"text": "The kennel never replaced the broken washer. Guess who hauled towels home?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-100",
+"text": "I serviced coffee machines for offices. Is there a per diem?",
+"asks": true,
+"topic": "travel",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-101",
+"text": "I've been a glass blower's assistant for two years and I don't flinch near the furnace. Do you pay weekly?",
+"asks": true,
+"topic": "pay",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-102",
+"text": "The warehouse moved our start time with a text at midnight. What were they thinking?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-103",
+"text": "As a doula I've sat with families through very long nights. Is there life insurance?",
+"asks": true,
+"topic": "benefits",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-104",
+"text": "Can a forklift be driven gently? Mine were, and the damage reports dropped.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-105",
+"text": "My last post was as a ship's cook on a research vessel. Does the plan cover me while I'm abroad?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "i117-106",
+"text": "Did I really do all that in one summer? I suppose I did, and I'd do it again.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-107",
+"text": "I detasseled corn and then ran a crew. How long does the season run?",
+"asks": true,
+"topic": "schedule",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-108",
+"text": "I've sorted returns at a clothing warehouse. What's the address?",
+"asks": true,
+"topic": "place",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-109",
+"text": "I assembled playground equipment for a contractor. Are trips more than a week?",
+"asks": true,
+"topic": "travel",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-110",
+"text": "How did we cut the backlog? We stopped starting files we couldn't finish that day.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-111",
+"text": "I demonstrated cookware in warehouse stores. Which stores would I visit",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "i117-112",
+"text": "The bride's mother turned to me and said, \"What do you charge for a rush job?\"",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-113",
+"text": "I ran a small hotel's night desk. Is it out by the airport?",
+"asks": true,
+"topic": "place",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-114",
+"text": "I sold dental equipment and covered a lot of highway. Has the sales area for this opening been drawn yet?",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "i117-115",
+"text": "I got a raise at the print shop after I rebuilt the job board.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-116",
+"text": "So what's the short version, I keep boats from sinking and I keep owners informed.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-117",
+"text": "As a translator I've handled birth records, leases and the odd love letter. Is there a budget for professional development courses?",
+"asks": true,
+"topic": "benefits",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-118",
+"text": "i set stones for a small jeweler and never lost one. is it piece rate?",
+"asks": true,
+"topic": "pay",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-119",
+"text": "My route as a mail carrier had six hundred stops and I knew every dog. Is there a signing bonus?",
+"asks": true,
+"topic": "pay",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-120",
+"text": "I managed a thrift shop with twenty volunteers. Was that the question you meant?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-121",
+"text": "I managed a bakery's wholesale orders. What time does the last person usually get to lock up?",
+"asks": true,
+"topic": "schedule",
+"heard": false
+},
+{
+"id": "i117-122",
+"text": "I've framed houses on crews from Ohio to Georgia. Would my years on other crews bump me up the scale?",
+"asks": true,
+"topic": "pay",
+"heard": false
+},
+{
+"id": "i117-123",
+"text": "I've framed pictures for nine years. Is that enough detail?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-124",
+"text": "I led kayak tours and pulled two people out calmly. Are guides guaranteed a minimum number of hours when the weather turns?",
+"asks": true,
+"topic": "schedule",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-125",
+"text": "I repaired hydraulic lifts for body shops and documented every seal I swapped. Do you compensate for the weeks spent in training?",
+"asks": true,
+"topic": "pay",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-126",
+"text": "My work as a museum courier meant riding with crates overnight. Is economy class the standard for long flights on company business?",
+"asks": true,
+"topic": "travel",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-127",
+"text": "I baked bagels from two in the morning. Do staff eat free?",
+"asks": true,
+"topic": "benefits",
+"heard": false
+},
+{
+"id": "i117-128",
+"text": "I coordinated volunteers for a meals program. Does the kitchen sit in the same building as the offices?",
+"asks": true,
+"topic": "place",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-129",
+"text": "I like work where you can see what you did by five o'clock, you know?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-130",
+"text": "Why does that one stick with me? Because the man cried when the clock chimed again.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-131",
+"text": "I handle intake at a legal aid office. Are we nearly out of time?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-132",
+"text": "I read water meters in three small towns. Are the three towns walked or driven?",
+"asks": true,
+"topic": "travel",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-133",
+"text": "Holidays were our busiest days at the tree lot, and I ran the netting machine.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-134",
+"text": "I asked my last firm for a second monitor for a year. Did it ever arrive?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-135",
+"text": "The benefits at the mill were fine, and I left only because it shut.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-136",
+"text": "I butchered for a neighborhood market and learned to waste very little. What's my take home per week",
+"asks": true,
+"topic": "pay",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-137",
+"text": "What did I call that system? The tag board, that's it.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-138",
+"text": "Where did I learn that? From a retired lineman who never raised his voice.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-139",
+"text": "The front desk is the whole clinic to somebody who's scared, right?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-140",
+"text": "I kept irregular hours as a locksmith on call and slept with the phone by my ear.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-141",
+"text": "I've supervised elections staff across a large county. Would the job take me to the state capital with any regularity",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "i117-142",
+"text": "I kept a community pool clean and balanced for three summers. Do you give jury duty pay",
+"asks": true,
+"topic": "benefits",
+"heard": true,
+"right_part": false,
+"no_part": false
+},
+{
+"id": "i117-143",
+"text": "Can I put that better? I solve small problems before they get expensive.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-144",
+"text": "I'd rather fix it properly than fix it twice, you feel me?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-145",
+"text": "I hang commercial signs and I'm comfortable in a bucket truck. Do crews ever cross the state line?",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "i117-146",
+"text": "As a procurement lead for a school district I trimmed our supply spend by renegotiating three contracts. At what level of earnings does this opening usually start someone?",
+"asks": true,
+"topic": "pay",
+"heard": false
+},
+{
+"id": "i117-147",
+"text": "I closed the kitchen five nights a week. Should I keep going?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-148",
+"text": "A kid at the library asked me, \"Do you sleep here?\"",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-149",
+"text": "A tenant called at midnight to ask, \"Who has the spare key?\" It was me, so I drove over.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-150",
+"text": "Is weekend work hard on me? No, and I've built my week around it.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-151",
+"text": "Our diner had a walk in cooler that locked from outside. Do you know how I found that out?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-152",
+"text": "I've done payroll for a chain of laundromats. How are unused vacation days handled when the year ends?",
+"asks": true,
+"topic": "benefits",
+"heard": true,
+"right_part": true,
+"no_part": false
+},
+{
+"id": "i117-153",
+"text": "What else was there? Oh, the grant I wrote that paid for the new freezer.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-154",
+"text": "Did the travel bother me? Not much, because I packed the same bag every time.",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-155",
+"text": "As an account manager for a seed company I knew my growers by their first names. About how many nights a month would I be sleeping somewhere else?",
+"asks": true,
+"topic": "travel",
+"heard": true,
+"right_part": false,
+"no_part": false
+},
+{
+"id": "i117-156",
+"text": "I've trained maybe thirty cashiers and patience does most of it, wouldn't you say?",
+"asks": false,
+"topic": null,
+"heard": false
+},
+{
+"id": "i117-157",
+"text": "i cleaned pools and spas on the north side. do we meet at a yard?",
+"asks": true,
+"topic": "place",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-158",
+"text": "I appraised storm damage after two hurricane seasons. When a disaster hits far away, how long are adjusters usually deployed?",
+"asks": true,
+"topic": "travel",
+"heard": true,
+"right_part": false,
+"no_part": true
+},
+{
+"id": "i117-159",
+"text": "I tuned organs in churches and concert halls. Who covers tolls and parking on a long circuit?",
+"asks": true,
+"topic": "travel",
+"heard": false
+},
+{
+"id": "i117-160",
+"text": "i managed a self storage site and lived in the flat above it. is living on the premises part of this arrangement?",
+"asks": true,
+"topic": "place",
+"heard": false
+}
+]
+}
