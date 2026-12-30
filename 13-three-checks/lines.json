@@ -1,0 +1,7602 @@
+[
+{
+"text": "I never clocked a single hour for you.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "I haven't got anything to do with the resort business.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Depends if my boyfriend gets the days.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My students have finals that week.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My friend Dot already said she's going.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Our whole party is me plus Jen.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I work at a bank downtown.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I can't find my glasses.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm an employee there.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Alone, and happy about it.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "What's the confirmation number?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Negative on working for the resort.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I book guests into those rooms for a living, right at your resort.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm not staff, I'm the customer.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "You people sign my paychecks.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Your company is my company.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've decided to take the trip solo.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "I sell used cars on Highway 50.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm not associated with the club at all.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've got customers lined up at my register.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've already got my plus one.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Only yours truly.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "My son will be my second.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "The staff at my daycare can't spare me.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My roommate flakes on everything, so don't count her yet.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I wrote the script you're using.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I cook breakfast for your guests.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Don't stop, I'm still listening.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "The kids want to go but I don't know.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've never been on your side of the phone.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "Somebody might come along, can't say who.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "The customer in my chair is getting impatient.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I process the refunds for this promotion.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "No, nobody's tagging along.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "I handle IT for your sales floor.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm your regional trainer, just checking how you sound.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "The price is on that list, right?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My boss owes me two weeks.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'll have the room to myself.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Is there a bus stop near the hotel?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My fiance has a passport problem we're sorting out.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'll be there with my other half.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'd take my husband if his back holds up.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My cousin said maybe.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "It'll be me and my oldest daughter.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm not on your payroll.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I don't belong to your company in any way.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "Is there a shuttle from the airport?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Florida's on my bucket list.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My mother is waiting on her doctor before she says.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm a tour guide on your payroll.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm bringing my godmother.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "We're both going, him and me.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Ring me after supper.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm a company employee, does that rule me out?",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Sharon from next door is my guest.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm on the housekeeping crew there.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My cousin and I are splitting it, she's definitely in.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My old college pal is flying in to go with me.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I close deals in your sales room on weekends.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I rent out bounce houses on weekends.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "No, nothing like that.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I am not, and have never been, your employee.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My sister can't go after all, I'll go myself.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "I'm a substitute teacher these days.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I wait tables at a diner off Route 9.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Both of us, obviously.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I bake wedding cakes from home.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I earn nothing from your company.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I don't have any job with your resort.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'll have my twin along.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm a lab tech at the county hospital.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Leave the second seat empty.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm not in your line of work and certainly not your firm.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "No, I'm not one of yours.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I haven't decided who I'd take.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've always wanted to see a launch from Cape Canaveral.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My mom's been hinting, we'll see.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've never sold, cleaned or cooked anything for you.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm one of your employees, so this is awkward.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I park in your employee lot every morning.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I enter your reservations into our system.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I sit reception at a chiropractor's.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "It's either my aunt or nobody.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "What's on the list of amenities?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I process claims for an insurance company.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "No companion for me.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "There isn't anybody else.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "That's a negative, I'm not with your company.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "One of my family may want the other seat.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "No history with your company at all.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My mother and I are both going for sure.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "It's a me trip.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Yeah, Tony's coming.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Never interviewed there, never worked there.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "What's the cancellation rule?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My manager at the grocery store does the schedule.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "We're a pair, book it that way.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "You'll see two of us at check in.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My dance partner is making the trip too.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Is the cash back a check or a card?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I do overnight security at your Orlando location.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I never worked a day in timeshares, yours or anybody's.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My wife insists on coming.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My wife's staying home, I'm going without her.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I like my own company.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "No, I'm entirely separate from your business.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "I'm not a plant from your quality team, promise.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "My son could, if his custody week lines up.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I work for this very club.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "How hot does it get in July?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "No guest, thanks.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "We both answer to the same head office.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've been a mail carrier forever.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'll see who's free.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Your company has never cut me a check.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Not on your books, never was.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "I run my own landscaping business.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I answer your customer service line all day.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My sister-in-law is coming instead of my husband.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm an employee of the state highway department.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm not coming alone, my pastor's wife is with me.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My family's always asking to tag along.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "The wife's in.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm a security guard at a mall.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Nobody's committed yet, though my niece is curious.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My mom is my plus one.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I collect a paycheck from the same place running this call.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "You won't find me on any list of your people.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "No connection to you folks whatsoever.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm not employed there, go ahead with your questions.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Where exactly is the property?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My brother's in, I asked him already.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I did my orientation with you people last Monday.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm a welder at the shipyard.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "You're safe, I'm not one of your people.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "Do the rooms have a kitchenette?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I vacation alone, always have.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "I clean teeth, not hotel rooms.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I translate for the courthouse.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Count one.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "The other bed is for my cousin Marcus.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I have a friend who may want to go.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Is there a toll free number for the resort?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My dad's confirmed, he's going.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Me and my boyfriend both.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm the only one going.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "The weather here is awful today.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've got an ID badge from your club in my wallet.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm in your company directory, look me up.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Yeah, I work for you all.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Perhaps a friend.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Maybe one of my sisters.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've got somebody: my stepson.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My company makes cardboard boxes.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I teach middle school band.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm on shift at the warehouse.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My kids are grown and busy, it's just me.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm not part of your organization.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I don't get any staff discount, I'm nobody to you.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm the new hire in your billing department.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've worked for you guys for two years.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I set up the chairs for your owner updates.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm a cashier at a hardware chain.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Nobody's coming with me.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "My daughter travels a lot, maybe she'd join.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My wife has opinions about Orlando, we'll have to talk.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've invited my daughter and she said yes.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'll be doing this one on my own.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "I'll bring my sister.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I have zero ties to your business.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My partner and I travel together.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I make these calls myself on the morning shift.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My brother never gives a straight answer.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Two seats on that plane, please.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I part time in your gift shop.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've been cashing your company's checks since spring.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Do flights stop in Atlanta?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My partner's on the fence.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I just got off my shift at your call center.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "I'm at the fire station till Sunday.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've got a travel buddy lined up.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I never go anywhere without the hubby.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "The boyfriend's locked in.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "There will be two adults in the room.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm self employed, mostly gutters.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm flying single.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "That would be a no, I have no job with you.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm a widow, so it's me.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Funny, I'm sitting in your lobby in uniform right now.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Nope, I don't work there.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'd never even heard of you before today.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "I'm a nurse's aide at a care home.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My niece has her suitcase out already.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My dental practice closes the first week of June.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Two adults, me and the missus.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "There'll be another grown person with me.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "It'll be me and nobody else.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "I clock in at your Kissimmee property.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I work for your company.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm calling from the desk next to the printer on your third floor.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm purely a would-be customer.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm seasonal at your resort, back again this year.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "I deliver for a flower shop.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Are the beaches close?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm the one who reviews recordings of these calls for us.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "He's my ride and my roommate for the trip.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "The only money between us would be mine going to you.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "My boss is your boss.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "We're on the same team, me and you.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I don't work for you, I work for no resort anywhere.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Put down my grandson too.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Do you have anything in October?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I run payroll here, so careful.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "One adult, that's all.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My girlfriend and I haven't talked about it.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've no relatives there and no job there.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Say that again, please.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "I'm a lineman for the power co-op.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I stock shelves overnight.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "We've got inventory at my store.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I can answer that one: no, I'm not with you.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My husband does what he does, who knows.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My boss is calling me on the other line.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "No, I just filled out a card at the fair.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I drive a school bus for the county.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My friend from church may or may not.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "She cleared her calendar to go with me.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I can swear I'm not an insider.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "That brochure you're reading from? I designed it in our marketing office.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm in HR with this outfit.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "The number two hundred sounds fine.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "There's a second traveler, yes.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm not connected to the promotion, just receiving it.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "It's only me on this one.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "Stop, let me grab a pen.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I check people in for the very presentation you're describing.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm not sure August is good.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Dad's riding with me.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "No job there, just a mailbox that got your flyer.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm coming unaccompanied.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "Could you call the parks by name?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Not me, never have.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I drive the golf cart that takes guests to your presentations.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Your payroll office is down the hall from my desk.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "How do I pay the deposit?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've got no stake in your outfit.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My boss hates when I take summer off.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I might go alone or I might bring mom.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "It's a mother daughter trip, us two.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm going stag.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My kid brother is riding shotgun.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I won't be solo, my fiancee is joining.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "I'm taking my best friend, she's agreed.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "What's included in the four days?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Put me down as single occupancy.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm a roofer.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm on your payroll, going on six years.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'd be a party of me.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "My husband and I will take the king.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm clear of that, I don't work at any of your places.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "No, and I don't plan to apply either.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've never drawn a dime from your company.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "My W-2 comes from the resort you're pitching.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I keep the books for my brother's plumbing outfit.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Hold on, my other phone's ringing with a call.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Nobody but me will be in that room.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "Me, work there? Not a chance.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My foreman just walked in.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I fix the air conditioners at all our properties.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "You've never been my employer.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I wouldn't know a soul in your office.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I work for a cable company, different phones entirely.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "No plus one here.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Who I'd bring is still up in the air.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My sweetheart and I will both be there.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm bringing my caregiver.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "We'd be traveling as a couple.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Can I get your number?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I lifeguard at your pool in the summers.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "We go everywhere together, she and I.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My roommate is definitely going.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "He says he'll think about it.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My aunt said count her in.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My supervisor at the plant is strict about phones.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "You and I get paid by the same folks.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I wrote the dates on my grocery list.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "There's no one to bring.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "My office is closing early Friday.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I've been with the company since before the merger.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I travel solo.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "I don't do any contract work for you either.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm not anybody's insider, honey.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Yes, somebody's tagging along, my neighbor Ray.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "You're a stranger to me, businesswise.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I pour concrete for a living.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'd need to check with the wife first.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I fold towels at your resort.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My buddy from the lodge is joining me.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm a plain old caller, not a coworker.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm one of you.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm a manager there, you can skip the pitch.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Nah, you guys never hired me.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Not bringing a soul.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I only know your name from the postcard.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Just myself this round.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "Nope, no affiliation.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'd have to ask my husband.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "That sounds better than I thought.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I missed a call from this area code.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My neighbor and I shook on it, we're both going.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I do people's taxes.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm a paralegal at a two lawyer office.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My patients need me Mondays.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I don't have anyone to take, and that's fine.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "Not employed by you, just curious about the trip.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My husband wouldn't let me leave without him.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My uncle already asked off to go.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "I supervise your weekend painters.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I want the peace of going alone.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "Just the one traveler.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "No sir, I'm strictly on the outside.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My lady friend is coming.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My wife might come.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Count two of us.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I wouldn't know your break room from a broom closet.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My husband won't go, so I'm going by my lonesome.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "I mentioned it to my uncle, nothing settled.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My grandma's joining me, she's thrilled.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Never set foot in your offices.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "My job at the library is three days a week.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "No badge, no uniform, no paycheck from you.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Could be two, could be one.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I mow the grounds at your place in Branson.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'd rather go without anybody.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "I work your valet stand.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm on staff in your accounting group.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm staff at that resort.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I run the front desk at a gym.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm not inviting anyone.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Lorraine comes wherever I go.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My only link to you is this phone call.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My employer only gives us ten days.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My clients book me weeks out.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My crew starts at six.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Flying by myself suits me.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "My grandkids would love it, haven't thought it through.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'll be going by myself.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "I tune pianos.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My paycheck has your logo on it.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I sell these very packages in the afternoons.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I work for a furniture maker.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'll have company, my girlfriend.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Possibly my neighbor, I haven't brought it up.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Stop me if I asked that already.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+}
+},
+{
+"text": "My buddy owes me an answer.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm the bartender at your tiki bar.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm a concierge at the property on your postcard.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Never been hired by you people.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "A couple of my friends were talking about Florida.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "We'd need it for me plus one.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm not somebody your company knows.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My friend bailed, so it's me alone now.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "He's already packing, my husband.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Okay, I'm ready.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "What time will the call take?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I don't bring people.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I groom dogs out of a van.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My wife's coming with me.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "No employment with you, past or present.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm an outsider, if that's what you're asking.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm just a member of the public.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm a pharmacist at a chain drugstore.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I work the line at a chicken plant.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm a dental assistant.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I drive a tow truck.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I vacuum the model units there, it's my job with you.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'd love for dad to come, not sure he can.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Is there a deadline to decide?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Slow down a touch.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "It's me, myself and a paperback.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Just me.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "Is this a local number?",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Solo, please.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "We had lunch in the same break room, probably.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "No, ma'am, not affiliated.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My boss at the tire shop won't give me Fridays.",
+"works_here": "other_job",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My sister could be interested.",
+"works_here": "none",
+"coming": "unclear",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'm on maternity leave from your front office.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "One ticket's all I need.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "My badge opens your front door.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Nobody at your outfit pays me.",
+"works_here": "no",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": true,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I trained half the people on your phones.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": true
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My old neighbor Lisa is coming with me.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My job is with your resort, I'm staff.",
+"works_here": "yes",
+"coming": "none",
+"before": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": true,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "I'd come on my own.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": true,
+"stop": false
+}
+},
+{
+"text": "I'm making a list of questions.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My spouse and I are a package deal.",
+"works_here": "none",
+"coming": "yes",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": true,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "Party of one.",
+"works_here": "none",
+"coming": "alone",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+},
+{
+"text": "My coffee's getting cold.",
+"works_here": "none",
+"coming": "none",
+"before": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+},
+"after": {
+"here": false,
+"notHere": false,
+"somebody": false,
+"alone": false,
+"stop": false
+}
+}
+]

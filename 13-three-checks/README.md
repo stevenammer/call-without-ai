@@ -1,0 +1,52 @@
+# Teach it what people mean, not the words they use
+
+**This is the biggest gain on whole calls so far, and it still failed my limits, one of them by a single call.** The seller has to know three things before it can offer a trip: you don't work for the company, somebody's coming along, and you're the one booking. A small model now helps it hear the answers.
+
+In [study 10](../10-whole-calls/) I kept writing word rules, and they kept fitting only the person who wrote the practice calls. "I work for your company" was easy. "I vacuum your sales floor after you all go home" wasn't.
+
+So I had one AI write 1,720 practice lines, trained simple arithmetic on what the small model made of them, and tested on a second AI's lines. None of that second AI's lines were in the practice.
+
+## Whole calls
+
+40 new calls, scored once. 10 of the callers work for the company.
+
+| | Before | After | My limit |
+|---|---:|---:|---:|
+| Employees caught, of 10 | 1 | **7** | at least 7 |
+| Calls with a needless "off our list?" | 11 | **5** | at most 4 |
+| Given to a person for no reason | 8 | **4** | at most 6 |
+| Turned away by mistake | 0 | **0** | at most 1 |
+| Stop requests heard, of those it got to | 6 of 6 | 6 of 6 | miss 1 at most |
+
+It failed on the second row, by one call.
+
+"After" is the small model plus fixes to the engine made the same night. One made it wait for more certainty before asking "want off our list?" So this doesn't show how much the small model did by itself. The next table does.
+
+## Single lines
+
+400 new lines, same engine, small model off and on.
+
+| | Rules only | With the small model | My limit |
+|---|---:|---:|---:|
+| "I work there," caught, of 70 | 7 | **39** | 42 |
+| Other people called employees, of 330 | 0 | **0** | 3 |
+| "I don't work for you," caught, of 70 | 13 | **38** | 53 |
+| Employees taken for non-employees, of 70 | 1 | **2** | 2 |
+| Somebody's coming, caught, of 70 | 8 | **45** | 46 |
+| Somebody's coming, heard by mistake, of 330 | 0 | **10** | 9 |
+| Going alone, caught, of 50 | 7 | **31** | 33 |
+| Going alone, heard by mistake, of 350 | 0 | **3** | 7 |
+
+It caught about three to six times as many answers as my rules, and still fell short on five rows, four of them by three lines or fewer.
+
+**What it does with a guess matters as much as the guess.** On practice calls it turned away two people for saying things like "I do the reservations," because that sounds like a job. Now a guess can't turn away anyone who's already described another job, and it can't undo a companion they've already named. The word rules still win when the two disagree.
+
+## Limits
+
+- **The calls came from the same AI as set 4 in study 10.** I'd read what went wrong there before I made these fixes, so its style wasn't new to me, even though its lines weren't in the practice.
+- 40 calls is few. One call is 2.5 points.
+- The caller never reacts to what the seller says. Typed lines, made-up people, two AIs.
+- An answer it misses isn't lost: the seller asks. That's why the calls went better than the lines.
+- The engine is private, and all of this is switched off in it. The small model runs on the laptop's processor and only gives out numbers. It never writes a word.
+
+`python3 check.py` recounts both tables from [lines.json](lines.json) and [calls.json](calls.json). The rules were written before I opened either file: [lines](RULES-LINES.md), [calls](RULES-CALLS.md).

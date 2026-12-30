@@ -59,7 +59,7 @@ The same kind of test, 40 calls by another AI. "Before" is set 3's "before". "Af
 
 **It failed, and tonight's fixes did nothing for this writer.** It turned none of the six employees away. (Four reached a person late in the call, and I can't tell if that's why.) People don't say "I work for your company." They say "I sort the mail for your outfit" and "I vacuum your sales floor after you all go home."
 
-The next try teaches the small model these answers instead of adding rules, since that's what carried over to a new writer in [study 11](../11-get-me-a-person/).
+So I taught the small model these answers instead of adding rules. That's [study 13](../13-three-checks/), and it helped on fresh calls more than anything on this page.
 
 ## Limits
 
