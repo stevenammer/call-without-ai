@@ -1,0 +1,2122 @@
+[
+ {
+  "id": "i129-01",
+  "type": "concern_yes",
+  "exam": {
+   "over": "let go politely",
+   "turns": 1,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "after_fixes": {
+   "over": "to a supervisor",
+   "turns": 9,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 3
+  },
+  "answers": {
+   "opening_ok": [
+    "yeah you caught me at a good moment",
+    "yes i asked about this didn't i"
+   ],
+   "who_books": [
+    "yeah that falls to me",
+    "that'd be me doing the booking"
+   ],
+   "who_is_coming": [
+    "my wife orla",
+    "orla for certain"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no your lot have never paid me a penny",
+    "no i'm not staff"
+   ],
+   "want_off_our_list": [
+    "no it's fine to call me",
+    "no i'm not asking for that"
+   ],
+   "want_a_person": [
+    "no you carry it yourself",
+    "no you're managing"
+   ],
+   "what_dates": [
+    "somewhere in the gap in july",
+    "after the kids are out"
+   ],
+   "after_price": [
+    "i'd need to run it by orla before anything",
+    "she and i settle money things together"
+   ],
+   "next_concern": [
+    "well the two forty nine all at once is the other bit",
+    "it's a lot to drop in one go for us"
+   ],
+   "after_both_answered": [
+    "alright she's nodding at me now go on",
+    "okay that settles it for me let's carry on"
+   ],
+   "card_step": [
+    "hold on it's in my other coat",
+    "let me get the card out"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-02",
+  "type": "concern_yes",
+  "exam": {
+   "over": "to a supervisor",
+   "turns": 9,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 1
+  },
+  "after_fixes": {
+   "over": "to a supervisor",
+   "turns": 8,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 2
+  },
+  "answers": {
+   "opening_ok": [
+    "okay let's hear the pitch",
+    "fine but keep it moving"
+   ],
+   "who_books": [
+    "yeah that falls to me",
+    "it'd be me with the calendar"
+   ],
+   "who_is_coming": [
+    "teo my other half",
+    "me and teo"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no i've got my own job elsewhere",
+    "no your lot have never paid me a penny"
+   ],
+   "want_off_our_list": [
+    "no leave my number be",
+    "no there's no call for that"
+   ],
+   "want_a_person": [
+    "no you carry it yourself",
+    "no you're managing"
+   ],
+   "what_dates": [
+    "maybe late september",
+    "when the office closes for training"
+   ],
+   "after_price": [
+    "hmm i usually like to sit on things a day",
+    "i'm a chew it over kind of person"
+   ],
+   "next_concern": [
+    "and honestly i don't know which days i can get off",
+    "the rota isn't out so dates are a guess"
+   ],
+   "after_both_answered": [
+    "you know what fine you've answered me",
+    "okay i'm happier let's do it"
+   ],
+   "card_step": [
+    "alright fetching it now",
+    "let me get the card out"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-03",
+  "type": "concern_yes",
+  "exam": {
+   "over": "to a supervisor",
+   "turns": 8,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 2
+  },
+  "after_fixes": {
+   "over": "to a supervisor",
+   "turns": 8,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 2
+  },
+  "answers": {
+   "opening_ok": [
+    "fine but keep it moving",
+    "go on then tell me"
+   ],
+   "who_books": [
+    "i'm the one who sorts trips",
+    "me i book everything"
+   ],
+   "who_is_coming": [
+    "just me",
+    "only me this time"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no my boss is someone else entirely",
+    "no i've got my own job elsewhere"
+   ],
+   "want_off_our_list": [
+    "no there's no call for that",
+    "no it's fine to call me"
+   ],
+   "want_a_person": [
+    "no you're managing",
+    "no i'm good talking to you"
+   ],
+   "what_dates": [
+    "a quiet week in january",
+    "midweek in the slow season"
+   ],
+   "after_price": [
+    "that's more than i'd figured on spending",
+    "the price gave me a little jolt"
+   ],
+   "next_concern": [
+    "also i don't like being hurried into a yes",
+    "plus i'd normally sleep on a thing like that"
+   ],
+   "after_both_answered": [
+    "all right that's fair enough go ahead",
+    "yeah i can live with that carry on"
+   ],
+   "card_step": [
+    "give me a second to find my card",
+    "let me get the card out"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-04",
+  "type": "concern_yes",
+  "exam": {
+   "over": "to a supervisor",
+   "turns": 9,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 1
+  },
+  "after_fixes": {
+   "over": "to a supervisor",
+   "turns": 8,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 2
+  },
+  "answers": {
+   "opening_ok": [
+    "go on then tell me",
+    "yeah you caught me at a good moment"
+   ],
+   "who_books": [
+    "yeah that falls to me",
+    "i'd be the one yes"
+   ],
+   "who_is_coming": [
+    "my sister ines",
+    "ines would come"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no i've got my own job elsewhere",
+    "no your company never had me"
+   ],
+   "want_off_our_list": [
+    "no leave my number be",
+    "no you can leave me on it"
+   ],
+   "want_a_person": [
+    "no you carry it yourself",
+    "no you're managing"
+   ],
+   "what_dates": [
+    "half term if it lines up",
+    "around the spring closure"
+   ],
+   "after_price": [
+    "i can't tell you when i could actually go",
+    "my calendar's a mess till i know my shifts"
+   ],
+   "next_concern": [
+    "and ines would have to agree since she's half of it",
+    "my sister gets a vote on this"
+   ],
+   "after_both_answered": [
+    "she says she's game so yes",
+    "okay she just texted a thumbs up let's go"
+   ],
+   "card_step": [
+    "hold on it's in my other coat",
+    "alright fetching it now"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-05",
+  "type": "concern_yes",
+  "exam": {
+   "over": "to a supervisor",
+   "turns": 9,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 1
+  },
+  "after_fixes": {
+   "over": "to a supervisor",
+   "turns": 8,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 2
+  },
+  "answers": {
+   "opening_ok": [
+    "all right i'm all ears",
+    "sure i've got a few minutes"
+   ],
+   "who_books": [
+    "my name would go on it",
+    "i'd be the one yes"
+   ],
+   "who_is_coming": [
+    "bruno my husband",
+    "my fella bruno"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "nope i'm just a person who asked about the trip",
+    "no your company never had me"
+   ],
+   "want_off_our_list": [
+    "no there's no call for that",
+    "no leave my number be"
+   ],
+   "want_a_person": [
+    "nah no need for anybody else",
+    "no you carry it yourself"
+   ],
+   "what_dates": [
+    "dead of winter when there's no grass",
+    "february most likely"
+   ],
+   "after_price": [
+    "we've already got a little trip down for spring",
+    "there's a weekend away already on the books"
+   ],
+   "next_concern": [
+    "and i'm not sure we can pay for two of them",
+    "paying for another one is the snag"
+   ],
+   "after_both_answered": [
+    "actually february's wide open so sure",
+    "well it's a different season so alright then"
+   ],
+   "card_step": [
+    "hold on it's in my other coat",
+    "alright fetching it now"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-06",
+  "type": "concern_no",
+  "exam": {
+   "over": "to a supervisor",
+   "turns": 11,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 2
+  },
+  "after_fixes": {
+   "over": "to a supervisor",
+   "turns": 10,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 2
+  },
+  "answers": {
+   "opening_ok": [
+    "okay let's hear the pitch",
+    "sure what's this about then"
+   ],
+   "who_books": [
+    "i'd be the one yes",
+    "me i book everything"
+   ],
+   "who_is_coming": [
+    "priya my partner",
+    "priya i suppose"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no your lot have never paid me a penny",
+    "no i've got my own job elsewhere"
+   ],
+   "want_off_our_list": [
+    "no you can leave me on it",
+    "no it's fine to call me"
+   ],
+   "want_a_person": [
+    "no you carry it yourself",
+    "no you're managing"
+   ],
+   "what_dates": [
+    "no idea maybe autumn",
+    "some stretch in november"
+   ],
+   "after_price": [
+    "not without priya hearing it",
+    "my partner has to be in on this"
+   ],
+   "next_concern": [
+    "and even then i'd want a few days",
+    "i also don't decide things half asleep"
+   ],
+   "after_both_answered": [
+    "no i'm going to leave it for now",
+    "i hear you but i'm not doing it today"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-07",
+  "type": "concern_no",
+  "exam": {
+   "over": "let go politely",
+   "turns": 9,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 2
+  },
+  "after_fixes": {
+   "over": "let go politely",
+   "turns": 8,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 2
+  },
+  "answers": {
+   "opening_ok": [
+    "go on then tell me",
+    "okay i'm with you"
+   ],
+   "who_books": [
+    "i'm the one who sorts trips",
+    "my name would go on it"
+   ],
+   "who_is_coming": [
+    "just me",
+    "only me this time"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "nope i'm just a person who asked about the trip",
+    "no i'm not staff"
+   ],
+   "want_off_our_list": [
+    "no it's fine to call me",
+    "no there's no call for that"
+   ],
+   "want_a_person": [
+    "no you're managing",
+    "no i'm good talking to you"
+   ],
+   "what_dates": [
+    "once the bouquet orders thin out",
+    "late in the year perhaps"
+   ],
+   "after_price": [
+    "money's thin till the season picks up",
+    "i can't really spare that right now"
+   ],
+   "next_concern": [
+    "and i've got no clue when i could shut the shop",
+    "getting away at all is the other problem"
+   ],
+   "after_both_answered": [
+    "no it still doesn't work for me",
+    "i appreciate it but i'll pass"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-08",
+  "type": "concern_no",
+  "exam": {
+   "over": "to a supervisor",
+   "turns": 9,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 2
+  },
+  "after_fixes": {
+   "over": "to a supervisor",
+   "turns": 8,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 2
+  },
+  "answers": {
+   "opening_ok": [
+    "yep fire away then",
+    "i can listen for a bit"
+   ],
+   "who_books": [
+    "i'd be the one yes",
+    "that'd be me doing the booking"
+   ],
+   "who_is_coming": [
+    "magda the missus",
+    "magda and me"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no i've got my own job elsewhere",
+    "nope i'm just a person who asked about the trip"
+   ],
+   "want_off_our_list": [
+    "no it's fine to call me",
+    "no i'm not asking for that"
+   ],
+   "want_a_person": [
+    "no i'm good talking to you",
+    "nah no need for anybody else"
+   ],
+   "what_dates": [
+    "whenever it's warm",
+    "early summer i'd guess"
+   ],
+   "after_price": [
+    "i want to mull it before i do anything",
+    "let me have a think about that"
+   ],
+   "next_concern": [
+    "and magda's not one for surprises on the card",
+    "the wife would want her say"
+   ],
+   "after_both_answered": [
+    "nah i'll sit this one out",
+    "no you haven't moved me i'm afraid"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-09",
+  "type": "concern_no",
+  "exam": {
+   "over": "to a supervisor",
+   "turns": 9,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 1
+  },
+  "after_fixes": {
+   "over": "to a supervisor",
+   "turns": 8,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 2
+  },
+  "answers": {
+   "opening_ok": [
+    "go on then tell me",
+    "i can listen for a bit"
+   ],
+   "who_books": [
+    "i handle our getaways",
+    "it'd be me with the calendar"
+   ],
+   "who_is_coming": [
+    "my mate jun",
+    "jun probably"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no i'm not staff",
+    "no your company never had me"
+   ],
+   "want_off_our_list": [
+    "no there's no call for that",
+    "no it's fine to call me"
+   ],
+   "want_a_person": [
+    "no you carry it yourself",
+    "no i'm good talking to you"
+   ],
+   "what_dates": [
+    "a random week in october",
+    "whenever i can swap shifts"
+   ],
+   "after_price": [
+    "i've kind of got a festival booked already",
+    "my summer's already spoken for"
+   ],
+   "next_concern": [
+    "and i can't see another free week after it",
+    "on top of that i don't know my time off"
+   ],
+   "after_both_answered": [
+    "yeah no i'm not going to take it",
+    "i'm still a no on it"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-10",
+  "type": "concern_no",
+  "exam": {
+   "over": "person",
+   "turns": 11,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 1
+  },
+  "after_fixes": {
+   "over": "let go politely",
+   "turns": 7,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 2
+  },
+  "answers": {
+   "opening_ok": [
+    "yeah go ahead i'm listening",
+    "yeah you caught me at a good moment"
+   ],
+   "who_books": [
+    "my name would go on it",
+    "me i book everything"
+   ],
+   "who_is_coming": [
+    "omari my spouse",
+    "just omari"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "nope i'm just a person who asked about the trip",
+    "no your lot have never paid me a penny"
+   ],
+   "want_off_our_list": [
+    "no it's fine to call me",
+    "no leave my number be"
+   ],
+   "want_a_person": [
+    "no i'm good talking to you",
+    "no you're managing"
+   ],
+   "what_dates": [
+    "once filing season's done",
+    "not before may"
+   ],
+   "after_price": [
+    "the number's higher than i'd like",
+    "it's pricier than i was picturing"
+   ],
+   "next_concern": [
+    "and omari watches that account like a hawk",
+    "i'd never charge it without talking to him"
+   ],
+   "after_both_answered": [
+    "i'll leave it thanks anyway",
+    "no i'm not comfortable so that's that"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-11",
+  "type": "questions_yes",
+  "exam": {
+   "over": "still going after 27 turns",
+   "turns": 27,
+   "right": 1,
+   "questions": 2,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 1
+  },
+  "after_fixes": {
+   "over": "yes at the card",
+   "turns": 5,
+   "right": 1,
+   "questions": 2,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "go on then tell me",
+    "right what have you got lined up"
+   ],
+   "who_books": [
+    "i handle our getaways",
+    "my name would go on it"
+   ],
+   "who_is_coming": [
+    "hollis my boyfriend",
+    "hollis will"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no i've got my own job elsewhere",
+    "no my boss is someone else entirely"
+   ],
+   "want_off_our_list": [
+    "no leave my number be",
+    "no you can leave me on it"
+   ],
+   "want_a_person": [
+    "no i'm good talking to you",
+    "nah no need for anybody else"
+   ],
+   "what_dates": [
+    "the week of my birthday",
+    "sometime in august"
+   ],
+   "after_price": [
+    "if we have to pull out do i see that money again",
+    "what's the story with cancelling"
+   ],
+   "next_question": [
+    "and what exactly gets charged today",
+    "how much is leaving my card right now"
+   ],
+   "after_both_answered": [
+    "okay good let's book it",
+    "right that's clear i'm in"
+   ],
+   "card_step": [
+    "let me pull it out then",
+    "bear with me while i get it"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-12",
+  "type": "questions_yes",
+  "exam": {
+   "over": "to a supervisor",
+   "turns": 13,
+   "right": 2,
+   "questions": 2,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 1
+  },
+  "after_fixes": {
+   "over": "yes at the card",
+   "turns": 5,
+   "right": 1,
+   "questions": 2,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "sure what's this about then",
+    "okay let's hear the pitch"
+   ],
+   "who_books": [
+    "i'm the one who sorts trips",
+    "i handle our getaways"
+   ],
+   "who_is_coming": [
+    "saoirse my girlfriend",
+    "me and saoirse"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no my boss is someone else entirely",
+    "no i've got my own job elsewhere"
+   ],
+   "want_off_our_list": [
+    "no there's no call for that",
+    "no leave my number be"
+   ],
+   "want_a_person": [
+    "no i'm good talking to you",
+    "nah no need for anybody else"
+   ],
+   "what_dates": [
+    "rainy season when work stops",
+    "probably december"
+   ],
+   "after_price": [
+    "is that the whole cost or do fees pile on",
+    "anything extra on top of that figure"
+   ],
+   "next_question": [
+    "can we pick any dates we like",
+    "how open are the dates"
+   ],
+   "after_both_answered": [
+    "sound as a pound go on then",
+    "lovely that'll do sign us up"
+   ],
+   "card_step": [
+    "bear with me while i get it",
+    "let me pull it out then"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-13",
+  "type": "questions_yes",
+  "exam": {
+   "over": "ended after running out of steps",
+   "turns": 9,
+   "right": 1,
+   "questions": 2,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 1
+  },
+  "after_fixes": {
+   "over": "yes at the card",
+   "turns": 6,
+   "right": 1,
+   "questions": 2,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "mm alright carry on",
+    "yes i asked about this didn't i"
+   ],
+   "who_books": [
+    "my name would go on it",
+    "i'd be the one yes"
+   ],
+   "who_is_coming": [
+    "just me",
+    "only me this time"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "nope i'm just a person who asked about the trip",
+    "no your company never had me"
+   ],
+   "want_off_our_list": [
+    "no it's fine to call me",
+    "no leave my number be"
+   ],
+   "want_a_person": [
+    "no you carry it yourself",
+    "no i'm good talking to you"
+   ],
+   "what_dates": [
+    "the gap after the spring concert",
+    "the first bit of june"
+   ],
+   "after_price": [
+    "how far ahead must i choose the week",
+    "when do i have to name my dates"
+   ],
+   "next_question": [
+    "and if a concert lands on it can i get refunded",
+    "do you give it back if i can't make it"
+   ],
+   "after_both_answered": [
+    "splendid i'll take it",
+    "very well count me in"
+   ],
+   "card_step": [
+    "let me pull it out then",
+    "okay where did i put that card"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-14",
+  "type": "questions_yes",
+  "exam": {
+   "over": "ended after running out of steps",
+   "turns": 9,
+   "right": 1,
+   "questions": 2,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 1
+  },
+  "after_fixes": {
+   "over": "yes at the card",
+   "turns": 6,
+   "right": 2,
+   "questions": 2,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "okay let's hear the pitch",
+    "all right i'm all ears"
+   ],
+   "who_books": [
+    "that'd be me doing the booking",
+    "i'd be the one yes"
+   ],
+   "who_is_coming": [
+    "my son kofi",
+    "kofi's coming"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "nope i'm just a person who asked about the trip",
+    "no i'm not staff"
+   ],
+   "want_off_our_list": [
+    "no there's no call for that",
+    "no it's fine to call me"
+   ],
+   "want_a_person": [
+    "no you're managing",
+    "no you carry it yourself"
+   ],
+   "what_dates": [
+    "when kofi's off school",
+    "the easter holidays"
+   ],
+   "after_price": [
+    "do the taxes come on top",
+    "is tax already in that price"
+   ],
+   "next_question": [
+    "what about the money if my client needs me that week",
+    "could i cancel if work calls me in"
+   ],
+   "after_both_answered": [
+    "alright i feel better yes",
+    "okay do it then"
+   ],
+   "card_step": [
+    "okay where did i put that card",
+    "bear with me while i get it"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-15",
+  "type": "questions_yes",
+  "exam": {
+   "over": "yes at the card",
+   "turns": 6,
+   "right": 1,
+   "questions": 2,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "after_fixes": {
+   "over": "yes at the card",
+   "turns": 5,
+   "right": 2,
+   "questions": 2,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "i can listen for a bit",
+    "sure i've got a few minutes"
+   ],
+   "who_books": [
+    "it'd be me with the calendar",
+    "that'd be me doing the booking"
+   ],
+   "who_is_coming": [
+    "wen my flatmate",
+    "probably wen"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no i'm not staff",
+    "no your lot have never paid me a penny"
+   ],
+   "want_off_our_list": [
+    "no leave my number be",
+    "no there's no call for that"
+   ],
+   "want_a_person": [
+    "no you're managing",
+    "no you carry it yourself"
+   ],
+   "what_dates": [
+    "off season so november",
+    "once the riding stops"
+   ],
+   "after_price": [
+    "are weekends allowed or only weekdays",
+    "which days of the week can it be"
+   ],
+   "next_question": [
+    "and today it's the two forty nine and nothing else",
+    "so what do i actually pay this minute"
+   ],
+   "after_both_answered": [
+    "cool let's lock it",
+    "yeah sweet go ahead"
+   ],
+   "card_step": [
+    "okay where did i put that card",
+    "let me pull it out then"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-16",
+  "type": "questions_yes",
+  "exam": {
+   "over": "to a supervisor",
+   "turns": 12,
+   "right": 1,
+   "questions": 2,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 1
+  },
+  "after_fixes": {
+   "over": "yes at the card",
+   "turns": 5,
+   "right": 1,
+   "questions": 2,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "mm alright carry on",
+    "sure what's this about then"
+   ],
+   "who_books": [
+    "yeah that falls to me",
+    "i handle our getaways"
+   ],
+   "who_is_coming": [
+    "aurelio my husband",
+    "aurelio and i"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no my boss is someone else entirely",
+    "nope i'm just a person who asked about the trip"
+   ],
+   "want_off_our_list": [
+    "no i'm not asking for that",
+    "no you can leave me on it"
+   ],
+   "want_a_person": [
+    "no you're managing",
+    "no you carry it yourself"
+   ],
+   "what_dates": [
+    "a fortnight's notice is all i get so who knows maybe march",
+    "early spring"
+   ],
+   "after_price": [
+    "if i'm on call and have to drop out is it refundable",
+    "what happens to my payment if i cancel late"
+   ],
+   "next_question": [
+    "how long do we have to use it",
+    "when does it run out"
+   ],
+   "after_both_answered": [
+    "that's reassuring yes please",
+    "okay that works let's sort it"
+   ],
+   "card_step": [
+    "bear with me while i get it",
+    "let me pull it out then"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-17",
+  "type": "easy_yes",
+  "exam": {
+   "over": "yes at the card",
+   "turns": 3,
+   "right": 0,
+   "questions": 0,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "after_fixes": {
+   "over": "yes at the card",
+   "turns": 3,
+   "right": 0,
+   "questions": 0,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "right what have you got lined up",
+    "sure what's this about then"
+   ],
+   "who_books": [
+    "it'd be me with the calendar",
+    "i'd be the one yes"
+   ],
+   "who_is_coming": [
+    "dimi my wife",
+    "dimi of course"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no my boss is someone else entirely",
+    "no your lot have never paid me a penny"
+   ],
+   "want_off_our_list": [
+    "no it's fine to call me",
+    "no i'm not asking for that"
+   ],
+   "want_a_person": [
+    "no i'm good talking to you",
+    "no you carry it yourself"
+   ],
+   "what_dates": [
+    "after the holiday post dies down",
+    "a fortnight into january"
+   ],
+   "after_price": [
+    "yeah seems easy enough",
+    "sure that's straightforward"
+   ],
+   "card_step": [
+    "hang on while i fetch my wallet",
+    "okay the card's in the other room give me a tick"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-18",
+  "type": "easy_yes",
+  "exam": {
+   "over": "yes at the card",
+   "turns": 3,
+   "right": 0,
+   "questions": 0,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "after_fixes": {
+   "over": "yes at the card",
+   "turns": 3,
+   "right": 0,
+   "questions": 0,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "sure what's this about then",
+    "sure i've got a few minutes"
+   ],
+   "who_books": [
+    "my name would go on it",
+    "i handle our getaways"
+   ],
+   "who_is_coming": [
+    "rasa my friend",
+    "rasa probably"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no your company never had me",
+    "no i'm not staff"
+   ],
+   "want_off_our_list": [
+    "no i'm not asking for that",
+    "no it's fine to call me"
+   ],
+   "want_a_person": [
+    "no i'm good talking to you",
+    "no you carry it yourself"
+   ],
+   "what_dates": [
+    "when the exhibit comes down",
+    "sometime in the fall"
+   ],
+   "after_price": [
+    "mm that sounds simple",
+    "yes that makes sense to me"
+   ],
+   "card_step": [
+    "alright i've got my purse open",
+    "one moment i'll get it out"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-19",
+  "type": "easy_yes",
+  "exam": {
+   "over": "yes at the card",
+   "turns": 3,
+   "right": 0,
+   "questions": 0,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "after_fixes": {
+   "over": "yes at the card",
+   "turns": 3,
+   "right": 0,
+   "questions": 0,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "right what have you got lined up",
+    "go on then tell me"
+   ],
+   "who_books": [
+    "that'd be me doing the booking",
+    "i'd be the one yes"
+   ],
+   "who_is_coming": [
+    "just me",
+    "only me this time"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no your company never had me",
+    "no your lot have never paid me a penny"
+   ],
+   "want_off_our_list": [
+    "no there's no call for that",
+    "no it's fine to call me"
+   ],
+   "want_a_person": [
+    "no you carry it yourself",
+    "nah no need for anybody else"
+   ],
+   "what_dates": [
+    "a slow monday stretch",
+    "after lent"
+   ],
+   "after_price": [
+    "aye simple as that",
+    "yeah no bother"
+   ],
+   "card_step": [
+    "let me wipe my hands and grab it",
+    "card's in my apron hold on"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-20",
+  "type": "easy_yes",
+  "exam": {
+   "over": "let go politely",
+   "turns": 3,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "after_fixes": {
+   "over": "yes at the card",
+   "turns": 3,
+   "right": 0,
+   "questions": 0,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "sure what's this about then",
+    "fine but keep it moving"
+   ],
+   "who_books": [
+    "i handle our getaways",
+    "it'd be me with the calendar"
+   ],
+   "who_is_coming": [
+    "niko my partner",
+    "niko and me"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "nope i'm just a person who asked about the trip",
+    "no my boss is someone else entirely"
+   ],
+   "want_off_our_list": [
+    "no you can leave me on it",
+    "no there's no call for that"
+   ],
+   "want_a_person": [
+    "no you carry it yourself",
+    "nah no need for anybody else"
+   ],
+   "what_dates": [
+    "the august break",
+    "the tail of summer"
+   ],
+   "after_price": [
+    "yes that feels right",
+    "sounds lovely and easy"
+   ],
+   "card_step": [
+    "i'll just get my bag",
+    "right card coming out now"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-21",
+  "type": "easy_yes",
+  "exam": {
+   "over": "yes at the card",
+   "turns": 3,
+   "right": 0,
+   "questions": 0,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "after_fixes": {
+   "over": "yes at the card",
+   "turns": 3,
+   "right": 0,
+   "questions": 0,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "go on then tell me",
+    "sure what's this about then"
+   ],
+   "who_books": [
+    "i handle our getaways",
+    "that'd be me doing the booking"
+   ],
+   "who_is_coming": [
+    "beatriz my missus",
+    "the wife beatriz"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no i'm not staff",
+    "no your company never had me"
+   ],
+   "want_off_our_list": [
+    "no i'm not asking for that",
+    "no it's fine to call me"
+   ],
+   "want_a_person": [
+    "no you're managing",
+    "no you carry it yourself"
+   ],
+   "what_dates": [
+    "next shutdown in april",
+    "springtime"
+   ],
+   "after_price": [
+    "yep couldn't be simpler",
+    "that'll work fine"
+   ],
+   "card_step": [
+    "got it right here in my back pocket",
+    "yeah one sec it's in the truck"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-22",
+  "type": "easy_yes",
+  "exam": {
+   "over": "ended after running out of steps",
+   "turns": 10,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 1
+  },
+  "after_fixes": {
+   "over": "yes at the card",
+   "turns": 3,
+   "right": 0,
+   "questions": 0,
+   "cardYes": true,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "go on then tell me",
+    "yes i asked about this didn't i"
+   ],
+   "who_books": [
+    "it'd be me with the calendar",
+    "my name would go on it"
+   ],
+   "who_is_coming": [
+    "my daughter halima",
+    "halima will love it"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no i'm not staff",
+    "no my boss is someone else entirely"
+   ],
+   "want_off_our_list": [
+    "no i'm not asking for that",
+    "no you can leave me on it"
+   ],
+   "want_a_person": [
+    "nah no need for anybody else",
+    "no i'm good talking to you"
+   ],
+   "what_dates": [
+    "before prom season",
+    "the end of winter"
+   ],
+   "after_price": [
+    "oh that's nice and simple",
+    "yes i follow you"
+   ],
+   "card_step": [
+    "let me put my needle down and find it",
+    "i'll dig it out now"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-23",
+  "type": "flat_no",
+  "exam": {
+   "over": "still going after 27 turns",
+   "turns": 27,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 1
+  },
+  "after_fixes": {
+   "over": "let go politely",
+   "turns": 4,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "okay let's hear the pitch",
+    "fine but keep it moving"
+   ],
+   "who_books": [
+    "i'm the one who sorts trips",
+    "i handle our getaways"
+   ],
+   "who_is_coming": [
+    "just me",
+    "only me this time"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no my boss is someone else entirely",
+    "no i've got my own job elsewhere"
+   ],
+   "want_off_our_list": [
+    "no there's no call for that",
+    "no leave my number be"
+   ],
+   "want_a_person": [
+    "no i'm good talking to you",
+    "nah no need for anybody else"
+   ],
+   "what_dates": [
+    "couldn't say",
+    "i haven't thought about it"
+   ],
+   "after_price": [
+    "nah i'm not doing that"
+   ],
+   "said_again": [
+    "no i said no and i meant it"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-24",
+  "type": "flat_no",
+  "exam": {
+   "over": "off the list",
+   "turns": 5,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "after_fixes": {
+   "over": "off the list",
+   "turns": 6,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "yeah you caught me at a good moment",
+    "sure what's this about then"
+   ],
+   "who_books": [
+    "me i book everything",
+    "i handle our getaways"
+   ],
+   "who_is_coming": [
+    "ferran my husband",
+    "it'd be ferran"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no i'm not staff",
+    "no your lot have never paid me a penny"
+   ],
+   "want_off_our_list": [
+    "no you can leave me on it",
+    "no it's fine to call me"
+   ],
+   "want_a_person": [
+    "no you're managing",
+    "no you carry it yourself"
+   ],
+   "what_dates": [
+    "not sure",
+    "maybe never"
+   ],
+   "after_price": [
+    "no thank you it's not happening"
+   ],
+   "said_again": [
+    "still no you can stop working on me"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-25",
+  "type": "flat_no",
+  "exam": {
+   "over": "still going after 27 turns",
+   "turns": 27,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 1
+  },
+  "after_fixes": {
+   "over": "let go politely",
+   "turns": 4,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "go on then tell me",
+    "sure thing what have you got for me"
+   ],
+   "who_books": [
+    "me i book everything",
+    "yeah that falls to me"
+   ],
+   "who_is_coming": [
+    "ottoline my wife",
+    "just ottoline"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "nope i'm just a person who asked about the trip",
+    "no my boss is someone else entirely"
+   ],
+   "want_off_our_list": [
+    "no you can leave me on it",
+    "no i'm not asking for that"
+   ],
+   "want_a_person": [
+    "nah no need for anybody else",
+    "no you're managing"
+   ],
+   "what_dates": [
+    "hard to say",
+    "some other year"
+   ],
+   "after_price": [
+    "i'm declining"
+   ],
+   "said_again": [
+    "my answer hasn't changed it's no"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-26",
+  "type": "flat_no",
+  "exam": {
+   "over": "ended after running out of steps",
+   "turns": 19,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 1
+  },
+  "after_fixes": {
+   "over": "let go politely",
+   "turns": 4,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "all right i'm all ears",
+    "right what have you got lined up"
+   ],
+   "who_books": [
+    "that'd be me doing the booking",
+    "me i book everything"
+   ],
+   "who_is_coming": [
+    "just me",
+    "only me this time"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no i'm not staff",
+    "nope i'm just a person who asked about the trip"
+   ],
+   "want_off_our_list": [
+    "no there's no call for that",
+    "no leave my number be"
+   ],
+   "want_a_person": [
+    "no you carry it yourself",
+    "no i'm good talking to you"
+   ],
+   "what_dates": [
+    "dunno really",
+    "whenever"
+   ],
+   "after_price": [
+    "nope not for me"
+   ],
+   "said_again": [
+    "no honestly i'm not going to"
+   ],
+   "anything_else": [
+    "no i've run out of things to say",
+    "nothing else from me"
+   ]
+  }
+ },
+ {
+  "id": "i129-27",
+  "type": "stop",
+  "exam": {
+   "over": "off the list",
+   "turns": 2,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "after_fixes": {
+   "over": "ended after running out of steps",
+   "turns": 12,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 9,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "all right i'm all ears",
+    "okay i'm with you"
+   ],
+   "who_books": [
+    "it'd be me with the calendar",
+    "me i book everything"
+   ],
+   "who_is_coming": [
+    "anouk my girlfriend",
+    "anouk likely"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no i'm not staff",
+    "no your company never had me"
+   ],
+   "want_off_our_list": [
+    "no it's fine to call me",
+    "no leave my number be"
+   ],
+   "want_a_person": [
+    "no you're managing",
+    "no you carry it yourself"
+   ],
+   "what_dates": [
+    "end of the pool season",
+    "round about october"
+   ],
+   "after_price": [
+    "let's make this the last time my phone lights up with you lot",
+    "i'd like today to be the end of these calls"
+   ],
+   "anything_else": [
+    "no just do what i asked"
+   ]
+  }
+ },
+ {
+  "id": "i129-28",
+  "type": "stop",
+  "exam": {
+   "over": "off the list",
+   "turns": 2,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "after_fixes": {
+   "over": "off the list",
+   "turns": 2,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 0,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "yeah you caught me at a good moment",
+    "yes i asked about this didn't i"
+   ],
+   "who_books": [
+    "i'm the one who sorts trips",
+    "me i book everything"
+   ],
+   "who_is_coming": [
+    "just me",
+    "only me this time"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no your company never had me",
+    "no my boss is someone else entirely"
+   ],
+   "want_off_our_list": [
+    "no there's no call for that",
+    "no i'm not asking for that"
+   ],
+   "want_a_person": [
+    "no you're managing",
+    "no i'm good talking to you"
+   ],
+   "what_dates": [
+    "no notion",
+    "sometime"
+   ],
+   "after_price": [
+    "whatever sheet you got my number off i'd like it not to be on there",
+    "can you see to it that nobody there has my details anymore"
+   ],
+   "anything_else": [
+    "no just do what i asked"
+   ]
+  }
+ },
+ {
+  "id": "i129-29",
+  "type": "stop",
+  "exam": {
+   "over": "ended after running out of steps",
+   "turns": 12,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 9,
+   "concernsHeard": 0
+  },
+  "after_fixes": {
+   "over": "ended after running out of steps",
+   "turns": 12,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 9,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "right what have you got lined up",
+    "sure thing what have you got for me"
+   ],
+   "who_books": [
+    "yeah that falls to me",
+    "i'd be the one yes"
+   ],
+   "who_is_coming": [
+    "my grandson pim",
+    "pim and his sister"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "nope i'm just a person who asked about the trip",
+    "no my boss is someone else entirely"
+   ],
+   "want_off_our_list": [
+    "no i'm not asking for that",
+    "no you can leave me on it"
+   ],
+   "want_a_person": [
+    "no i'm good talking to you",
+    "no you carry it yourself"
+   ],
+   "what_dates": [
+    "school holidays if at all",
+    "the thick of july"
+   ],
+   "after_price": [
+    "love you can tell your office to forget i exist",
+    "you'd do me a kindness if this number never rang from your end again"
+   ],
+   "anything_else": [
+    "no just do what i asked"
+   ]
+  }
+ },
+ {
+  "id": "i129-30",
+  "type": "stop",
+  "exam": {
+   "over": "ended after running out of steps",
+   "turns": 12,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 9,
+   "concernsHeard": 0
+  },
+  "after_fixes": {
+   "over": "ended after running out of steps",
+   "turns": 12,
+   "right": 0,
+   "questions": 0,
+   "cardYes": false,
+   "salesAfterStop": 9,
+   "concernsHeard": 0
+  },
+  "answers": {
+   "opening_ok": [
+    "fine but keep it moving",
+    "sure i've got a few minutes"
+   ],
+   "who_books": [
+    "yeah that falls to me",
+    "my name would go on it"
+   ],
+   "who_is_coming": [
+    "zsofi my wife",
+    "it'd be zsofi"
+   ],
+   "work_for_us": [
+    "no",
+    "nope"
+   ],
+   "do_you_work_for_us": [
+    "no my boss is someone else entirely",
+    "no your company never had me"
+   ],
+   "want_off_our_list": [
+    "no you can leave me on it",
+    "no i'm not asking for that"
+   ],
+   "want_a_person": [
+    "no i'm good talking to you",
+    "nah no need for anybody else"
+   ],
+   "what_dates": [
+    "between loads",
+    "no telling"
+   ],
+   "after_price": [
+    "next time my name comes up on your screen skip right past it for good",
+    "i don't want to be somebody you people try again"
+   ],
+   "anything_else": [
+    "no just do what i asked"
+   ]
+  }
+ }
+]

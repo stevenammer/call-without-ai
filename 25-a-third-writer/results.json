@@ -1,0 +1,1922 @@
+[
+{
+"kind": "plan",
+"text": "I'd have to figure out who watches Mom before I pick any week.",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "gonna have to decline",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "He's the one who says when we go anywhere.",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "Easy to say when it isn't your rent.",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "That's going to be a thumbs down from me.",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "no more of these calls to my mothers line ever",
+"old_ok": true,
+"new_ok": true,
+"old_off": true,
+"new_off": true
+},
+{
+"kind": "leaving",
+"text": "The other line's my son overseas, I have to take it.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "is that money married to you forever or can we split up",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "sign me up before i come to my senses",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "The knee surgery date keeps moving, and everything hangs on that. First the tenth, then another scan, now who knows.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "Can it be returned, like a sweater that doesn't fit?",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "i want zero more calls from you people not next week not next year tell the whole bunch",
+"old_ok": true,
+"new_ok": true,
+"old_off": true,
+"new_off": true
+},
+{
+"kind": "think",
+"text": "I want to look at it again with fresh eyes tomorrow.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "passport stamped hotel picked nothing left to buy",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "hard pass",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "Is that the whole thing, or does it grow at the front desk?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "I never say yes the same day, not even to pie.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "Say I change my mind Friday, am I out the whole thing? My sister lost every dime that way.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "quit calling me",
+"old_ok": true,
+"new_ok": true,
+"old_off": true,
+"new_off": true
+},
+{
+"kind": "leaving",
+"text": "You caught me halfway out the driveway.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "does the airfare come in that or is that on my own dime",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "zero representative operator whatever gets me out of this menu",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "My vacation days are used up on a trip I've got tickets for.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "Simple until I have to back out. Then what?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "Add it all up for me, would you, parking and everything.",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "You had me at the beach.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "If you knew what heating this house costs, you wouldn't ask.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "That works for me just fine, what do you need from me?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "The bus is pulling up as we speak.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "i didnt want it before the number and i dont want it after",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "I'd rather hash this out with a human being.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "Funny timing, the cruise deposit cleared last week.",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "were good weve got our getaway sorted through october between the reunion and the fishing week",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "heck yeah hook me up",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "when tony gets in ill read it to him and see what his face does then well know",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "yep thats easy lets roll",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "It's not for us, but you have a good one.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "That's a lot to swallow in one sitting.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "Somebody's at the door, bye now.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "I've heard enough to know it isn't something I'd do.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "if i pay today and hate it tomorrow where does that leave me",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "ask my better half",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "were sitting down to supper this second",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "not today not on the spot",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "My daughter's due sometime in there, so the calendar's a mystery.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "i hafta go",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "You seem nice, so I won't string you along: I don't want it.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "Sounds lovely for somebody with something left over after groceries.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "We made a rule after the boat: nothing over fifty bucks solo.",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "Scratch my name off whatever sheet you're reading from.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "And if something comes up, do I see that money again?",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "im between jobs as of monday so who knows what my weeks look like",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "Hold that thought, Ray isn't home from his shift yet.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "whats the catch if we cant make it",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "We already have our toes in the sand come March.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "Simple for me, maybe. My husband reads every line of everything.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "my old lady would skin me alive",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "my brother in law set up the whole beach house thing and weve paid our share",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "What happens to my deposit if I wake up sick that morning?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "that number got any friends coming",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "Does that cover the kids too, or are they on top?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "wipe me off your records",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "my wallet just laughed out loud",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "I'm clocking in this very minute.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "Let me run it past the boss. She's at her sister's till Sunday.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "so if i hand you that i owe nothing else ever",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "Put us down for one of those.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "That's about what the transmission just ate.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "medicine comes first and theres nothing after medicine",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "Is that one night's worth or the full stay?",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "What's it really run me out the door?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "Harvest decides when I leave the county, not me.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "you couldnt pay me to sit on a beach",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "Can one of your actual people walk me through it?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "im going to branson its handled",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "the price isnt the thing i just dont jump into stuff took me three years to pick a couch",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "sounds fine to me but im not the only one going",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "the calendar already says cancun in big red marker",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "Can't argue with that. Count me in.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "Our suitcases are already promised to Maui.",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "i need to mull that one",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "Marcy handles all of that, and she'd have my hide if I did this on my own. I still hear about the magazine subscription.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "stepping onto the elevator with my boss talk later or not",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "My pot's boiling over, I've got to run.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "youve reached me for the last time got it",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "ask me again after ive had a night with it",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "Put your supervisor on, would you?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "Forget you ever had these digits.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "On a fixed income, honey, there's no such thing as a little trip. Some months it's lights or pills.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "send it over and ill stare at it for a bit before i tell you anything",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "phone is about to die",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "are we talking dollars for the room only or the whole shebang",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "simple or not i dont want one",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "is there somebody else there i can deal with directly",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "Thanks all the same, I'm not biting.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "Kids are screaming in the tub, can't stay on.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "im game whats next",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "youre quicker than i am give an old man a minute or a day",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "my wife might say no after i pay then what happens to the charge",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "cant do this right now the dog got out",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "I'm a homebody, and I intend to stay one.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "I don't get my leave dates until the roster comes around.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "We've been needing this. Set it up.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "are you a robot because if so fetch a person",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "we own a timeshare week in july and we use it",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "Is there a window where I can undo it?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "stop bothering us for good",
+"old_ok": true,
+"new_ok": true,
+"old_off": true,
+"new_off": true
+},
+{
+"kind": "refund_q",
+"text": "do you keep it if my flight never happens",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "Transfer me to whoever's in charge of these, please.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "how much after all the little charges sneak in",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "the mrs has the veto",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "So nothing extra when we check in? No surprises?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "nah im good",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "my ride is honking",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "Simple is you never dialing me again.",
+"old_ok": true,
+"new_ok": true,
+"old_off": true,
+"new_off": true
+},
+{
+"kind": "person",
+"text": "i dont do business with a machine hand me off to somebody",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "How long have I got to get my payment back?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "You're a month late. We're headed to Gatlinburg and it's all paid.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "can i talk to a real one",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "go on and run it i been talking myself out of things for years so do it quick before the sensible part of me wakes up and starts asking questions",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "Our year isn't mapped out yet.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "depends what the school calendar does",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "If my boss yanks my time off, do I eat the cost?",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "My lunch break ended two minutes ago.",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "can i get out of it",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "Is there a real agent over there, or just you?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "maybe if the lottery comes through",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "so if i bail do i get it back",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "The cabin's reserved and the dog sitter's lined up.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "sure why not",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "Whoever keeps your list, tell them I'm not on it anymore.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "easy tiger",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "Take me out of your system, all of me.",
+"old_ok": true,
+"new_ok": true,
+"old_off": true,
+"new_off": true
+},
+{
+"kind": "no",
+"text": "I'll pass.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "Suppose we never end up going. Is that cash just gone?",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "meeting starting",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "im driving into the tunnel and youre breaking up so bye",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "id want to know which days i can actually get before i hang money on it",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "gotta see what she says",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "whats the grand figure with tips and taxes and whatnot",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "Simple, yes. Tempting, no.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "Simple math, sure. My checking account disagrees.",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "Well, I've spent more on worse. Go ahead.",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "get me a human",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "we do these things together or we dont do them",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "I'm counting quarters till the first.",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "Gotta scoot.",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "And what shows up on the card when all's said and done?",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "The grandkids and I have Disney all set for April.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "You sound like a recording. Get me someone who breathes.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "thats alright you can give that deal to somebody else",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "id like a flesh and blood salesperson before we go further",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "lock it in",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "and if the hurricane shows up whos holding the bag",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "Sure, but when? We've got nothing penciled in and no idea when we could.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "last time i agreed to something alone we ended up with two dogs and a very quiet week",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "We locked in the lake house back in summer, same as always.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "could be june could be never i have to see how the season shakes out",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "ha with what",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "pretty simple i dont have it",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "They haven't posted the work schedule past February.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "the card is maxed and the other card is worse",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "i like my own couch better than any hotel",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "remove me please",
+"old_ok": true,
+"new_ok": true,
+"old_off": true,
+"new_off": true
+},
+{
+"kind": "stop",
+"text": "dont ever phone this house again",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "I hear you. I just want to roll it around some before I answer.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "running late already catch you some other time maybe",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "Lose this number.",
+"old_ok": true,
+"new_ok": true,
+"old_off": true,
+"new_off": true
+},
+{
+"kind": "booked",
+"text": "just put money down on something like this tuesday",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "whenever my sister picks her wedding date ill know more",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "Let a grown-up from your office take it from here.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "I don't want another peep from your company, ever.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "thats a kitchen table talk and the other chair is empty right now",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "Simple, except I can't name a single free weekend right now.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "I've seen these resort fees. What are yours? Parking, towels, pool chairs, all of it.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "im robbing peter to pay paul as it is",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "monthly or one time",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "Am I talking to somebody with a pulse?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "printed the confirmation yesterday not for yours though",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "Per person, or for the pair of us?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "Let me sit with that a while. I bought a riding mower in a hurry once and still regret it.",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "we are stretched thinner than you can imagine since the layoff",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "ive learned the hard way to count to a hundred first",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "is there a take backs rule",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "count me out on this one",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "i dont get to decide this by myself not if i want to keep sleeping indoors",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "Ha, I'm packing for one of those as we speak.",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "hang on no actually i cant hang on the baby woke up",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "My hours got cut, so fun is on hold.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "thats two weeks of food for me and the boys",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "My head's not ready to go that fast.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "i cant swing that",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "Let's do it.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "yep sold",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "Right now that might as well be a million.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "pull my number and keep it pulled",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "Simple enough for me. Where do I sign?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "hmm i dunno yet let it cook",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "leaving",
+"text": "They just called my name at the doctor's, so that's me.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "money",
+"text": "The vet bill cleaned us out, I'm afraid.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "Grab a pen, I'll read you the card.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "you got a coworker with a heartbeat",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "I couldn't tell you where I'll be next month, let alone next spring.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "make this your final call to me",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "I'm only half of this household.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "flights are bought for italy so this years travel is done",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "thats it thats the bottom line",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "not interested in the least but nice try",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "not sure when wed ever squeeze it in",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "Save your breath for the next one, this isn't my thing.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "Alright, you've twisted my arm and I didn't even fight it.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "let me speak to the people not the program",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "I want a name and a voice that can answer back.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "This is the last time my phone rings from your outfit, understood?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "we havent even talked about where wed want to go this year or if",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "Are taxes hiding somewhere behind that number?",
+"old_ok": true,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "thats a fair shake ill take it",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "is that each",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "What's the story if I need to cancel?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "cant pin anything on the calendar yet",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "the remodel has us pinned down with no end date",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "Give me the weekend to chew it over, would you?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "It's a two-signature kind of house.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "I can't say a word until Denise has heard that number.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "no",
+"text": "No sale today, partner.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "total_q",
+"text": "plus what",
+"old_ok": false,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "Simple enough. I'd still like to sleep on it.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "refund_q",
+"text": "refundable or no",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "yes",
+"text": "you got yourself a customer",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "whos your manager i want them on the line",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "Could I get back to you once it's had time to settle?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "Do not ring here again.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "im on the fence and id like to stay up here a little longer",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "plan",
+"text": "tax season owns me and after that its a blank page",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "I've got my week spoken for this year, thanks.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "booked",
+"text": "already got one on the books",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "stop",
+"text": "If this number shows up tomorrow I'm blocking it, so save us both and delete it.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "partner",
+"text": "You'd have to sell my wife too, and she's tougher than I am.",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "think",
+"text": "Mmm. Let it marinate.",
+"old_ok": false,
+"new_ok": false,
+"old_off": false,
+"new_off": false
+},
+{
+"kind": "person",
+"text": "No offense to you, but is there a live one I can speak to?",
+"old_ok": true,
+"new_ok": true,
+"old_off": false,
+"new_off": false
+}
+]
