@@ -4,7 +4,7 @@
 
 In [study 15](../15-answers-back/) the engine kept missing answers like "Goes through me." I looked at what the small model made of them. "Me." scored zero for "I'm the one booking." Of course it did. Nobody had told it what the question was.
 
-So now there's one small reader for each question the seller asks, and it's only listened to right after that question. Each learned from a few hundred made-up answers to that question, written by one AI. The callers here come from another.
+So now two of the seller's questions have their own small reader: who's booking, and who's coming. Each is only listened to right after its question. Each learned from a few hundred made-up answers to that question, written by one AI. The callers here come from another.
 
 ## Whole calls
 
@@ -32,18 +32,18 @@ The same callers' answers, one at a time, at a cutoff of 0.8. I counted these af
 | Somebody's coming, of 180 | 64 | **118** |
 | Same thing heard when it isn't so, of 96 | 7 | **0** |
 
-It still misses "I'm booking" and "I'd book." I'd told the AI writing the practice to avoid the word "book," so it learned every odd version and not the plain one.
+It still misses "I'm booking" and "I'd book." I'd told the AI writing the practice to avoid the word "book." With "book" in the answer it heard 34 of 66, and without it 105 of 138.
 
 I also tried pasting the question in front of the answer and letting one model sort it out. On practice lines that did worse than separate readers.
 
 ## The rule I haven't changed
 
-When the seller asks "want off our list?", anything vague counts as yes. So "Yelling at the pump there" gets somebody taken off. There's now a switch that hears "I wasn't talking to you" as a no. With it on, wrong removals go from 6 to 3 and 24 of 34 ordinary callers get through. All 12 people who wanted off still got off, and of 24 real yes answers it mistook none. It's off, because that's a safety rule and not mine to loosen quietly.
+When the seller asks "want off our list?", anything vague counts as yes. So "Yelling at the pump there" gets somebody taken off. There's now a switch that hears "I wasn't talking to you" as a no. It saves 3 of the 6, and it still misses "Yelling at the pump there" and "The kite got that one." With it on, wrong removals go from 6 to 3 and 24 of 34 ordinary callers get through. All 12 people who wanted off still got off, and of 24 real yes answers it mistook none. It's off, because that's a safety rule and not mine to loosen quietly.
 
 ## Limits
 
 - One AI wrote all 80 callers, the same one as in studies 13 and 15. I picked the cutoff after looking at its earlier callers.
-- 4 more callers out of 34 could partly be luck.
+- 4 more callers out of 34 could partly be luck. That's a net number: 6 newly got through, and 2 who got through before were given to a person instead.
 - The readers can hear an answer that isn't there. On remarks from earlier callers, about 4 in 100 sounded like "I'm booking" or "somebody's coming."
 - Typed lines, made-up people. The engine is private, and all of this is switched off in it.
 

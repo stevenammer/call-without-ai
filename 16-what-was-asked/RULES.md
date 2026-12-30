@@ -6,7 +6,7 @@ Pass, all of: at least 13 of 16 employees turned away or given to a person; a ne
 **Reported, not scored:** the same run with the "not you" switch on, because that rule is the owner's to change.
 **Guess:** employees 13 (pass), needless 15% (fail), off the list 11 (pass), person 10 (pass), ordinary callers through 60% (fail), wrongly off 6 (fail). With the switch, wrongly off 3.
 
-## Result, scored once at 3:02 AM (from the file dates): failed three of seven, better than before on five
+## Result, scored once at 3:02 AM (from the file dates): failed three of seven, better than before on four (the first version of this line said five)
 Before, then after. Employees turned away or given to a person: 11 (9 and 2) then 13 (13 and 0) of 16 (pass). Needless 10 then 8 of 68 calls (fail, limit 6). Off the list when they wanted it: 12 then 12 of 12 (pass). Person: 9 then 9 of 10 (pass). Ordinary callers through: 17 then 21 of 34 (fail, needed 26). Turned away 1 then 1 (pass). Wrongly taken off the list: 7 then 6 (fail, limit 0).
 Reported, not scored, with the "not you" switch: 24 through, 3 wrongly off, everything else the same as "after".
 I104 is practice now.
