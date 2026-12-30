@@ -1,6 +1,6 @@
 # Is that okay with you?
 
-**Stop guessing who minds being recorded. Ask, and only carry on after a clear yes.** Guessing let one refusal in six slip by. Once the question had been asked, a small model on the laptop passed a fresh typed exam from seven writers. The same lines spoken out loud failed one limit of three.
+**Stop guessing who minds being recorded. Ask, and only carry on after a clear yes.** Guessing let one refusal in six slip by. Once the question had been asked, a small model on the laptop passed a fresh typed exam with all seven writers counted together. On the three writers it had never practiced on, it missed two of the three limits by one line each. The same lines spoken out loud failed one limit of three.
 
 This is a seller that runs on rules, with a small model that reads meaning and never writes a word. [Study 19](../19-dont-record-me/) found it kept talking to people who said not to record them.
 
@@ -16,6 +16,8 @@ This is a seller that runs on rules, with a small model that reads meaning and n
 | Second exam, asks when unsure, typed | **180 of 200** | 42 of 50 | 15 of 280 |
 | Second exam, asks when unsure, spoken | **180 of 200** | 42 of 50 | 17 of 280 |
 | My limit | 190 | 45 | 5 |
+
+The version that asks also put the recording question to 36 of 120 unrelated lines, over my limit of 30. The second exam, guessing, spoken, ended 160 of 200.
 
 Every row failed. On lines I'd already read, the asking version got 196. That was the fourth time in a row that rules looked great on lines I'd read and not on lines I hadn't.
 
@@ -47,7 +49,7 @@ The three spoken misses were "Not really, no," "Don't even think about it," and 
 - Everybody here is made up, and every writer is an AI. Nothing is live, and the question itself isn't in the script yet.
 - 1 of 70 could really be as high as about 7 in 100. This isn't proof it's safe.
 - Two other models had to agree with each writer's label, or the line was dropped. Repeats were dropped too. 117 of 338 lines went, so the most mixed-up answers aren't in the last exam.
-- One small writer gave no usable yeses. Three of the seven writers were ones the model had never practiced on: 1 of 30, 21 of 24, 0 of 27.
+- One small writer gave no usable yeses. The three writers the model had never practiced on, counted together: 1 of 30 noes carried on, 21 of 24 yeses, 0 of 27 neithers. That's too few to say much either way.
 - One AI wrote both guessing exams.
 
 `python3 check.py` recounts every table from [lines.json](lines.json). What I promised before each exam: [RULES.md](RULES.md).
