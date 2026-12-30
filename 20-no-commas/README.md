@@ -1,6 +1,6 @@
 # opal peaches and all
 
-**Take away the punctuation and it falls apart.** On 80 new callers written the way speech-to-text might print them, 12 of 34 ordinary callers got past the opening checks. With clean punctuation, a similar set got 27.
+**Take away the punctuation and it falls apart.** On 80 new callers written the way speech-to-text might print them, 12 of 34 ordinary callers got past the opening checks. The cleanest comparison is in [study 18](../18-whats-their-name/): the same 34 people got through 32 times with their punctuation, 12 without commas and 8 with no punctuation or capitals. This page asks whether more practice fixes that, on new people.
 
 In [study 18](../18-whats-their-name/) I found out my name rule was leaning on the comma. So the small readers practiced again, this time learning every practice answer three ways: as written, without commas, and with no punctuation or capitals at all. Then I had new callers written with none of it. "opal, peaches and all" becomes "opal peaches and all," which could be a person or a grocery list.
 
@@ -18,11 +18,11 @@ It passed five limits and failed two. The five it passed are partly because it g
 
 ## The other question I had
 
-In [study 17](../17-plain-yes/) nobody without the job ever answered "you don't work for us, right?" with "Yes." Here, ten did, meaning "that's right, I don't." None of them was turned away as an employee. But only 4 of the 10 got as far as the plain follow-up question, so that's still a small test.
+In [study 17](../17-plain-yes/) nobody without the job ever answered "you don't work for us, right?" with "Yes." Here, ten did, meaning "that's right, I don't." None of them was turned away as an employee, but that's not the whole story: 3 got through, 4 went to a person, 1 call ended politely, and 2 were taken off the list by mistake, which is half of the 4 wrong removals. But only 4 of the 10 got as far as the plain follow-up question, so that's still a small test.
 
 ## What a real call looks like
 
-I don't know yet. The speech-to-text in this engine does add punctuation, though not always the right kind. So a real call probably lands somewhere between this page and study 18, and I'm not going to guess where. The next honest step is to say these lines out loud and see what comes back.
+I don't know yet. The speech-to-text in this engine does add punctuation, though not always the right kind. It also mishears words, so a real call could do worse than this page, not just better. The next honest step is to say these lines out loud and see what comes back.
 
 ## Limits
 

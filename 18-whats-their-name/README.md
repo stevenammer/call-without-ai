@@ -22,7 +22,7 @@ Two smaller fixes went in with it: "Just my wife" now counts after an earlier mi
 | Calls with a needless "off our list?", of 68 | 6 | **6** | at most 1 in 10 |
 | Ordinary callers wrongly taken off the list, of 34 | 3 | **3** | 0 |
 
-The employee row looks flat and isn't. Before, 8 were turned away and 7 were dumped on a person. After, it was 14 and 1. Ordinary callers handed to a person they never asked for went from 12 to 1. None of the 8 people travelling alone got through as if somebody were coming, though only a couple of their answers would have tested that.
+The employee row looks flat and isn't. Before, 8 were turned away and 7 were dumped on a person. After, it was 14 and 1. Ordinary callers handed to a person they never asked for went from 12 to 1. None of the 8 people travelling alone got through as if somebody were coming, though only a couple of their answers would have tested that. None got through at all, before or after: today the engine hands solo travellers to a person.
 
 The last row counts ordinary callers. Two more people who hadn't asked were also taken off the list: one travelling alone, and one who had said "I'd rather speak with an actual representative." That makes 5 of the 68 who didn't want off.
 
@@ -36,7 +36,7 @@ These callers are typed, and typed people come with commas. So after scoring, I 
 | No commas | **12** |
 | No punctuation or capitals | **8** |
 
-My name rule was leaning on the comma. On a real phone call, the software that turns speech into text decides whether there is one. The rest get handed to a person, which is the safe way to fail, but it isn't understanding. Everyone who wanted off the list still got off in all three versions, 12 of 12.
+My name rule was leaning on the comma. On a real phone call, the software that turns speech into text decides whether there is one. Most of the rest get handed to a person, which is the safe way to fail, but it isn't understanding. In each rerun, 2 ordinary callers were taken off the list instead. Everyone who wanted off the list still got off in all three versions, 12 of 12.
 
 So read the 27 of 34 as "with clean punctuation," and not as a number for a phone call.
 
@@ -46,7 +46,7 @@ So read the 27 of 34 as "with clean punctuation," and not as a number for a phon
 - **It didn't know Raúl was a name.** My rule only knew letters without accents.
 - **"Don't record me" didn't always work.** With these new parts switched on, that line could get "want off our list?" while the call kept going. I tried six ways of saying it on older copies. The one from 7 PM on December 29 got two wrong, and by midnight it was four. None of my exams had ever tried it. I found it by accident while fixing something else. Then I had 80 refusals written and said each one in two places in the call. The new parts ended the call 66 times out of 160, and the old ones 79. That's a clear fail, and it gets its own study once the fix has met new lines.
 
-All three are fixed in the engine now. None of the fixes has met new callers, so they don't count yet. The version without the new parts ended the call for the six ways I first tried, which turned out to be easy ones.
+All three have been changed in the engine since. The recording one isn't fixed: it failed on new lines in [study 19](../19-dont-record-me/). None of the fixes has met new callers, so they don't count yet. The version without the new parts ended the call for the six ways I first tried, which turned out to be easy ones.
 
 ## Limits
 

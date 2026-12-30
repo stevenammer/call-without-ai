@@ -18,11 +18,13 @@ The older rules, with none of the new parts, ended the call on 89 of the 200.
 
 So it more than doubled, and it still failed three of my four limits. 83% isn't good enough for this. When somebody says no to being recorded, missing one in six is missing one in six.
 
-I also broke something. "Skip the recording, and skip my number from now on" is two requests. The fix heard the first and hung up without doing the second. Before, it had always asked about the list.
+The 16 wrong hang-ups are worth naming. Eight were people who'd said recording was fine ("No, I'm okay being recorded"). Four were people asking for a real person ("Put an actual person on, please, not a tape"). Four had only asked a question ("Are you taping me?"). Of the 40 times somebody asked for a person, 34 got one or an offer of one, down from 38.
+
+I also broke something. "Skip the recording, and skip my number from now on" is two requests. For 9 of the 25 lines like that, in both places, the fix heard the first and hung up without doing the second. Before, it had always asked about the list.
 
 ## Since then
 
-The engine now reads the other half of the sentence by itself, and "No, I don't consent" is on the list of things it understands, where you'd think it would have started. On these same lines it ends the call 180 times out of 200 and catches all 50 of the double requests. That's practice, because I built it by reading what it missed. It needs new lines before it counts.
+The engine now reads the other half of the sentence by itself, and "No, I don't consent" is on the list of things it understands, where you'd think it would have started. On these same lines it ends the call 180 times out of 200 and catches all 50 of the double requests. That's practice, because I built it by reading what it missed, and 180 would still be under my limit of 190. It needs new lines before it counts.
 
 ## Limits
 
