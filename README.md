@@ -29,7 +29,7 @@ More than I expected, but not a call you'd put a real person on. Ordinary code c
 | [23. After the price](23-after-the-price/) | Does it know what you mean right after the price? | Stops 20 of 20 and nobody taken off by mistake, but only 78 of 120 concerns. The same version would have passed on a second writer's lines | **no**, it failed 4 of 7 limits |
 | [24. Past the price](24-past-the-price/) | Can it handle the rest of the call? | 7 of 9 checks missed on 30 callers. It said a flat no back to people as if it were a worry | **no** |
 | [25. A third writer](25-a-third-writer/) | Do the fixes work on somebody new? | Concerns went from 62 to 83 of 120, with none made worse. The limit was 96 | **they help, and it still fails** |
-| [26. About one thing](26-about-one-thing/) | Can rules find the line that answers one question, and admit when there isn't one? | Right 78% and 80% of the time on two new writers, up from 56% and 53%. False claims were 12% and 19% against a limit of 10% | **better, not enough** |
+| [26. About one thing](26-about-one-thing/) | Can rules find the line that answers one question, and admit when there isn't one? | Right 78%, 80% and 76% of the time on three new writers, up from 56%, 53% and 52%. False claims were 12%, 19% and 36% against a limit of 10% | **better, not enough** |
 | [27. The same no](27-the-same-no/) | Does my fix for a flat no hold on new callers? | It let 1 of 8 go properly, and 5 were still being worked at 27 turns. It also missed about a quarter of sideways stops | **no**, I'd taught it wordings |
 
 I had this idea about ten years ago. AI wrote the made-up callers and marked replies. In the call itself, ordinary code picks what to say. No real callers, recordings or customer data were used.
