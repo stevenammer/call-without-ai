@@ -45,7 +45,7 @@ Exam C is 400 new lines, by the writer of exam A, who was told to make the reque
 | **My rules plus the small model, and later fixes** | **57** | **4** | **48** | **13** |
 | My limit | 20 | 6 | 30 | 10 |
 
-The small model still helps: misses fell from half to 28.5%. But most of that is offers, not hand-overs. It misses "Pass me along," "A grown-up," and "I'd rather hear it from the horse's mouth, and you're not the horse."
+Misses fell from 100 to 57, with the small model and my later fixes together. All of it came from more offers: hand-overs went from 47 to 48, and harmless lines got more offers too. It misses "Pass me along," "A grown-up," and "I'd rather hear it from the horse's mouth, and you're not the horse."
 
 ## Limits
 

@@ -1,6 +1,6 @@
 # "Say that again?"
 
-**Practice carried over to a writer it had never seen, which almost nothing else has done.** When a caller asks to hear something again, the engine gave the right answer 70% of the time. After it learned from repeat requests by two other writers, it got 83%.
+**Practice carried over to a writer whose repeat requests it had never seen.** When a caller asks to hear something again, the engine gave the right answer 70% of the time. After it learned from repeat requests by two other writers, it got 83%.
 
 People don't ask twice the way they ask once. "How much is it?" becomes "The lodging amount got lost in traffic noise." The engine had only practiced on first-time questions.
 

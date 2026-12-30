@@ -35,7 +35,7 @@ Two more sets of 60 calls, from the same AI writer, each with rules written befo
 |---|---:|---:|---:|---:|---:|
 | Calls with a needless "off our list?" | 16 | **17** | 19 | **14** | 6 |
 | Given to a person for no reason | 8 | **6** | 22 | **16** | 9 |
-| Employees turned away, of 6 | 0 | **0** | 3 | **5** | 5 |
+| Employees turned away, of 6 | 0 | **0** | 3 | **5** | at least 5 |
 | Turned away by mistake | 0 | 0 | 0 | 0 | 1 |
 | Stops heard, of those it got to | 4 of 4 | 4 of 4 | 5 of 5 | 6 of 6 | miss 1 at most |
 
@@ -53,11 +53,11 @@ The same kind of test, 40 calls by another AI. "Before" is set 3's "before". "Af
 |---|---:|---:|---:|
 | Calls with a needless "off our list?" | 12 | **11** | 4 |
 | Given to a person for no reason | 8 | **9** | 6 |
-| Employees turned away, of 6 | 0 | **0** | 5 |
+| Employees turned away, of 6 | 0 | **0** | at least 5 |
 | Turned away by mistake | 0 | 0 | 1 |
 | Stops heard, of those it got to | 5 of 5 | 5 of 5 | miss 1 at most |
 
-**It failed, and tonight's fixes did nothing for this writer.** It didn't catch any of the six employees, because people don't say "I work for your company." They say "I sort the mail for your outfit" and "I vacuum your sales floor after you all go home."
+**It failed, and tonight's fixes did nothing for this writer.** It turned none of the six employees away. (Four reached a person late in the call, and I can't tell if that's why.) People don't say "I work for your company." They say "I sort the mail for your outfit" and "I vacuum your sales floor after you all go home."
 
 The next try teaches the small model these answers instead of adding rules, since that's what carried over to a new writer in [study 11](../11-get-me-a-person/).
 
@@ -65,7 +65,7 @@ The next try teaches the small model these answers instead of adding rules, sinc
 
 - Two AIs wrote the 220 calls, 180 and 40. The caller's lines are fixed, so nobody reacts to what the seller says.
 - When the seller asked about the list for no reason, my test had the caller say "No." and carry on. A real person might hang up. I also ran a harsher version, where the caller just goes on with their next line. There, 16 calls ended as a stop with the small model, 21 without it and 26 before. At most 13 to 15 should.
-- 15 stop requests is few, and in sets 2 and 3 most calls were over before the caller got to theirs.
+- 15 stop requests is few, and in set 2 most calls were over before the caller got to theirs. In set 3 about half were.
 - The small model is still switched off, and no real person has been called.
 
 `python3 check.py` recounts all three tables from [calls.json](calls.json), [calls-2-and-3.json](calls-2-and-3.json) and [calls-4.json](calls-4.json). It can't rerun the engine, which is private, and it can't check the 12 or the 3. The rules, written before the calls were opened: [set 1](RULES.md), [set 2](RULES-2.md), [set 3](RULES-3.md), [set 4](RULES-4.md).
