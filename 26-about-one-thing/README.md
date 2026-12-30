@@ -18,7 +18,7 @@ The top left number didn't improve. The old version made few false claims on Coh
 
 Each writer made up its own postings, questions and answers. A lot of those answers were wrong. On a practice set by a third model, "Who will I report to?" was paired with a line about standing desks.
 
-So before scoring, another AI answered every question from the posting without seeing the key, and I kept only the questions where the two agreed. That dropped 82 of 200, most of them questions the writer said were answered. An earlier check by a different AI had rejected nearly the same number. With every question left in, the new version gets 57% and 64% on the middle row, against 40% and 41% before.
+So before scoring, another AI answered every question from the posting without seeing the key, and I kept only the questions where the two agreed. That dropped 82 of 200, most of them questions the writer said were answered. This check threw out 71 of the 120 questions that supposedly had answers. An earlier one, by a different AI, had thrown out 69. With every question left in, the new version gets 57% and 64% on the middle row, against 40% and 41% before.
 
 If you let a model write your exam, have a different one take it first.
 
