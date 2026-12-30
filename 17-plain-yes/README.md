@@ -1,6 +1,6 @@
 # The plain "yes" was the hard one
 
-**Asking one plain question fixed most of it.** On 80 new callers, employees turned away or given to a person went from 10 to 15 of 16. The whole test still failed two of my seven limits.
+**Asking one plain question helped on these callers.** On 80 new callers, employees turned away or given to a person went from 10 to 15 of 16. Sixteen is few, and 7 of the 15 reached a person for other reasons, so I can't say how much the question itself did. The whole test still failed two of my seven limits.
 
 The seller asks, "And you don't work for our company, right?" An employee says "Yes." Do they mean "yes, I do" or "yes, that's right, I don't"? People do both. My engine took every "Yes" as the second one and carried on with the sale.
 

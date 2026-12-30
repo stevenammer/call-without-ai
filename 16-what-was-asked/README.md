@@ -1,6 +1,6 @@
 # Tell the small model what was just asked
 
-**This one helped on new people.** Employees turned away went from 9 to 13 of 16. Ordinary callers who got past the opening checks went from 17 to 21 of 34. It still failed three of my seven limits.
+**This one looked better on new people, and part of that could be luck.** Employees turned away went from 9 to 13 of 16. Ordinary callers who got past the opening checks went from 17 to 21 of 34. It still failed three of my seven limits.
 
 In [study 15](../15-answers-back/) the engine kept missing answers like "Goes through me." I looked at what the small model made of them. "Me." scored zero for "I'm the one booking." Of course it did. Nobody had told it what the question was.
 

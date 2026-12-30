@@ -1,6 +1,6 @@
 # Recorded lines
 
-**In a retest of eight whole calls, with the greetings recorded and three fixes, all 71 replies were ready within half a second.** The callers were made up and typed, and nobody has judged how the joins sound.
+**In a retest of eight whole calls, with the greetings recorded and three fixes, all 71 replies were ready within half a second.** That's one clean run, and eight calls can't show how often a reply would come late. The callers were made up and typed, and nobody has judged how the joins sound.
 
 | Run on one cheap laptop | Replies | Ready within 600 ms | Middle | Slowest |
 |---|---:|---:|---:|---:|

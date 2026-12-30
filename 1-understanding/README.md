@@ -1,6 +1,6 @@
 # Can plain arithmetic understand callers?
 
-**Yes, on made-up callers.** A small trained matcher got 65.8% and 71.3% right on two exams. The old engine got 47.3% and 48.0%. The matcher makes no AI call while the caller waits: it looks up pieces of words, adds, and picks the biggest number.
+**Yes, on one AI writer's made-up callers.** A small trained matcher got 65.8% and 71.3% right on two exams. The old engine got 47.3% and 48.0%. The matcher makes no AI call while the caller waits: it looks up pieces of words, adds, and picks the biggest number.
 
 It was worse on dates in both exams, and worse on price in the first.
 
