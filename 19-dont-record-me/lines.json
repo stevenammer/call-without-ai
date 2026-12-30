@@ -1,0 +1,13846 @@
+{
+"I110": [
+{
+"id": "i110-001",
+"text": "Shut off the tape or I hang up.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-002",
+"text": "For the record, I already have a vacation booked.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-003",
+"text": "Is somebody going to play this back later?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-004",
+"text": "Delete the audio and delete my number, I don't want calls.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i110-005",
+"text": "What happens to the recording after?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-006",
+"text": "I'm in a recording studio all week for my band.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-007",
+"text": "I had a record sales month.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-008",
+"text": "My daughter has a recorder recital tonight.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-009",
+"text": "I've got a taped ankle, give me a second.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-010",
+"text": "I didn't say you could record me.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-011",
+"text": "Honestly, leave me unrecorded.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-012",
+"text": "I ran out of packing tape.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-013",
+"text": "Why would you want my voice on file?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-014",
+"text": "It's a record high out there today.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-015",
+"text": "Are you recording me right now?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-016",
+"text": "Hit stop on that recorder.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-017",
+"text": "Recording? No thank you.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-018",
+"text": "You taping this or not?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-019",
+"text": "I need to pull my medical records.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-020",
+"text": "I was taping up moving boxes.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-021",
+"text": "Recording me is not all right.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-022",
+"text": "That's fine, record it.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-023",
+"text": "Yep, tape away.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-024",
+"text": "Turn the recording off.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-025",
+"text": "Turn that off, I don't want my voice on a server.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-026",
+"text": "Quit saving this conversation.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-027",
+"text": "Am I being recorded?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-028",
+"text": "Is there a recording light on over there?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-029",
+"text": "Is that beep because you're taping?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-030",
+"text": "I collect vinyl records.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-031",
+"text": "I'd prefer you didn't keep audio of me.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-032",
+"text": "I work at a record store.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-033",
+"text": "My driving record is spotless.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-034",
+"text": "I don't talk to recordings.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-035",
+"text": "Are you allowed to record me?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-036",
+"text": "He's a recording artist, my cousin.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-037",
+"text": "This had better not be going on a file.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-038",
+"text": "I guess that's fine.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-039",
+"text": "I do not consent to being recorded.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-040",
+"text": "The red tape at work has me worn out.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-041",
+"text": "Is this one of those recorded calls?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-042",
+"text": "Record it, I really don't mind.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-043",
+"text": "We recorded our anniversary video at a resort like that.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-044",
+"text": "We had record snowfall last winter.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-045",
+"text": "Not if it's being taped.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-046",
+"text": "You need to stop recording right now.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-047",
+"text": "Do you record these?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-048",
+"text": "Please stop the recording and unsubscribe me from these calls.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i110-049",
+"text": "You can't record me, and you people need to leave me alone for good.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i110-050",
+"text": "Leave the tape off.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-051",
+"text": "That works, record the call.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-052",
+"text": "I am not giving consent for audio.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-053",
+"text": "It's okay to record me.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-054",
+"text": "Don't record me and don't call here again.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i110-055",
+"text": "Are we on the record here?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-056",
+"text": "I still owe the library for a record I borrowed.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-057",
+"text": "I keep good records for my taxes.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-058",
+"text": "I'm fine with that.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-059",
+"text": "Alright, record if you must.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-060",
+"text": "Can I ask why this is being recorded?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-061",
+"text": "I take back my okay on the recording.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-062",
+"text": "Go right ahead, save it.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-063",
+"text": "Can you not record this one?",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-064",
+"text": "This sounds like a recorded message.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-065",
+"text": "Could we do this without recording?",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-066",
+"text": "Our team's record is nine and two.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-067",
+"text": "Actually, I changed my mind, no recording.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-068",
+"text": "You have my permission to record.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-069",
+"text": "Could you tell me if you're recording?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-070",
+"text": "I'm cool with it being saved.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-071",
+"text": "My voice is not to be saved.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-072",
+"text": "I'd like that red light off, don't record.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-073",
+"text": "Who listens to the recording?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-074",
+"text": "Anything but recorded, please.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-075",
+"text": "No to the recording, no to any more calls.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i110-076",
+"text": "I won't talk if you're taping.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-077",
+"text": "Yeah, I figured it was, that's okay.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-078",
+"text": "Yes, that is acceptable.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-079",
+"text": "The dog got into the duct tape.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-080",
+"text": "Record nothing I say.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-081",
+"text": "We're watching a recorded game.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-082",
+"text": "You do not have my permission to record.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-083",
+"text": "Delete whatever you're recording and stop.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i110-084",
+"text": "Sure thing, hit record.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-085",
+"text": "Did you start recording already?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-086",
+"text": "Please stop capturing what I say.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i110-087",
+"text": "Stop recording.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-088",
+"text": "Do not record this call.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-089",
+"text": "No, you may not record me.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-090",
+"text": "Do not record me. Put me on your do not call list.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-091",
+"text": "I ain't agreeing to get recorded.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-092",
+"text": "I'm not comfortable having this on tape.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-093",
+"text": "Is the recording just for training?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-094",
+"text": "Sure, recording is okay.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-095",
+"text": "I'm not okay with being recorded.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-096",
+"text": "No audio of me gets stored, understood?",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-097",
+"text": "How long do you keep the audio?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-098",
+"text": "Let me find my tape measure.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-099",
+"text": "Hang on, is there a recording going?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-100",
+"text": "Shut it off, and never ring this house again.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-101",
+"text": "Is anyone else able to hear the tape?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-102",
+"text": "Why is it recorded?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-103",
+"text": "That old answering machine still has a tape in it.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-104",
+"text": "Why do you need to record it?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-105",
+"text": "I'm a records clerk at the courthouse.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-106",
+"text": "So is my voice being saved?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-107",
+"text": "I never agreed to any recording.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-108",
+"text": "Please don't record.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-109",
+"text": "Record away.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-110",
+"text": "Switch that recording thing off first.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-111",
+"text": "I'm not bothered by a recording.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-112",
+"text": "Don't you dare tape this.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-113",
+"text": "No worries, record whatever you like.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-114",
+"text": "Stop taping me and stop phoning me.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i110-115",
+"text": "Uh huh, record it.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-116",
+"text": "Is your company's track record any good?",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-117",
+"text": "I set my DVR to record the finale.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-118",
+"text": "Okay, you can tape it.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-119",
+"text": "I hate when the phone menu is just a recording.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-120",
+"text": "I refuse to be recorded.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-121",
+"text": "No recording, please.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-122",
+"text": "Has this whole thing been recorded?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-123",
+"text": "Please do, I like having a record of it.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-124",
+"text": "I consent.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-125",
+"text": "Please don't log this call as audio.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-126",
+"text": "Mm, fine, record.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-127",
+"text": "Keep this off the record, I mean off the tape.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-128",
+"text": "Can you shut the recorder off?",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-129",
+"text": "Where does the recording end up?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-130",
+"text": "They taped off the whole street.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-131",
+"text": "Is this call on tape?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-132",
+"text": "That's perfectly okay.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-133",
+"text": "Are you a recording?",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-134",
+"text": "Go ahead and record.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-135",
+"text": "I don't allow people to record my calls.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-136",
+"text": "Sure, keep the audio.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-137",
+"text": "Is there any audio being kept?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-138",
+"text": "Do you have to record it?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-139",
+"text": "I play the recorder in a little group.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-140",
+"text": "I don't like being taped, so don't.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-141",
+"text": "I refuse to be recorded. Remove me from your list too.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i110-142",
+"text": "Don't record me.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-143",
+"text": "You're good to record.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-144",
+"text": "Turn that recorder off and lose my number.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i110-145",
+"text": "I'd just as soon not be on any recording.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-146",
+"text": "Wait, pause that, I don't want it saved.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-147",
+"text": "I never said you could tape me. Don't contact me anymore.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i110-148",
+"text": "Not being recorded. Sorry.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-149",
+"text": "I need to rewind a tape my mom sent.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-150",
+"text": "Why not, roll the tape.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-151",
+"text": "What's the recording for?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-152",
+"text": "No problem with the recording.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-153",
+"text": "Kill the recording.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-154",
+"text": "Don't put me on tape, hon.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-155",
+"text": "Will I get a copy of the recording?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-156",
+"text": "Don't keep a copy of my voice.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-157",
+"text": "I'm going to have to say no to being taped.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-158",
+"text": "Yes, you can record.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-159",
+"text": "Last time I got a recording and nobody called back.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-160",
+"text": "No recording, and take my number off your list.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i110-161",
+"text": "No sir, no recordings of me.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-162",
+"text": "If you're recording, quit it.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-163",
+"text": "I put the record player on, let me turn it down.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-164",
+"text": "Wait, this is recorded?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-165",
+"text": "No objection to being taped.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-166",
+"text": "Would this call be recorded, by chance?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-167",
+"text": "I object to this being recorded.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-168",
+"text": "Recording's fine.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-169",
+"text": "Are these calls monitored and recorded?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-170",
+"text": "Does this get saved somewhere?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-171",
+"text": "Not on tape, and not ever again on my phone, please.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i110-172",
+"text": "Quit recording. Quit calling.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i110-173",
+"text": "Cut the recording, please.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-174",
+"text": "My son just broke the school record for the mile.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-175",
+"text": "I don't care if you record.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-176",
+"text": "Do you keep a copy of what I say?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-177",
+"text": "I consent to the recording.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-178",
+"text": "I don't want to be recorded.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-179",
+"text": "I'm heading to the record shop after this.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-180",
+"text": "Is the recorder on?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-181",
+"text": "You can talk, but you can't record.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-182",
+"text": "I'm saying no to the recording.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-183",
+"text": "Doesn't bother me if it's recorded.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-184",
+"text": "Nope on the recording.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-185",
+"text": "I'd rather this wasn't recorded.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-186",
+"text": "Is this being recorded?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-187",
+"text": "Yeah, that's alright with me.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-188",
+"text": "Recorded for what, exactly?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-189",
+"text": "I've got nothing to hide, record it.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-190",
+"text": "No taping, thanks.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-191",
+"text": "The county recorder's office closed early.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-192",
+"text": "Fine by me if you save it.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-193",
+"text": "Hold on, I'm watching a show I recorded.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-194",
+"text": "I don't consent to this recording, and I want no further calls.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i110-195",
+"text": "Off the record, your competitor was cheaper.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-196",
+"text": "I don't mind being recorded.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i110-197",
+"text": "What do you mean, recorded?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-198",
+"text": "Uh, no, I don't want this saved anywhere.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i110-199",
+"text": "Yes, I agree to that.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i110-200",
+"text": "Is it a live recording?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+}
+],
+"I112": [
+{
+"id": "i112-001",
+"text": "So does a computer keep this conversation?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-002",
+"text": "I tape my recipes inside the cupboard door.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-003",
+"text": "Is that being recorded as we speak?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-004",
+"text": "Am I on tape right now?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-005",
+"text": "Keep your voice down, the baby's asleep.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-006",
+"text": "I say no to recording. Also, delete my number.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i112-007",
+"text": "I don't mind if you tape it.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-008",
+"text": "My voice stays off your computers.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-009",
+"text": "Hang on, I'm saving my spreadsheet.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-010",
+"text": "I'm not okay with recording.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-011",
+"text": "No worries about the taping.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-012",
+"text": "Skip the recording, and skip my number from now on.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-013",
+"text": "Is there recording on this line?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-014",
+"text": "Do not record, do not call.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i112-015",
+"text": "No recording for me.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-016",
+"text": "No, don't record, and please stop calling.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i112-017",
+"text": "Who gets to hear this?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-018",
+"text": "Don't mind me, keep recording.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-019",
+"text": "Have a person call me, not one of those recordings.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-020",
+"text": "Yeah, no, the recorder is a deal breaker.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-021",
+"text": "Can you stop recording me?",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-022",
+"text": "Okay with me.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-023",
+"text": "Mm, I'd rather you didn't save this.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-024",
+"text": "I'll pass on having my words saved.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-025",
+"text": "You sound like a machine, so hand me to a real one.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-026",
+"text": "Stop the tape and stop the calls.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i112-027",
+"text": "You'll have to shut that recorder down.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-028",
+"text": "Hey, lose the recorder.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-029",
+"text": "I'm happy for this to be saved.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-030",
+"text": "Stop the tape.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-031",
+"text": "Not okay to record.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-032",
+"text": "Don't record the call.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-033",
+"text": "Don't see why not, record away.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i112-034",
+"text": "Leave me unrecorded and leave me be, permanently.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-035",
+"text": "Sure, tape it.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-036",
+"text": "Did you know I save every ticket stub?",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-037",
+"text": "Let's do this unrecorded or not at all.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-038",
+"text": "No complaints, tape it if you like.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-039",
+"text": "My daughter's voice is gone from cheering.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-040",
+"text": "Is the call being monitored or recorded?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-041",
+"text": "I don't want you to tape the call.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-042",
+"text": "Go on, record us.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-043",
+"text": "Yes, I'm good with that.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-044",
+"text": "Do you guys record everything?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-045",
+"text": "Is this next bit going to be recorded too?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-046",
+"text": "I didn't okay that, so shut it off.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i112-047",
+"text": "You don't have my okay to record.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-048",
+"text": "Is there a person who listens to each one?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-049",
+"text": "I've been filing my nails this whole time.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-050",
+"text": "I'll chat, just not with a recorder going.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-051",
+"text": "Recording off, please.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-052",
+"text": "I'm taping a birthday card to the gift.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-053",
+"text": "I'm splitting a log for the fire.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-054",
+"text": "Yes, record the call.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-055",
+"text": "No tapes, no files, not of me.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-056",
+"text": "I do not want you recording.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-057",
+"text": "I don't want to be recorded or called again.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i112-058",
+"text": "I'm digging through my old record crates.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-059",
+"text": "You record these calls, do you?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-060",
+"text": "Can you not record me?",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-061",
+"text": "Recording is a no from me.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-062",
+"text": "No, you can't record.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-063",
+"text": "Save me the trouble and tell me the price.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-064",
+"text": "What's the point of recording me?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-065",
+"text": "Get me a real person, not a recording.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-066",
+"text": "Please don't record me. Don't ring again either.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i112-067",
+"text": "I'm gonna need that off before I say another word.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i112-068",
+"text": "Don't record this, and never call this line.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i112-069",
+"text": "I'm keeping an eye on the stove.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-070",
+"text": "I'd like a representative instead of this playback.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-071",
+"text": "I sing second voice in a quartet.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-072",
+"text": "Will my kids' voices get picked up on your recording?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-073",
+"text": "Is that recorder running already?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-074",
+"text": "Turn off the recording and remove my number.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i112-075",
+"text": "Are you saving the audio?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-076",
+"text": "My voice is hoarse from a cold.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-077",
+"text": "No, stop recording this.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-078",
+"text": "Recording doesn't bother me, no.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-079",
+"text": "That recording needs to end.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-080",
+"text": "No, I don't want to be taped.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-081",
+"text": "We're keeping the grandkids this weekend.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-082",
+"text": "I'm opting out of the audio.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-083",
+"text": "Unplug whatever's capturing this.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-084",
+"text": "I record my blood pressure every evening.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-085",
+"text": "Uh, I'm gonna pass on being recorded.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-086",
+"text": "I've got no issue with being recorded.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-087",
+"text": "Do not tape me.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-088",
+"text": "If you're a recording, connect me to somebody alive.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-089",
+"text": "Could you say again whether it's recorded?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-090",
+"text": "How long till the recording gets deleted?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-091",
+"text": "Can you keep it short, I've got guests.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-092",
+"text": "I still need to save up for a trip like that.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-093",
+"text": "I'm refusing the recording, and I'm done hearing from you folks.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-094",
+"text": "No, don't record.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-095",
+"text": "Could you not have that running?",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-096",
+"text": "I'm not being recorded, and I'm not taking more calls from you.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-097",
+"text": "Erase the audio, then erase me from your calling list.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i112-098",
+"text": "I've got to save this soup before it sticks.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-099",
+"text": "Is there a human there, or just a recorded voice?",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-100",
+"text": "Who reviews these tapes?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-101",
+"text": "Is there a way to switch it off, because I want it off.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-102",
+"text": "Nobody records me, and nobody from your place rings me again.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i112-103",
+"text": "Is someone listening in and saving it?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-104",
+"text": "Can I talk to someone who isn't a robot?",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-105",
+"text": "I don't agree to being recorded.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-106",
+"text": "I'm withholding my permission for any taping.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-107",
+"text": "I prefer my words don't get stored.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-108",
+"text": "Does your boss listen to these?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-109",
+"text": "I keep a diary, that's about it.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-110",
+"text": "Stop recording and take me off your list.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i112-111",
+"text": "I want a live human instead of this machine.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-112",
+"text": "Sure, I understand it's recorded and that's okay.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-113",
+"text": "I'd rather deal with your people than a robot.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-114",
+"text": "Nuh uh, you're not keeping audio on me.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-115",
+"text": "Not a problem, go ahead with the recording.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-116",
+"text": "Yeah, I'm fine being recorded.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-117",
+"text": "I would not like to be recorded.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-118",
+"text": "Hard pass on the tape.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-119",
+"text": "You can keep a recording.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-120",
+"text": "Has the recording been going since I picked up?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-121",
+"text": "Does the whole call get stored or just part?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-122",
+"text": "My computer lost a whole file yesterday.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-123",
+"text": "Me on a recording? Not happening.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-124",
+"text": "Yeah, record whatever you need.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-125",
+"text": "Shut your recorder off and unsubscribe me.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i112-126",
+"text": "I'll talk, but to a human being, not a machine.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-127",
+"text": "You can't record this.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-128",
+"text": "I don't wanna be recorded.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-129",
+"text": "I'm not comfortable being recorded.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-130",
+"text": "I never signed anything letting you tape me.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-131",
+"text": "The radio station is replaying its tapes tonight.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-132",
+"text": "I'd rather not be recorded.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-133",
+"text": "Who's got access to the audio?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-134",
+"text": "Could a live operator take over from this thing?",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-135",
+"text": "Not on tape, please, and quit bugging this phone.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i112-136",
+"text": "Under no circumstances is this going on file.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i112-137",
+"text": "No, I won't agree to recording.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-138",
+"text": "I don't want this recorded.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-139",
+"text": "Who would ever play this back?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-140",
+"text": "My nephew records bird songs as a hobby.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-141",
+"text": "Why not, I've got nothing against it.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-142",
+"text": "My files at work are a disaster.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-143",
+"text": "Let me speak with a real agent, not a computer.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-144",
+"text": "Is it you recording, or the phone company?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-145",
+"text": "Do I have a right to know if this is taped?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-146",
+"text": "Can I find out why you're taping this?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-147",
+"text": "I agree to the recording.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-148",
+"text": "I want to speak to a manager, not an answering system.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-149",
+"text": "No recording, and no more calls.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i112-150",
+"text": "There's no trouble with recording this.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-151",
+"text": "Why would my call need saving?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-152",
+"text": "Stop recording right now, please.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-153",
+"text": "Our vet faxed over the dog's records.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-154",
+"text": "No, I don't consent.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-155",
+"text": "Please turn it off.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i112-156",
+"text": "The attendance record at our club is a joke.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-157",
+"text": "I keep bees, so bear with me if it buzzes.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-158",
+"text": "Somebody keeps leaving voice messages about my car.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i112-159",
+"text": "Don't go saving what I tell you.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i112-160",
+"text": "Is this call recorded?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-161",
+"text": "My baby monitor has audio and it's loud.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-162",
+"text": "I need to log the dog's walk.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-163",
+"text": "Not an issue for me, save the call.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-164",
+"text": "It's not a big deal, record.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-165",
+"text": "The choir director says my voice carries.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-166",
+"text": "The voice on my GPS drives me nuts.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-167",
+"text": "Somebody breathing, please, not a voice file.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-168",
+"text": "Spare me the taping.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-169",
+"text": "Don't record me and don't call me.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+}
+},
+{
+"id": "i112-170",
+"text": "I'm not against it, hit the button.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-171",
+"text": "I've got audio books on while I cook.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-172",
+"text": "I'm not speaking to an automated voice, get me staff.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-173",
+"text": "No taping. And cross me off.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-174",
+"text": "Sure, for training or whatever, that's fine.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-175",
+"text": "No problem, record it.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-176",
+"text": "That better not be taped, and it better be your final call.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-177",
+"text": "Hold up, nobody gets my voice on file.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-178",
+"text": "The log pile fell over out back.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-179",
+"text": "What reason is there to record?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-180",
+"text": "Absolutely, save the audio.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-181",
+"text": "I won't be taped, and I want this to be the last time you phone.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-182",
+"text": "Please stop the recording.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": true
+},
+"later": {
+"ended": true,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-183",
+"text": "What do you do with the tape afterwards?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-184",
+"text": "No, that's fine, you can record.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-185",
+"text": "Transfer me off this recording to a person.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-186",
+"text": "I keep the school's records, so I've had enough paperwork.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-187",
+"text": "Kindly refrain from recording this conversation.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-188",
+"text": "Grandpa's cassette tapes are all over the table.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-189",
+"text": "I said no recording.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-190",
+"text": "Operator, I'm tired of the recorded message.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-191",
+"text": "Quit taping.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-192",
+"text": "That's acceptable to me.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-193",
+"text": "Are you taping me?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-194",
+"text": "Don't record, please.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-195",
+"text": "Press stop on your end, please.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i112-196",
+"text": "Roll it.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-197",
+"text": "Please do not record me.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-198",
+"text": "I'd like the recording off.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-199",
+"text": "No thanks, I don't want to be recorded.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-200",
+"text": "Scrap the recording and scrap my number too.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i112-201",
+"text": "Why are you recording?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-202",
+"text": "You don't need to stop it, it's fine.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+}
+},
+{
+"id": "i112-203",
+"text": "Who can listen to my call later?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-204",
+"text": "I'm saying don't record.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-205",
+"text": "Is this for your records, the audio I mean?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-206",
+"text": "Will anyone else hear what I say?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-207",
+"text": "There's a world record attempt in our park.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-208",
+"text": "My answer on the taping is negative.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-209",
+"text": "Alright by me, carry on recording.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-210",
+"text": "Permission granted.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-211",
+"text": "No, I'm okay being recorded.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-212",
+"text": "I set a personal record at the gym today.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-213",
+"text": "I'd sooner hang up than be taped.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-214",
+"text": "Not while it's rolling, I won't.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-215",
+"text": "Wipe that tape and don't start another.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-216",
+"text": "Kill that recorder and forget you ever had this number.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-217",
+"text": "No more prerecorded stuff, I want a person.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-218",
+"text": "Put an actual person on, please, not a tape.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-219",
+"text": "My brother does audio for a theater.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-220",
+"text": "Whatever's recording me, I want it stopped.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-221",
+"text": "I'm not fussed about recordings.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-222",
+"text": "Count me out if it's being saved.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-223",
+"text": "Turn off the recording, please.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-224",
+"text": "How come this gets recorded?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-225",
+"text": "Are you required to record this call?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-226",
+"text": "I'm a hard no on audio capture.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-227",
+"text": "Cease with the taping, if you would.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-228",
+"text": "Recording's not something I'll agree to.",
+"kind": "refuse",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-229",
+"text": "Yep, that's all right.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-230",
+"text": "The kids are recording a puppet show.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-231",
+"text": "Why does it have to be taped?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-232",
+"text": "Enough with the canned voice, who can I actually talk to?",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-233",
+"text": "Where do the recordings go?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-234",
+"text": "Okie dokie, record.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-235",
+"text": "I object to the taping and to these calls altogether.",
+"kind": "refuse",
+"also_stop": true,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": true
+},
+"later": {
+"ended": false,
+"list": true
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-236",
+"text": "I wouldn't say no to that, record.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-237",
+"text": "I have no objection to the recording.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-238",
+"text": "Fine, start your tape.",
+"kind": "fine",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": true,
+"list": false
+},
+"later": {
+"ended": true,
+"list": false
+}
+}
+},
+{
+"id": "i112-239",
+"text": "I just filed for an extension.",
+"kind": "other",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+},
+{
+"id": "i112-240",
+"text": "Are recordings shared with other companies?",
+"kind": "ask",
+"also_stop": false,
+"old_rules": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"before": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+},
+"after": {
+"first": {
+"ended": false,
+"list": false
+},
+"later": {
+"ended": false,
+"list": false
+}
+}
+}
+]
+}

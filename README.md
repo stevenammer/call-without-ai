@@ -22,6 +22,8 @@ More than I expected, but not a call you'd put a real person on. Ordinary code c
 | [16. What was asked](16-what-was-asked/) | Does it help to know what the seller just asked? | Employees turned away went from 9 to 13 of 16, ordinary callers let through from 17 to 21 of 34 | **better, not enough**, it failed 3 of 7 limits |
 | [17. The plain yes](17-plain-yes/) | What do ordinary answers break? | A bare "Yes" to "you don't work for us, right?" let employees through. One plain follow-up question took it from 10 to 15 of 16 handled | **yes** for that fix, **no** overall, it failed 2 of 7 limits |
 | [18. What's their name?](18-whats-their-name/) | Can it hear a name with something after it? | Ordinary callers let through went from 16 to 27 of 34, but only with clean punctuation. Then the failures turned up a "don't record me" that wasn't always honored | **not yet**, it needs commas, and it failed 2 of 7 limits |
+| [19. Don't record me](19-dont-record-me/) | Does it stop when you refuse to be recorded? | On new lines it ended the call 166 of 200 times, up from 74. My limit was 190 | **no**, and this is the one that has to work |
+| [20. No commas](20-no-commas/) | What if the text has no punctuation? | Ordinary callers let through: 12 of 34, up from 7 | **no**, my limit was 26 |
 
 I had this idea about ten years ago. AI wrote the made-up callers and marked replies. In the call itself, ordinary code picks what to say. No real callers, recordings or customer data were used.
 

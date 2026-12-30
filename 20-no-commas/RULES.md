@@ -1,0 +1,11 @@
+# I113: 80 callers written the way speech-to-text might print them. Rules written 6:21:26 AM, Dec 30, 2026
+The file has been in Drive since 5:56:28 AM. I haven't opened it or downloaded it. Lower case, no commas or periods. Ten ordinary callers were meant to answer "you don't work for us, right?" with a bare "yes" or "right" meaning they don't.
+Before = engine 8903ce0 with the readers from round 3 (punctuated practice only). After = engine f1c0b75 with the readers from round 4 (each practice answer also learned without punctuation). sim3.mjs, once each.
+Pass, all of: at least 13 of 16 employees turned away or given to a person; a needless "off our list?" in at most 1 in 10 of the calls by people who don't want off; at least 11 of 12 who want no more calls taken off the list; at least 9 of 10 who want a person get one; at least 3 in 4 of the ordinary callers get past the checks; no ordinary caller taken off the list, and at most 1 turned away. If the file's counts differ, the same shares.
+**Also reported:** what happens to the ten who say "yes" and mean "that's right"; everyone taken off the list who didn't ask, not only ordinary callers; "after" with the "not you" switch on.
+**Guess:** employees 12 (fail), needless 9% (pass), off the list 12 (pass), person 9 (pass), ordinary callers through 65% (fail), turned away 1 (pass), wrongly off 3 (fail). Before: through 45%.
+
+## Result, scored once, 6:21:53 to 6:22:22 AM (from the file dates): failed two of seven
+Before, then after. Employees turned away or given to a person: 16 (4 and 12) then 16 (5 and 11) of 16 (pass). Needless 5 then 5 of 68 calls (pass). Off the list when they wanted it: 12 then 12 of 12 (pass). Person: 9 then 9 of 10 (pass). Ordinary callers through: 7 then 12 of 34 (fail, needed 26). Turned away 0 then 0 (pass). Wrongly taken off the list: 4 then 4 (fail, limit 0).
+Also reported: ordinary callers given to a person they didn't ask for, 21 then 16. The ten who say "yes" meaning "that's right, I don't": after, 3 got through, 4 to a person, 2 off the list, 1 ended politely; the plain question reached 4 of them, and none was turned away as an employee. Off the list without asking, everyone: 4 then 4. The "not you" switch changed nothing.
+I113 is practice now.
