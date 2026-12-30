@@ -33,4 +33,10 @@ The call engine's code and the seller's script are private. You can recheck my s
 
 Each study has a `check.py` that runs with Python's standard library. Run it from any directory. Study 1 also has `retrain.py`, which needs numpy. Studies 2 and 6 can only check their published result files. Read each page for what its check can and can't verify. The written rules are in each study folder.
 
+## Closest work by other people
+
+[Ermis Voice](https://arxiv.org/abs/2612.12906) (December 8, 2026, not peer reviewed) is a phone system that settles most turns without calling a big model. In 92 paired calls, its authors cut those calls from 58% of turns to 0.7%, and found no significant difference in finished tasks. Mine never calls one. Theirs has been load tested on servers and tried on 1,492 samples of recorded human speech. Mine hasn't been tried on anybody real.
+
+Their warning applies here: in 240 paired calls, 13% failed only when the words came through audio, against 2% with perfect text. My "spoken" tests use a computer voice, so they probably miss a good part of that.
+
 More of my experiments: [voice timing](https://github.com/stevenammer/voice-agent-reserve-study), [inside small models](https://github.com/stevenammer/routing-model-surgery).
