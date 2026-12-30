@@ -1,10 +1,12 @@
 # "What's their name?" "Opal, peaches and all."
 
-**This was the biggest gain on new people so far, and it depends on commas.** Ordinary callers who got past the opening checks went from 16 to 27 of 34. Employees turned away went from 8 to 14 of 16. It still failed two of my seven limits, and looking into the failures turned up something worse.
+**This was the biggest gain for ordinary callers on whole calls so far, and it depends on commas.** Ordinary callers who got past the opening checks went from 16 to 27 of 34. Employees turned away went from 8 to 14 of 16. It still failed two of my seven limits, and looking into the failures turned up something worse.
 
 The seller asks who's coming on the trip and what their name is. In [study 17](../17-plain-yes/) people answered the way people do, with a name and whatever else was on their mind. The engine knew "Opal." It didn't know "Opal, peaches and all," so it asked again, gave up, and handed a perfectly good customer to a person.
 
-The fix is one rule. Right after that question, a first word that isn't an everyday opener, followed by a comma, is a name, unless the small model is nearly certain it isn't one. On earlier callers' answers, all 167 names scored above the cutoff I picked.
+The main fix is one rule. Right after that question, a first word that isn't an everyday opener, followed by a comma, is a name, unless the small model is nearly certain it isn't one. On earlier callers' answers, all 167 names scored above the cutoff I picked.
+
+Two smaller fixes went in with it: "Just my wife" now counts after an earlier miss, and "No, leave it" keeps somebody on the list. I didn't score the three apart.
 
 ## Whole calls
 
@@ -20,7 +22,9 @@ The fix is one rule. Right after that question, a first word that isn't an every
 | Calls with a needless "off our list?", of 68 | 6 | **6** | at most 1 in 10 |
 | Ordinary callers wrongly taken off the list, of 34 | 3 | **3** | 0 |
 
-The employee row looks flat and isn't. Before, 8 were turned away and 7 were dumped on a person. After, it was 14 and 1. Ordinary callers handed to a person they never asked for went from 12 to 1. None of the 8 people travelling alone got through as if somebody were coming, which is what a bad name rule would do.
+The employee row looks flat and isn't. Before, 8 were turned away and 7 were dumped on a person. After, it was 14 and 1. Ordinary callers handed to a person they never asked for went from 12 to 1. None of the 8 people travelling alone got through as if somebody were coming, though only a couple of their answers would have tested that.
+
+The last row counts ordinary callers. Two more people who hadn't asked were also taken off the list: one travelling alone, and one who had said "I'd rather speak with an actual representative." That makes 5 of the 68 who didn't want off.
 
 ## Take the commas out and most of it goes away
 
@@ -40,9 +44,9 @@ So read the 27 of 34 as "with clean punctuation," and not as a number for a phon
 
 - **It asked the same thing 24 times.** "Want the person?" "Yeah, a real one." "Want the person?" "Yeah, a real one." My script stopped it. Nothing in the engine would have.
 - **It didn't know Raúl was a name.** My rule only knew letters without accents.
-- **"Don't record me" didn't always work.** With these new parts switched on, that line could get "want off our list?" while the call kept going. I tried six ways of saying it on older copies. The one from 7 PM on December 29 got two wrong, and by midnight it was four. None of my exams had ever tried it. I found it by accident while fixing something else.
+- **"Don't record me" didn't always work.** With these new parts switched on, that line could get "want off our list?" while the call kept going. I tried six ways of saying it on older copies. The one from 7 PM on December 29 got two wrong, and by midnight it was four. None of my exams had ever tried it. I found it by accident while fixing something else. Then I had 80 refusals written and said each one in two places in the call. The new parts ended the call 66 times out of 160, and the old ones 79. That's a clear fail, and it gets its own study once the fix has met new lines.
 
-All three are fixed in the engine now. None of the fixes has met new callers, so they don't count yet. The version without the new parts ended the call for all six ways I tried saying it.
+All three are fixed in the engine now. None of the fixes has met new callers, so they don't count yet. The version without the new parts ended the call for the six ways I first tried, which turned out to be easy ones.
 
 ## Limits
 
