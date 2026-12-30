@@ -1,13 +1,31 @@
 # Can it tell what a caller is asking about?
 
-**The gain is real on two exams from two writers, and it still fails my rules both times.** Right replies to questions went up about 28 points on each. But too many questions still got "take you off the list?" or an ended call. My limit is 2%.
+**The gain held up on three exams, and it failed my rules all three times.** Right replies to questions went up 22 to 29 points. But too many questions still got "take you off the list?" or an ended call. My limit is 2%.
 
 | Exam | Questions | Right before | Right after | Gain (95% range) | List question or ended call, before and after |
 |---|---:|---:|---:|---:|---:|
 | First | 480 | 38.0% | 66.3% | +28.3 (23.9 to 32.6) | 6.5% to 3.8% |
 | Second, another writer | 469 | 42.6% | 71.4% | +28.9 (24.4 to 33.2) | 3.0% to 2.8% |
+| Third, harder callers | 476 | 41.3% | 63.7% | +22.4 (18.7 to 26.3) | 3.6% to 3.8% |
 
-**The second exam ran on a newer version.** It had been trained on the first exam's lines and had some fixes to the engine, so the two rows aren't the same test done twice. A script dropped 17 of its 600 lines before scoring, because they matched practice lines. The 583 left are 469 questions and 114 lines of plain talk.
+## The third exam: people who don't talk in neat sentences
+
+It works a lot less well on people who talk in scraps. This exam had 150 lines from each of four kinds of caller. A script dropped 4 lines that matched practice.
+
+| Caller | Questions | Right before | Right after |
+|---|---:|---:|---:|
+| Not a native English speaker | 120 | 44.4% | 70.0% |
+| Half-listening | 120 | 44.7% | 69.4% |
+| Over 75 | 119 | 48.2% | 68.6% |
+| Talks in fragments | 117 | 27.6% | 46.4% |
+
+- **I'd just tried to fix the "take you off the list?" problem, and it didn't work.** I trained on the second exam's mistakes and made the word rules stricter. New lines found new ways to trip it, like "Destinations. The list." and "Will somebody be telephoning me again?"
+- **This writer also wrote the second exam**, which the reader had trained on by then. So it had some help, and a brand-new writer could do worse.
+- **I guessed 70% right and 1.5% bothered.** Both were too hopeful.
+
+## The second exam
+
+**Each exam ran on a newer version.** The second version had been trained on the first exam's lines and had some fixes to the engine, so the rows aren't the same test done over. A script dropped 17 of its 600 lines before scoring, because they matched practice lines. The 583 left are 469 questions and 114 lines of plain talk.
 
 - **Asking for the price after hearing it mostly works now:** 15 of 20 right on the second exam. It was 0 of 20 on the first, before I fixed it. The lines were different.
 - **"Who is this?" was scored too kindly after hello.** The seller gave the same reply in both places: why it was calling, not who it was. My rules count that as right after hello (18 of 20, then 16 of 19) and wrong once the price has been said (2 of 20, then 2 of 19). For someone asking for a name, it's wrong in both. I found this after scoring, so the table above hasn't changed.
@@ -39,4 +57,4 @@ I traced the repeated-price problem to the engine and changed it. That needs its
 
 ## Limits
 
-AI wrote every caller. The second exam's writer also wrote stop lines I'd trained the "is this a stop?" part on, and nobody else labeled that exam. I blanked out a company name in one line after scoring. Another AI labeled 60 of the first exam's lines without seeing the file's labels and disagreed on 4, all of them arguable. These are single lines, not whole calls. The engine and the seller's script are private, so `python3 check.py` recounts the saved results in [exam.jsonl](exam.jsonl) but can't rerun the engine. The rules I locked first are in [RULES.md](RULES.md), and the kinds are in [labels.md](labels.md).
+AI wrote every caller. The second exam's writer also wrote stop lines I'd trained the "is this a stop?" part on, and nobody else labeled the second or third exam. I blanked out a company name in one line after scoring. Another AI labeled 60 of the first exam's lines without seeing the file's labels and disagreed on 4, all of them arguable. These are single lines, not whole calls. The engine and the seller's script are private, so `python3 check.py` recounts the saved results in [exam.jsonl](exam.jsonl), [exam-2.jsonl](exam-2.jsonl) and [exam-3.jsonl](exam-3.jsonl) but can't rerun the engine. The rules I locked first are in [RULES.md](RULES.md), and the kinds are in [labels.md](labels.md).

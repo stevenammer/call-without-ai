@@ -32,3 +32,10 @@ Right replies to questions 38.0% to 66.3% (passed the 15-point bar). List questi
 
 ## Round 3 result (scored once, Dec 29, 7:01 PM, engine 363b1b8)
 Right 42.6% to 71.4% (+28.9): passed. List or ended 2.8% (limit 2%): **failed**. Plain talk 11.1% to 13.7%: passed. 17 lines dropped as matching practice. I73 is now practice.
+
+## Round 4, rules written before I83 is downloaded (Dec 29, 2026, 8:25 PM)
+**What changed:** The second exam and study 9's exam joined the practice lines, and a stop word rule now needs the learned hint to agree a little. Engine 425906b.
+**Exam:** the third exam, 600 lines, sealed: over 75, not native English speakers, half-listening, and people who talk in fragments, 150 each. The same AI also wrote the second exam, so this isn't a new writer. It's new kinds of people from a writer the reader has now practiced on. That makes it easier than the second exam was.
+**Same** labels, places and pass marks: 15 points better, list or ended at 2% or less of questions, plain talk up by 3 points or less. Lines matching practice are dropped by script. Scored once.
+**Also reported, not part of passing:** the four kinds of people apart.
+**Guess:** 38% to 70%, list or ended 1.5%, plain talk up 2.

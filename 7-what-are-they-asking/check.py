@@ -30,3 +30,14 @@ for f, n, want in (('exam.jsonl', 20, (18, 2)), ('exam-2.jsonl', 19, (16, 2))):
     W = [r for r in map(json.loads, filter(str.strip, (Path(__file__).resolve().parent / f).read_text().splitlines())) if r['topic'] == 'who']
     got = tuple(sum(r['new ' + p].startswith('right') for r in W) for p in ('after hello', 'after a price')); print('who is this,', f, got, 'of', len(W)); assert (len(W), got) == (n, want)
 assert sum('list or ended' in r['new after hello'] for r in Q) == 13
+
+print('--- third exam')
+R = [json.loads(l) for l in (Path(__file__).resolve().parent / 'exam-3.jsonl').read_text().splitlines() if l.strip()]
+Q = [r for r in R if r['topic'] != 'none']; N = [r for r in R if r['topic'] == 'none']; assert (len(Q), len(N)) == (476, 120)
+out = {w: (m(right, Q, w), m(listed, Q, w), m(plain, N, w)) for w in ('before', 'new')}; print(out)
+assert out == {'before': (41.3, 3.6, 12.5), 'new': (63.7, 3.8, 12.5)}
+d = [right(r, 'new') - right(r, 'before') for r in Q]; g = random.Random(2026)
+b = sorted(100 * sum(g.choices(d, k=len(d))) / len(d) for _ in range(2000)); print('gain', round(100 * sum(d) / len(d) + 1e-9, 1), '95% range', round(b[50], 1), 'to', round(b[1949], 1))
+want = {'distracted': (44.7, 69.4), 'fragments': (27.6, 46.4), 'non_native': (44.4, 70.0), 'over_75': (48.2, 68.6)}
+for v, w in want.items():
+    L = [r for r in Q if r['voice'] == v]; got = (m(right, L, 'before'), m(right, L, 'new')); print(v, len(L), got); assert got == w
