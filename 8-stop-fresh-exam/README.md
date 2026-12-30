@@ -29,6 +29,8 @@ My rule said meaning wins if words plus the small model missed at least 10 fewer
 
 None of these rows can be compared with the engine's 30. They're a different sorter with more practice lines, and every cutoff was picked on this exam. When I put more practice lines into the engine itself, it still ignored 30.
 
+**Update:** I tested the last row again on new lines, with the rules and cutoffs fixed first. It won. See [study 9](../9-words-and-meaning/README.md).
+
 ## Limits
 
 AI wrote every line. They're single lines, not calls. 13 of the 500 also turned up in the practice lines, which may help some setups. I'd read the lines the engine got wrong before I wrote the words-or-meaning rules. One AI wrote both the exam and some of the practice lines. The engine is private. `python3 check.py` recounts both tables from [exam.jsonl](exam.jsonl) and [scores.json](scores.json), except the timings. This isn't legal advice. The rules I locked first: [exam](RULES_exam.md), [words or meaning](RULES_words_or_meaning.md).

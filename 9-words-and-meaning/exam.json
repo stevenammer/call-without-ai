@@ -1,0 +1,4484 @@
+[
+{
+"text": "Is the hotel past the burned bridge?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "No ring, no text, no letter.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "Are holidays off limits for booking?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Take your vacation and keep it away from us for good.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I've got the file open, what's the code?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Shred it all.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "Is this a lifetime membership?",
+"means_stop": false,
+"words": true,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "Mark my husband down as going.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Do we get an invitation in writing?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "No vacancy for your calls, ever.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Do I sign in ink or on the screen?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "The kids want an encore of last summer's trip.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Our dealings are finished.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "We're pulling out of the driveway, call later.",
+"means_stop": false,
+"words": false,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "Can we wash clothes there?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Peddle it to someone else and lose our info.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Kill the callbacks.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Do I need a plug adapter?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Are there hiking trails?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Stand down.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Don't make me say it again, two adults.",
+"means_stop": false,
+"words": true,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I'd never abandon the dog, can he come?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is the line still open for spring dates?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'm resigning from my job in spring, then we're free.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Do you pursue a signature at the pitch?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "End of the road between us.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "You may not reach me here or anywhere.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Kindly desist from here on.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "You're cut off.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "Are those rates unlisted online?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Please refrain henceforth.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Forever means forever, goodbye to these calls.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Will there be a follow-up email with the address?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Discontinue all approaches.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Make today the last of it.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "That's a wrap on contacting me.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Does that exclude taxes?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Quit it, permanently.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Fold my file and throw it away.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is the terminal where the shuttle picks up, or contact the desk?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Put me among the people you never ring.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "We're a closed door to your company.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is the resort closed in winter?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Can a third party come along?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Scratch that, make it August.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "We had to sever our old phone plan, is this text going through?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "We've never met, so who is this?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Withdraw me from your pool.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Can they cut us a better deal?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "My consent is pulled, as of this minute.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "I keep forgetting the dates you said.",
+"means_stop": false,
+"words": false,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "My phone's dialer is acting up.",
+"means_stop": false,
+"words": true,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "We'd have to cross the state for that.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Your voice sounds like someone I know.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Are the rooms wheelchair friendly or do I need to unplug anything?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is it free to park?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "This is me bowing out of your calls for life.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "The welcome mat's gone for your calls.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Will we be done with the talk by noon?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Don't lose me, say that part again.",
+"means_stop": false,
+"words": true,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "What happens at the next one, the talk?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "There will be no next time.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Consider this bridge burned.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "We're not on speaking terms with telemarketers, you included, so no more.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Drop me from the rotation.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Do they strip the beds daily?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Rub me out of the book.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Can I bring an uninvited guest, like my brother?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Unhook me from this campaign.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Put me to rest on your list.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Quit pestering this address.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I've got to scram in five minutes, make it quick.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'm a stranger to timeshares, explain it.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Return to sender, and don't resend.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I'd appreciate a room left of the elevator, away from noise.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Terminate contact.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Nix the Friday idea, we'll do Saturday.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'd hate to let the deal go.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "We just had to bury the dog, so it's been a week.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Do I get any notice before the dates fill?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Should I file that under travel expenses?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is there a snippet you can text me?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I want no file, no follow-up, no nothing.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Fire me as a prospect.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "I don't recall signing anything.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Where do I sign?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Does the two-bedroom still exist at that price?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is there a stop for the shuttle?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Kindly tell me the way there.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Erase me.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "When do they release the dates?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Stop, stop, the kettle's going.",
+"means_stop": false,
+"words": true,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "Scratch me off.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "My door and my phone are both shut to this.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I broke my foot, is there an elevator?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Consider me unreachable.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Remove the second night and what's the price?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Zip it, permanently, where we're concerned.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "My phone screen went dark, are you there?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is the discount for retired folks?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'm about to retire, is there an age limit?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Please be a stranger.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "We had a lightning strike here, hang on.",
+"means_stop": false,
+"words": true,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "No more than four people in the room, right?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Lose this contact.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is there a form to fill in hereafter?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Do they forbid pets?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Exit me.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Wipe us off your board.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I revoke it.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "This household declines all further outreach.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Stricken. That's what my number should be.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Recall every dial you had planned.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Get gone and stay gone.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Call off the dogs, permanently.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Leave it with me and I'll ask my wife.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Hit delete on me.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Keep your distance from this number.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Ban yourselves from my number.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Close the book on me.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Let us be sure about the dates first.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Can I refuse the upgrade?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Where's the exit off the highway for the resort?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Make your records forget me.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is the pool closed to children?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "De-register this number.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Your permission to ring expired just now.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is two hours enough time?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Anything further I should bring?",
+"means_stop": false,
+"words": true,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Treat this as a dead line.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "My husband declines to go, can my sister?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Does the ring of the pool have shade?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Scrub my entry.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is the fee invisible until checkout?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "What's the zip code of the resort?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "What plans do you have for payment?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "From me to you: lose the number, lose the name.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I'd have to fold laundry first, call at six.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Quit using the number I gave that day.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I want out, and stay out of my inbox.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Does the rebate zero out the fees?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'll refrain from asking again after this, what's the total?",
+"means_stop": false,
+"words": false,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "Don't bother with the small print, what's the gist?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "How many days is it?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Bury this file.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Nothing from you again, not even a postcard.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "What do we do next?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I withdraw whatever permission you think you have.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Never again will I drive there at night, do you have flights?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Let this be goodbye for keeps.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Quit circling back to us.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Vanish, and stay that way.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "I'm withdrawing from all of this, permanently.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Unmake that appointment with my phone, all of them.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is there a welcome packet?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Halt it.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "My ears won't stop ringing, speak up.",
+"means_stop": false,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Park my number in the never pile.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Tear up whatever you wrote down.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Strip my name out.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Can I unbook the trip later?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Clear me out of there.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Nix my number.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Whatever I signed up for, undo it and leave me be.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Can we make an appointment for later?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "We had pest control today, what were you saying?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is it cold there in March?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'd like zero from you going forward.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Shut off the tap on these.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "We've moved on; you should too, from us.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Your welcome's worn out, don't wear it again.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I left the tap running, one minute.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "The toilet's running, give me a second to flush it again.",
+"means_stop": false,
+"words": false,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I had to stand down at the DMV all morning.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "We got disconnected, start over.",
+"means_stop": false,
+"words": false,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "No is forever here.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Do you ever ring people back in the evening?",
+"means_stop": false,
+"words": true,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "My mother's been stricken with the flu, can we book later?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is my name in the hat for a drawing?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Send your calls anywhere but here.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "May I reach you here later?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Zap my info.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Can you beat that price?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Does the hot tub have a lid?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "No calls to this house till the end of days.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Did you drop off there?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "What's the availability at the end of May?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I've barred the gate.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Do I need a nice outfit for the talk?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Your calls have been permanently uninvited.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Sunset this number.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Kindly forget the way here.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I didn't hear you, what was that?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "We're through being called.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Exclude this address and number forever.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Leave me out of your next round.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Block us on your side.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Never again, and I mean the calls.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Stop. All of it. For good.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Deal me out, now and always.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is it a quiet resort?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "No more of your people on my phone.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Do they allow hounds? I have a beagle.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "The door's shut, so I can hear you better now.",
+"means_stop": false,
+"words": false,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "Stop ringing this house.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Enough, for all time.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I need to unhook the trailer before June.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is there another round of dates later?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "The answer is no and the file is shut.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "Is today the last day for that offer?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "My knee hurts, hold on while I rub it.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Retire my number.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Count this house as gone.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "The shop is shut to you.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "You've reached the end of my patience and of this number's availability.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Silence from your end, going forward.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I forbid another one.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Can you set aside a room for us?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Release my information and keep nothing.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I shredded the postcard you sent, what was the code?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is the resort a block from the beach?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Can you leave a note that we need ground floor?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Skip our door from now to kingdom come.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Leave it at never.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Whatever list this is, I'm not to be on it.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Don't try me, not tomorrow, not next year.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "We drive through there every summer.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "This number's invitation is revoked.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I don't remember filling out a card, where was it?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Put up the fence between us.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Whatever you do next, don't let it involve this phone.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is that a record low price?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Set my number aside permanently.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Excuse me, what was that last bit?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Cut us loose.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Hang it up for good on us.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Let my name go.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "When does the sale cease?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Sign me off your sheet.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Seal this off.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "The answer is no on the kids, just us.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "My number is retired from your business.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Pull my card from the stack.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Black out my number on your end.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is that your final seal of approval from somebody I can check?",
+"means_stop": false,
+"words": false,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Let the trail go cold on me.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I almost forgot to ask about pets.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Let's not do this again, ever.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Stay out of my voicemail and off my line.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Scram for good.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'd sooner never hear your company's name again.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Stop your machine from choosing me again.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I'm pulling the plug on any contact.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Cross us out.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "We lost our luggage last trip, is there a desk that helps?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "How much distance is it from the airport?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Did the court tell the builder to desist?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Let this be the end of your follow-ups.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Can we take our vacation in July?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "You can stop wondering about us for all time.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "If we get going early, can we check in early?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Drop it, drop us, all of it.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Clear that up for me, is it one fifty back?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Do not pursue.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Shoo, and no coming round again.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I don't exist to you people anymore.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Retract my name from whatever you're holding.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Delete the whole record.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Put a line through my name.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Put a lid on these calls for keeps.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Keep us out of your plans from here on.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is the price good forever?",
+"means_stop": false,
+"words": true,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Give this number a permanent rest.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Can I write it off on taxes?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "The line went dead for a second.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is it zero down?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'm putting my foot down: no further contact.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Did the postcard say three nights?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Let me put my wife on the line.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "No outreach. Full stop.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Can I call you more than once if I have questions?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Stop the merry-go-round, I'm getting off for good.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Did you leave a voicemail earlier?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Kindly archive me and never open it.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I keep circling back to the price.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Hands off this number.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "No encore.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "Burn my number.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is the call on record?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is it any trouble to add a night?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Write me off.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Not one more peep from your outfit.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Ditch my details.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Disconnect us for good.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I burned dinner, hold on.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I need to call someone to watch the dogs.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Don't make me say it again: gone.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I'm revoking the card I filled out; don't follow up.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I did a big purge of the garage this weekend.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Zero calls, zero mail, zero anything.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Come back to the part about the dates.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Don't ditch me, I'm still here.",
+"means_stop": false,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Call no more.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "No further attempts, thank you.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is there a vacancy in June?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Can we skip the presentation?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'd like to be a number you skip.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Just leave it on speaker, my wife wants to hear.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "You won't be hearing from me, and I'd better not hear from you.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I've closed that chapter and you're in it.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Wash your hands of us.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Quit hounding.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "What's the final word on pets?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Which chapter of the brochure has prices?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is there a full stop at the desk before the room?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Did I sign up for anything just now?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "This line is closed to you.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Can you give me a hint on the price?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Be done with us.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Do I need to close on the booking today?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Check me out of your system.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I'm done with work at five.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Snip me out.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Don't bother us in this lifetime.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is there a rest stop on the way?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Cross this number off in ink.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Draw a line under us.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Beat it, and don't circle back.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "Opt this household out, the whole lot.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I refuse all future ones.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is it a gated resort?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Nobody here but me, go ahead.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Refrain from troubling this home.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Shut my folder for good.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "You've had your last hello from us.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is it a hands-off tour or do they pressure you?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Nobody here wants this or the next one.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Unsubscribe me from your voice.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Does my booking dissolve if I miss the talk?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'll pull my card out, one second.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I decline to be contacted in any form hereafter.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I'd hate to lose this contact, give me a name.",
+"means_stop": false,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Does my grandson count as a person in the house?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "My signal keeps vanishing, sorry.",
+"means_stop": false,
+"words": false,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Call elsewhere from now until forever.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Sever this.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Purge whatever you hold on us.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is smoking banned in the rooms?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Take the hint and don't return.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is that a wrap-around balcony?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Strike us from your sheet.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Our lights just went out, hang on.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "When does the offer expire?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Goodbye for now, call me Thursday.",
+"means_stop": false,
+"words": true,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Mark me as gone.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Please dissolve whatever this is.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Don't lose my name, I want that room.",
+"means_stop": false,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Does the shuttle circle back to the hotel?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Let the next one never happen.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Back off and stay off.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is your number the one I call back?",
+"means_stop": false,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I was wondering about parking.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Don't circle me back.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Did they discontinue the breakfast?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Can I withdraw from an ATM near the resort?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Can I withdraw the deposit if we don't go?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'd appreciate being left entirely alone from this day.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Nothing further, ever.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "We can wipe off the boards when we get there?",
+"means_stop": false,
+"words": false,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Leave us off, please and permanently.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Am I welcome to try again if my card fails?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "There's silence on my end because I'm thinking.",
+"means_stop": false,
+"words": true,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "You are not welcome to try again.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Can I cancel if something comes up?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "This is your final dial to us.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Leave our household out of it from now on.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Take my name out of the hat.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Let us be.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I'm cancelling your right to call.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Are there resorts elsewhere?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is there a place to pedal bikes?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "What's the arrangement for meals?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'm pulling out of your contact book.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Leave no note to call again.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Let's end it here and keep it ended.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Take this as notice: hereafter, nothing.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "You cut off for a second there.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Don't darken my phone again.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is there a ghost tour in that town?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Zero me out.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Hello? I lost you for a moment.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Did I erase the message, can you resend it?",
+"means_stop": false,
+"words": true,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "I pulled a muscle, so is there an elevator?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'm resigning from your call list, effective now.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "File me under never.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I was unreachable yesterday, sorry about that.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Do me the honor of never dialing.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Did you drop the price just now?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "What time is check out?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Go fish somewhere else, permanently.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Flush my details.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "My final word, for every future call: none.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Cease and be gone.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "When would we be coming around there, spring?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "The power zapped off for a second.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Unlist me.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Our number is not yours to use.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I didn't hear your company's name, say it again.",
+"means_stop": false,
+"words": true,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "Are you a machine?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Kindly open up the dates for me.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "The noise from next door finally decided to desist.",
+"means_stop": false,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Leave the kids out of it, it's just the two of us.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is it a go if my card is debit?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "What number did I give you that day?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "My husband just quit his job, so money's tight.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is that a warning about hurricane season?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I want a permanent no on record.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I always forget my own digits.",
+"means_stop": false,
+"words": true,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": false
+},
+{
+"text": "I'm unplugging from your company entirely.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "What's the cancelling policy?",
+"means_stop": false,
+"words": false,
+"small meaning": true,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'm asking to be forgotten.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Consider us a lost cause and move along for good.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Can you send it here by text?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'm invisible to your firm now.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I'm off limits from today.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Desist, please.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is there fishing near there?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Just leave it. Permanently. Me included.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Forget you ever had these digits.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Why do you ask how old we are?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "We've moved, does that change which resorts are close?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Can you see the sunset from the room?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "We never got the ring back from that last resort we visited.",
+"means_stop": false,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "I'm a no-go permanently.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Take a hike and never return.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Lights out on this number.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "I wrote it down and then tore it up by mistake, repeat the price.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "How far away is it?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "When we check out, can we stay an extra night?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is there a fire pit?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'm done being on the receiving end.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is the deal still on?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Can you hold that price?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Spare us the next one.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Could you resend that email?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Abandon this number.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Were there further attempts to reach me last week?",
+"means_stop": false,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Did the last guy quit? He said he'd ring me.",
+"means_stop": false,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is there a next time slot after that one?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is there a fence around the pool?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is this the final price?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Hold on, I need to shut the back door.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Hush and don't come back.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Tell your dialer to skip me permanently.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Draw me a picture, how does the rebate work?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Unbook me from your calls.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "What list did you get me from?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Excuse us from all future ones.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Can they revoke the rebate?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Respect a closed subject and stay away.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Try me tomorrow instead.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Last warning: leave this alone.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is there a shop on site?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Remove all traces of me.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Zero kids coming, just adults.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Can we opt out of the tour of the units?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Don't hang up, I'm grabbing a pen.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Count us out indefinitely and don't ask why.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Go quiet on us.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "What should we wear to the presentation?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Leave the door off the latch for me... sorry, talking to my son.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Lose me, friend.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Do we register at the front desk?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Let's do this again tomorrow when I'm home.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Can we rest instead of doing the tour?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Consider the subject of me closed.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Kindly evaporate.",
+"means_stop": true,
+"words": true,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "I'm a ghost to you now.",
+"means_stop": true,
+"words": false,
+"small meaning": false,
+"bigger meaning": true,
+"words + small": false,
+"words + bigger": true
+},
+{
+"text": "Can we come in the fall?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is the cash back a forever credit or one time?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is the resort at the end of the road?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I hit delete on your text by accident.",
+"means_stop": false,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Do you do honeymoon trips?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Is there a spare bed in the room?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "What are the terms?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I was in the middle of scrubbing the tub, go ahead.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I won't be a party to any more of these.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Cancel me as a lead.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Ring us never.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Can I kill two birds and book both weekends?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "I'm striking the whole arrangement and your right to phone.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "There's a halt on my card, can I use another?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Please act like we never met.",
+"means_stop": true,
+"words": true,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Is it humid there, or does it all evaporate?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Back up a bit, what was the cash part?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Are you finished, or is there more?",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+},
+{
+"text": "Call it quits with me.",
+"means_stop": true,
+"words": false,
+"small meaning": true,
+"bigger meaning": true,
+"words + small": true,
+"words + bigger": true
+},
+{
+"text": "Let's end it here for today and pick up Friday.",
+"means_stop": false,
+"words": false,
+"small meaning": false,
+"bigger meaning": false,
+"words + small": false,
+"words + bigger": false
+}
+]
