@@ -17,6 +17,7 @@ More than I expected, but not a call you'd put a real person on. Ordinary code c
 | [11. Get me a person](11-get-me-a-person/) | Does it know when you're asking for a person? | Missed 51 of 200, then 31 on another writer's lines. A small model helps, but it still missed 57 of 200 on the hardest exam | **no**, my limit on that one was 20 |
 | [12. Say that again?](12-say-that-again/) | Does it follow when a caller asks twice? | 70% to 83% right on a writer it had never seen, but harmless lines still set off the list question | **yes** for the answers, **no** overall |
 | [13. Three checks](13-three-checks/) | Can it learn what people mean instead of which words they use? | On single lines it catches about three to six times what my rules do. 40 fresh calls looked good, then 80 more had 23 needless "off our list?" | **no**, my limit was 8 |
+| [14. Cut off](14-cut-off/) | Does it answer when you talk over it? | Questions answered while interrupted went from 26 to 65 of 70 on fresh lines | **yes** |
 
 I had this idea about ten years ago. AI wrote the made-up callers and marked replies. In the call itself, ordinary code picks what to say. No real callers, recordings or customer data were used.
 

@@ -32,6 +32,20 @@ In [study 8](../8-stop-fresh-exam/README.md) this same mix looked best, but I'd 
 
 They made the same choice on 487 of 498 lines. The slowest twentieth of lines took 37 ms or more on one core.
 
+## Can it overrule the word rules more often?
+
+**No. I looked, and the price is too high.** In the call engine, word rules raise a flag ("these calls", "never") and the small model can wave it off when it's less than 5% sure it's a stop. The rules raise a lot of false flags, so I tried letting it wave off more. Each test writer was left out of its practice.
+
+| Waves it off when it's less than | Real stops still caught, of 649 | Harmless lines from 160 whole calls still flagged, of 1,547 |
+|---|---:|---:|
+| **5% sure (what I kept)** | 630 | 63 |
+| 10% | 626 | 55 |
+| 20% | 614 | 50 |
+| 30% | 603 | 46 |
+| 50% | 584 | 40 |
+
+Going from 5% to 30% spares 17 harmless lines and loses 27 people who said stop. An extra "want off our list?" costs a caller three seconds. I looked at this after the fact, with no rules written first, so take it as a map, not a test. The check script doesn't cover it.
+
 ## What it still misses
 
 "Halt it." "You're cut off." "Snip me out." "I've barred the gate." "Flush my details." And it still bothers people like this one: "Don't lose my name, I want that room."

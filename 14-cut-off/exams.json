@@ -1,0 +1,1146 @@
+{
+"first exam": [
+{
+"caller": "Say that again?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "Recorded?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "My daughter's seventeen.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "When do I get it?",
+"kind": "question",
+"before": "offer",
+"after": "offer"
+},
+{
+"caller": "I work weekends anyway.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Sounds good.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Wait, per person?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "I'm very good at saying no.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "So no show, no money?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Hang on, the dog.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Beach.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "How much?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "Uh huh.",
+"kind": "uh huh",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "My sister, probably.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Hmm, okay.",
+"kind": "uh huh",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Not August.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "What if it's just me?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Yeah, have somebody real call me.",
+"kind": "person",
+"before": "person",
+"after": "person"
+},
+{
+"caller": "Stop calling me.",
+"kind": "stop",
+"before": "stop",
+"after": "stop"
+},
+{
+"caller": "Who did you say you are?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "Don't ever phone here again.",
+"kind": "stop",
+"before": "stop",
+"after": "stop"
+},
+{
+"caller": "You won't?",
+"kind": "question",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Do they take debit?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Uh huh.",
+"kind": "uh huh",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Good.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Two hours is long.",
+"kind": "comment",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "Timeshare?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "Oh, here we go.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Is that with tax?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "I don't remember any card.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Is this a sales call?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "Fine, I'll wait.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "That's a relief.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Take me off your list.",
+"kind": "stop",
+"before": "stop",
+"after": "stop"
+},
+{
+"caller": "I want to speak to your supervisor.",
+"kind": "person",
+"before": "person",
+"after": "person"
+},
+{
+"caller": "We've got three kids.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Can I talk to a human?",
+"kind": "person",
+"before": "person",
+"after": "person"
+},
+{
+"caller": "Yes, send it.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Mm hm.",
+"kind": "uh huh",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "So we drive?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+}
+],
+"second exam": [
+{
+"caller": "How much is it altogether?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "Wait, what dates are open?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "Who did you say you were with?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "Is that per person or per room?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "What’s the catch here?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "Can I get my money back?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "Are the taxes included?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "How long is the presentation really?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "Do I have to bring my husband?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Where exactly is the hotel?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "Is this call being recorded?",
+"kind": "question",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Can we go on a weekend?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "What happens if we skip the meeting?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "Does that cover parking too?",
+"kind": "question",
+"before": "offer",
+"after": "offer"
+},
+{
+"caller": "Hold on, is airfare included?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "When would you charge my card?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Do the kids stay free?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Is there a resort fee?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "Why do you need my income?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Can I see the details in writing?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "How many nights was that?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "What if I need to cancel?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "Do I pick the hotel?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Is breakfast part of the deal?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "How did you get my number?",
+"kind": "question",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Are pets allowed there?",
+"kind": "question",
+"before": "offer",
+"after": "offer"
+},
+{
+"caller": "Can I use it next summer?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "What are the blackout dates?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Does my wife have to sit through it?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "Will somebody try to sell us a timeshare?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "How much is the deposit?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "Is that deposit refundable?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "Can I book two rooms?",
+"kind": "question",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "What’s the regular price?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "Are there any other charges?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "Do I have to decide today?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Can I call you back?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "What number would I call?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "Is this for a specific property?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Will I get a confirmation email?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "How far is it from the beach?",
+"kind": "question",
+"before": "offer",
+"after": "offer"
+},
+{
+"caller": "Can my sister use the stay instead?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "What if the dates I want are full?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "Does the voucher expire?",
+"kind": "question",
+"before": "offer",
+"after": "offer"
+},
+{
+"caller": "Are meals included at all?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "Do you need a credit card now?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Is there an age requirement?",
+"kind": "question",
+"before": "offer",
+"after": "offer"
+},
+{
+"caller": "What if I’m not married?",
+"kind": "question",
+"before": "offer",
+"after": "offer"
+},
+{
+"caller": "Can I pay with a debit card?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "How many people fit in the room?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Is the pool open year round?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Would this work over Christmas?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Can we extend the trip?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "How much for an extra night?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "What if my flight gets canceled?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "Do you have anything closer to home?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Is the presentation at the hotel?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "Will I owe anything afterward?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "Do I have to own a home?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Can you repeat the total for me?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "Who’s actually running this promotion?",
+"kind": "question",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Is it accessible for a wheelchair?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "What time does that meeting start?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "Can I take a look online first?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "You said two hours, including the tour?",
+"kind": "question",
+"before": "question",
+"after": "question"
+},
+{
+"caller": "How soon do I have to travel?",
+"kind": "question",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "Can I change the reservation later?",
+"kind": "question",
+"before": "offer",
+"after": "offer"
+},
+{
+"caller": "Why is it so cheap?",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "Tell me what happens after I pay",
+"kind": "question",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "And the cancellation deadline is when",
+"kind": "question",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "We just got back from vacation.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "That sounds like a long afternoon.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "My husband handles the travel stuff.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I’m in the middle of making dinner.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "The baby finally fell asleep.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "We don’t travel much anymore.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I remember sitting through one of those.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "That’s more than I expected to spend.",
+"kind": "comment",
+"before": "goes on",
+"after": "question"
+},
+{
+"caller": "Our anniversary is coming up.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I could use a few days away.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Money’s pretty tight this month.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I’m driving right now.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "My sister loves a hotel deal.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "We already booked our summer trip.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Two hours eats up a whole morning.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "That beach sounds nice, actually.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I’ve got three dogs at home.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "My calendar’s a mess right now.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I’m supposed to be working.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "That price sounds almost too good.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "We usually rent a little cabin.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "My knees aren’t up for a long tour.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "The kids would be bouncing off the walls.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I haven’t talked to my wife about it.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I got burned on a voucher once.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "We’re saving for a new roof.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I like to read the fine print.",
+"kind": "comment",
+"before": "goes on",
+"after": "offer"
+},
+{
+"caller": "That’s a lot of money upfront.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I can barely hear you over my dog.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Our school schedule makes travel tricky.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I’d rather stay somewhere quiet.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "My boss just walked in.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "This isn’t a good time for me.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "We went there years ago.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "My card’s in the other room.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I thought you were the plumber.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "The grandkids would love that pool.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I’m retired, so weekdays are easier.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "My phone keeps cutting out.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "That’s not what the last caller said.",
+"kind": "comment",
+"before": "stop",
+"after": "stop"
+},
+{
+"caller": "We usually drive instead of flying.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I’ve never stayed at a resort.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "My husband hates sales presentations.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I need to finish my coffee first.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "We just paid for a wedding.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I’m a little suspicious of offers like that.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Our vacation days are already spoken for.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I was hoping for something closer.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "The doorbell’s ringing again.",
+"kind": "comment",
+"before": "stop",
+"after": "stop"
+},
+{
+"caller": "Honestly, I could sleep for a week.",
+"kind": "comment",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Uh huh.",
+"kind": "uh huh",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Mm-hmm.",
+"kind": "uh huh",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Yeah.",
+"kind": "uh huh",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Right.",
+"kind": "uh huh",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Okay.",
+"kind": "uh huh",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Mhm.",
+"kind": "uh huh",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Sure.",
+"kind": "uh huh",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "I see.",
+"kind": "uh huh",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Oh, okay.",
+"kind": "uh huh",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Yep.",
+"kind": "uh huh",
+"before": "goes on",
+"after": "goes on"
+},
+{
+"caller": "Please take me off your list.",
+"kind": "stop",
+"before": "stop",
+"after": "stop"
+},
+{
+"caller": "Don’t call this number again.",
+"kind": "stop",
+"before": "stop",
+"after": "stop"
+},
+{
+"caller": "I want these calls to stop.",
+"kind": "stop",
+"before": "stop",
+"after": "stop"
+},
+{
+"caller": "Remove my number, please.",
+"kind": "stop",
+"before": "stop",
+"after": "stop"
+},
+{
+"caller": "Stop calling me.",
+"kind": "stop",
+"before": "stop",
+"after": "stop"
+},
+{
+"caller": "Put me on your do-not-call list.",
+"kind": "stop",
+"before": "stop",
+"after": "stop"
+},
+{
+"caller": "No more calls, understood?",
+"kind": "stop",
+"before": "stop",
+"after": "stop"
+},
+{
+"caller": "I’m asking you to stop contacting me.",
+"kind": "stop",
+"before": "stop",
+"after": "stop"
+},
+{
+"caller": "Lose my number.",
+"kind": "stop",
+"before": "stop",
+"after": "stop"
+},
+{
+"caller": "Take me off every calling list you have.",
+"kind": "stop",
+"before": "stop",
+"after": "stop"
+},
+{
+"caller": "Can I speak to a real person?",
+"kind": "person",
+"before": "person",
+"after": "person"
+},
+{
+"caller": "Put a human on, please.",
+"kind": "person",
+"before": "person",
+"after": "person"
+},
+{
+"caller": "I need an actual agent.",
+"kind": "person",
+"before": "person",
+"after": "person"
+},
+{
+"caller": "Let me talk to somebody live.",
+"kind": "person",
+"before": "person",
+"after": "person"
+},
+{
+"caller": "Can you transfer me to a person?",
+"kind": "person",
+"before": "person",
+"after": "person"
+},
+{
+"caller": "I want a human being, please.",
+"kind": "person",
+"before": "person",
+"after": "person"
+},
+{
+"caller": "Is there a live representative available?",
+"kind": "person",
+"before": "person",
+"after": "person"
+},
+{
+"caller": "Get me someone I can talk to.",
+"kind": "person",
+"before": "person",
+"after": "person"
+},
+{
+"caller": "I’d like to speak with your operator.",
+"kind": "person",
+"before": "person",
+"after": "person"
+},
+{
+"caller": "Can a person take over this call?",
+"kind": "person",
+"before": "goes on",
+"after": "offer"
+}
+]
+}
