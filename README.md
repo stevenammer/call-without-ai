@@ -26,6 +26,7 @@ More than I expected, but not a call you'd put a real person on. Ordinary code c
 | [20. No commas](20-no-commas/) | What if the text has no punctuation? | Ordinary callers let through: 12 of 34, up from 7 | **no**, my limit was 26 |
 | [21. One more question](21-one-more-question/) | Can rules hear a question at the end of an interview answer? | Three exams: 23, 50 and 53 of 80. The limit was 64 | **no**, word lists never end |
 | [22. Is that okay with you?](22-is-that-okay-with-you/) | What if it just asks whether recording is okay? | Typed, 1 of 70 noes got by and 76 of 82 yeses carried on. Spoken, 3 of 70 noes got by, and the limit was 1 | **typed yes when pooled, spoken no** |
+| [23. After the price](23-after-the-price/) | Does it know what you mean right after the price? | Stops 20 of 20 and nobody taken off by mistake, but only 78 of 120 concerns. Another writer's lines would have passed | **no**, it failed 4 of 7 limits |
 
 I had this idea about ten years ago. AI wrote the made-up callers and marked replies. In the call itself, ordinary code picks what to say. No real callers, recordings or customer data were used.
 
