@@ -2,15 +2,16 @@
 
 **The gain is real on two exams from two writers, and it still fails my rules both times.** Right replies to questions went up about 28 points on each. But too many questions still got "take you off the list?" or an ended call. My limit is 2%.
 
-| Exam | Questions | Right before | Right after | Gain (95% range) | List question or ended call |
+| Exam | Questions | Right before | Right after | Gain (95% range) | List question or ended call, before and after |
 |---|---:|---:|---:|---:|---:|
-| First | 480 | 38.0% | 66.3% | +28.3 (23.9 to 32.6) | 3.8% |
-| Second, another writer | 469 | 42.6% | 71.4% | +28.9 (24.4 to 33.2) | 2.8% |
+| First | 480 | 38.0% | 66.3% | +28.3 (23.9 to 32.6) | 6.5% to 3.8% |
+| Second, another writer | 469 | 42.6% | 71.4% | +28.9 (24.4 to 33.2) | 3.0% to 2.8% |
 
 **The second exam ran on a newer version.** It had been trained on the first exam's lines and had some fixes to the engine, so the two rows aren't the same test done twice. A script dropped 17 of its 600 lines before scoring, because they matched practice lines. The 583 left are 469 questions and 114 lines of plain talk.
 
-- **Asking for the price again now works:** 15 of 20 right on the second exam. It was 0 of 20 on the first, before I fixed it.
-- **"List" and "number" still trip it.** "List out the extras for me" and "say the rebate number again" both got "take you off the list?"
+- **Asking for the price after hearing it mostly works now:** 15 of 20 right on the second exam. It was 0 of 20 on the first, before I fixed it. The lines were different.
+- **"Who is this?" has the same problem, and it isn't fixed in these results.** After the price has been said, only 2 of 19 got a right reply on the second exam, and 2 of 20 on the first. Right after hello it was 16 of 19 and 18 of 20.
+- **13 questions still got "take you off the list?" or an ended call.** "List" and "number" set some of them off, like "list out the extras for me". One was a caller ready to pay: "grab your pen, I've got my card out".
 - **Plain talk got an answer it didn't ask for** on 13.7% of lines, up from 11.1%. My limit was 3 points more, so that passed.
 
 ## The first exam
@@ -38,4 +39,4 @@ I traced the repeated-price problem to the engine and changed it. That needs its
 
 ## Limits
 
-AI wrote every caller. I blanked out a company name in one line after scoring. Another AI labeled 60 of the lines without seeing my labels and disagreed on 4, all of them arguable. These are single lines, not whole calls. The engine and the seller's script are private, so `python3 check.py` recounts the saved results in [exam.jsonl](exam.jsonl) but can't rerun the engine. The rules I locked first are in [RULES.md](RULES.md), and the kinds are in [labels.md](labels.md).
+AI wrote every caller. The second exam's writer also wrote stop lines I'd trained the "is this a stop?" part on, and nobody else labeled that exam. I blanked out a company name in one line after scoring. Another AI labeled 60 of the first exam's lines without seeing the file's labels and disagreed on 4, all of them arguable. These are single lines, not whole calls. The engine and the seller's script are private, so `python3 check.py` recounts the saved results in [exam.jsonl](exam.jsonl) but can't rerun the engine. The rules I locked first are in [RULES.md](RULES.md), and the kinds are in [labels.md](labels.md).

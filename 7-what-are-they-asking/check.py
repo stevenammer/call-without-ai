@@ -26,3 +26,7 @@ b = sorted(100 * sum(g.choices(d, k=len(d))) / len(d) for _ in range(2000)); pri
 TEN = 'cashback_how change_dates hotel payment deadline writing access party eligibility other'.split()
 for name, L in (('no facts to give', [r for r in Q if r['topic'] in TEN]), ('an answer to give', [r for r in Q if r['topic'] not in TEN])): print(name, len(L), m(right, L, 'before'), 'to', m(right, L, 'new'))
 print('price asked after the price', sum(r['new after a price'].startswith('right') for r in Q if r['topic'] == 'price'), 'of 20')
+for f, n, want in (('exam.jsonl', 20, (18, 2)), ('exam-2.jsonl', 19, (16, 2))):
+    W = [r for r in map(json.loads, filter(str.strip, (Path(__file__).resolve().parent / f).read_text().splitlines())) if r['topic'] == 'who']
+    got = tuple(sum(r['new ' + p].startswith('right') for r in W) for p in ('after hello', 'after a price')); print('who is this,', f, got, 'of', len(W)); assert (len(W), got) == (n, want)
+assert sum('list or ended' in r['new after hello'] for r in Q) == 13

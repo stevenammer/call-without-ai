@@ -15,3 +15,7 @@ for name,want in (('recorded, first five calls',(41,40,131,8841)),('made live, s
     got=(len(t),sum(x<=600 for x in t),round(statistics.median(t)),max(t))
     print(name,got); assert got==want
 assert all(x['heard_to_the_end'] for x in w)
+live=[x['ms'] for x in w if x['run'].startswith('made live')]; new=[x['ms'] for x in w if x['run'].startswith('made live') and x['sound_from']=='live']
+print('new lines made live',len(new),min(new),statistics.median(new),max(new)); assert (len(live)-len(new),len(new))==(24,17) and min(new)>5000 and max(new)<16000 and 10000<statistics.median(new)<10500
+rec=[x['sound_from'] for x in w if x['run'].startswith('recorded')]; print('recorded runs, nothing live',sum(s!='live' for s in rec),'of',len(rec)); assert (sum(s!='live' for s in rec),len(rec))==(111,112)
+assert sorted(j)[min(len(j)-1,int(.95*len(j)))]<2
