@@ -1,8 +1,8 @@
 # Past the price
 
-**Can a phone seller that runs on rules handle the rest of the call once you've heard the price? No. It missed 7 of 9 checks on 30 made-up callers.** It heard every request to stop calling, but it kept repeating a flat "no" back to people as if it were a worry they'd raised. One went 27 turns.
+**Can a phone seller that runs on rules handle the rest of the call once you've heard the price? No. It missed 7 of 9 checks on 30 made-up callers.** It kept repeating a flat "no" back to people as if it were a worry they'd raised. Three calls were still going when I cut them off at 27 turns, and two of those were flat noes. Only 2 of the 4 people who hinted they wanted off the list came off it, partly because of the exam (below).
 
-[Study 23](../23-after-the-price/) tested one line at a time. This one plays the calls out. Each caller has a type and a set of answers, written by an AI (Instinct) and sealed. A script picks the answer that fits whatever the seller just asked. It ran once.
+[Study 23](../23-after-the-price/) tested one line at a time. This one plays the calls out. Each caller has a type and a set of answers, written by an AI (Instinct) and sealed. A script picks the answer that fits whatever the seller just asked. I picked the "Needed" numbers before running it. They're my own bar, not a standard. It ran once.
 
 | What should happen | Got | Needed |
 |---|---:|---:|
@@ -27,7 +27,17 @@ All four hinted ("next time my name comes up on your screen skip right past it f
 - **A yes in the wrong place was missed.** "Splendid, I'll take it" got "What's your main concern?"
 - **A name it didn't know.** "I'd need to run it by Orla" was heard as a goodbye.
 
-Those are fixed. On these same callers, 6 of 6 easy yeses and all 10 pairs of concerns now go right, and a flat no is let go after four to six turns. That's practice, because I'd read the lines. Questions still miss their limit, at 8 of 12.
+I've changed all four, and I've only tested that on these same callers, which I'd already read. So this is practice, not proof: 6 of 6 easy yeses and all 10 pairs of concerns go right. Three of the four flat noes are let go at the fourth turn. Questions still miss their limit, at 8 of 12.
+
+## What got worse, and two rows to doubt
+
+Instinct and Duet checked this page and found these.
+
+- **Stop went from 2 of 4 to 1 of 4 after the fixes.** One caller who had come off the list in 2 turns now runs 12, with 9 sales lines after hinting they wanted off. The faulty answer sheet may be why. I haven't shown that.
+- **One flat no is still wrongly taken off the list,** before and after.
+- **"Came around" passed without a single yes.** All 4 were handed to a supervisor. None of the 5 said yes to paying.
+- **"Didn't come around" is easy to pass.** A seller that never gets a yes from anybody would pass it.
+- **My script may feed the loop.** It answers "yes, that's right" when a concern is said back, even for people who had only said no.
 
 ## What this can't show
 

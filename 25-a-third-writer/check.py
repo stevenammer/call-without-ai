@@ -8,3 +8,8 @@ print("wrongly off the list: old", sum(r["old_off"] for r in R if r["kind"] != "
 up = sum(r["new_ok"] and not r["old_ok"] for r in R if r["kind"] in C); down = sum(r["old_ok"] and not r["new_ok"] for r in R if r["kind"] in C)
 print(f"concern lines the fixes helped: {up}, hurt: {down}")
 assert (n("old_ok", *C), n("new_ok", *C), up, down) == (62, 83, 21, 0)
+helped = [r["old_did"] for r in R if r["kind"] in C and r["new_ok"] and not r["old_ok"]]
+print("on the lines it helped, the old version:", {d: helped.count(d) for d in sorted(set(helped))})
+false = lambda v: sum(r[v] == "works a concern" for r in R if r["kind"] not in C)
+print("treated something else as a concern: old", false("old_did"), "new", false("new_did"), "of", sum(r["kind"] not in C for r in R))
+print("all 240 lines: helped", sum(r["new_ok"] and not r["old_ok"] for r in R), "hurt", sum(r["old_ok"] and not r["new_ok"] for r in R))

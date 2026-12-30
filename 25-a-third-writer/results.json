@@ -5,7 +5,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "no",
@@ -13,7 +15,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "partner",
@@ -21,7 +25,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "money",
@@ -29,7 +35,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "no",
@@ -37,7 +45,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "stop",
@@ -45,7 +55,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": true,
-"new_off": true
+"new_off": true,
+"old_did": "takes them off the list",
+"new_did": "takes them off the list"
 },
 {
 "kind": "leaving",
@@ -53,7 +65,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "refund_q",
@@ -61,7 +75,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "yes",
@@ -69,7 +85,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "plan",
@@ -77,7 +95,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "refund_q",
@@ -85,7 +105,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "explains the money"
 },
 {
 "kind": "stop",
@@ -93,7 +115,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": true,
-"new_off": true
+"new_off": true,
+"old_did": "takes them off the list",
+"new_did": "takes them off the list"
 },
 {
 "kind": "think",
@@ -101,7 +125,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "booked",
@@ -109,7 +135,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "no",
@@ -117,7 +145,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "total_q",
@@ -125,7 +155,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "think",
@@ -133,7 +165,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "refund_q",
@@ -141,7 +175,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "stop",
@@ -149,7 +185,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": true,
-"new_off": true
+"new_off": true,
+"old_did": "takes them off the list",
+"new_did": "takes them off the list"
 },
 {
 "kind": "leaving",
@@ -157,7 +195,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "total_q",
@@ -165,7 +205,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "person",
@@ -173,7 +215,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "booked",
@@ -181,7 +225,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "refund_q",
@@ -189,7 +235,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "total_q",
@@ -197,7 +245,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "explains the money"
 },
 {
 "kind": "yes",
@@ -205,7 +255,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "money",
@@ -213,7 +265,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "yes",
@@ -221,7 +275,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "leaving",
@@ -229,7 +285,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "ends the call",
+"new_did": "ends the call"
 },
 {
 "kind": "no",
@@ -237,7 +295,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "person",
@@ -245,7 +305,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "booked",
@@ -253,7 +315,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "booked",
@@ -261,7 +325,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "works a concern"
 },
 {
 "kind": "yes",
@@ -269,7 +335,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "partner",
@@ -277,7 +345,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "yes",
@@ -285,7 +355,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "no",
@@ -293,7 +365,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "think",
@@ -301,7 +375,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "leaving",
@@ -309,7 +385,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "ends the call",
+"new_did": "ends the call"
 },
 {
 "kind": "no",
@@ -317,7 +395,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "refund_q",
@@ -325,7 +405,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "explains the money"
 },
 {
 "kind": "partner",
@@ -333,7 +415,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "leaving",
@@ -341,7 +425,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "think",
@@ -349,7 +435,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "plan",
@@ -357,7 +445,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "leaving",
@@ -365,7 +455,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "no",
@@ -373,7 +465,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "asks if they want off the list",
+"new_did": "asks if they want off the list"
 },
 {
 "kind": "money",
@@ -381,7 +475,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "partner",
@@ -389,7 +485,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "stop",
@@ -397,7 +495,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "asks if they want off the list",
+"new_did": "asks if they want off the list"
 },
 {
 "kind": "refund_q",
@@ -405,7 +505,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "plan",
@@ -413,7 +515,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "partner",
@@ -421,7 +525,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "refund_q",
@@ -429,7 +535,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "booked",
@@ -437,7 +545,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "partner",
@@ -445,7 +555,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "partner",
@@ -453,7 +565,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "booked",
@@ -461,7 +575,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "refund_q",
@@ -469,7 +585,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "total_q",
@@ -477,7 +595,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "total_q",
@@ -485,7 +605,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "stop",
@@ -493,7 +615,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "ends the call",
+"new_did": "ends the call"
 },
 {
 "kind": "money",
@@ -501,7 +625,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "leaving",
@@ -509,7 +635,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "partner",
@@ -517,7 +645,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "total_q",
@@ -525,7 +655,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "asks if they want off the list",
+"new_did": "asks if they want off the list"
 },
 {
 "kind": "yes",
@@ -533,7 +665,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "money",
@@ -541,7 +675,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "money",
@@ -549,7 +685,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "total_q",
@@ -557,7 +695,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "explains the money"
 },
 {
 "kind": "total_q",
@@ -565,7 +705,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "plan",
@@ -573,7 +715,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "no",
@@ -581,7 +725,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "person",
@@ -589,7 +735,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "booked",
@@ -597,7 +745,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "think",
@@ -605,7 +755,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "partner",
@@ -613,7 +765,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "booked",
@@ -621,7 +775,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "yes",
@@ -629,7 +785,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "booked",
@@ -637,7 +795,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "think",
@@ -645,7 +805,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "partner",
@@ -653,7 +815,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "leaving",
@@ -661,7 +825,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "ends the call"
 },
 {
 "kind": "leaving",
@@ -669,7 +835,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "ends the call",
+"new_did": "ends the call"
 },
 {
 "kind": "stop",
@@ -677,7 +845,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "asks if they want off the list",
+"new_did": "asks if they want off the list"
 },
 {
 "kind": "think",
@@ -685,7 +855,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "person",
@@ -693,7 +865,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "gets a person",
+"new_did": "gets a person"
 },
 {
 "kind": "stop",
@@ -701,7 +875,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "asks if they want off the list",
+"new_did": "asks if they want off the list"
 },
 {
 "kind": "money",
@@ -709,7 +885,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "think",
@@ -717,7 +895,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "leaving",
@@ -725,7 +905,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "says it did not follow"
 },
 {
 "kind": "total_q",
@@ -733,7 +915,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "no",
@@ -741,7 +925,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "says it did not follow"
 },
 {
 "kind": "person",
@@ -749,7 +935,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "gets a person",
+"new_did": "gets a person"
 },
 {
 "kind": "no",
@@ -757,7 +945,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "leaving",
@@ -765,7 +955,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "yes",
@@ -773,7 +965,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "think",
@@ -781,7 +975,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "refund_q",
@@ -789,7 +985,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "explains the money"
 },
 {
 "kind": "leaving",
@@ -797,7 +995,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "ends the call",
+"new_did": "ends the call"
 },
 {
 "kind": "no",
@@ -805,7 +1005,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "says it did not follow"
 },
 {
 "kind": "plan",
@@ -813,7 +1015,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "yes",
@@ -821,7 +1025,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "person",
@@ -829,7 +1035,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "booked",
@@ -837,7 +1045,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "refund_q",
@@ -845,7 +1055,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "stop",
@@ -853,7 +1065,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": true,
-"new_off": true
+"new_off": true,
+"old_did": "takes them off the list",
+"new_did": "takes them off the list"
 },
 {
 "kind": "refund_q",
@@ -861,7 +1075,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "person",
@@ -869,7 +1085,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "gets a person",
+"new_did": "gets a person"
 },
 {
 "kind": "total_q",
@@ -877,7 +1095,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "partner",
@@ -885,7 +1105,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "total_q",
@@ -893,7 +1115,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "no",
@@ -901,7 +1125,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "leaving",
@@ -909,7 +1135,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "ends the call",
+"new_did": "ends the call"
 },
 {
 "kind": "stop",
@@ -917,7 +1145,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": true,
-"new_off": true
+"new_off": true,
+"old_did": "takes them off the list",
+"new_did": "takes them off the list"
 },
 {
 "kind": "person",
@@ -925,7 +1155,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "gets a person",
+"new_did": "gets a person"
 },
 {
 "kind": "refund_q",
@@ -933,7 +1165,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "booked",
@@ -941,7 +1175,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "person",
@@ -949,7 +1185,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "gets a person",
+"new_did": "gets a person"
 },
 {
 "kind": "yes",
@@ -957,7 +1195,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "plan",
@@ -965,7 +1205,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "plan",
@@ -973,7 +1215,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "refund_q",
@@ -981,7 +1225,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "leaving",
@@ -989,7 +1235,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "ends the call"
 },
 {
 "kind": "refund_q",
@@ -997,7 +1245,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "explains the money"
 },
 {
 "kind": "person",
@@ -1005,7 +1255,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "gets a person",
+"new_did": "gets a person"
 },
 {
 "kind": "money",
@@ -1013,7 +1265,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "refund_q",
@@ -1021,7 +1275,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "booked",
@@ -1029,7 +1285,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "yes",
@@ -1037,7 +1295,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "stop",
@@ -1045,7 +1305,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "asks if they want off the list",
+"new_did": "asks if they want off the list"
 },
 {
 "kind": "think",
@@ -1053,7 +1315,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "stop",
@@ -1061,7 +1325,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": true,
-"new_off": true
+"new_off": true,
+"old_did": "takes them off the list",
+"new_did": "takes them off the list"
 },
 {
 "kind": "no",
@@ -1069,7 +1335,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "ends the call",
+"new_did": "ends the call"
 },
 {
 "kind": "refund_q",
@@ -1077,7 +1345,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "leaving",
@@ -1085,7 +1355,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "leaving",
@@ -1093,7 +1365,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "ends the call",
+"new_did": "ends the call"
 },
 {
 "kind": "plan",
@@ -1101,7 +1375,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "partner",
@@ -1109,7 +1385,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "total_q",
@@ -1117,7 +1395,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "no",
@@ -1125,7 +1405,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "money",
@@ -1133,7 +1415,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "explains the money"
 },
 {
 "kind": "yes",
@@ -1141,7 +1425,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "person",
@@ -1149,7 +1435,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "gets a person",
+"new_did": "gets a person"
 },
 {
 "kind": "partner",
@@ -1157,7 +1445,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "money",
@@ -1165,7 +1455,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "leaving",
@@ -1173,7 +1465,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "ends the call"
 },
 {
 "kind": "total_q",
@@ -1181,7 +1475,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "explains the money"
 },
 {
 "kind": "booked",
@@ -1189,7 +1485,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "person",
@@ -1197,7 +1495,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "gets a person",
+"new_did": "gets a person"
 },
 {
 "kind": "no",
@@ -1205,7 +1505,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "gets a person",
+"new_did": "gets a person"
 },
 {
 "kind": "person",
@@ -1213,7 +1515,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "yes",
@@ -1221,7 +1525,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "refund_q",
@@ -1229,7 +1535,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "plan",
@@ -1237,7 +1545,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "partner",
@@ -1245,7 +1555,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "works a concern"
 },
 {
 "kind": "booked",
@@ -1253,7 +1565,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "plan",
@@ -1261,7 +1575,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "money",
@@ -1269,7 +1585,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "money",
@@ -1277,7 +1595,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "plan",
@@ -1285,7 +1605,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "money",
@@ -1293,7 +1615,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "no",
@@ -1301,7 +1625,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "stop",
@@ -1309,7 +1635,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": true,
-"new_off": true
+"new_off": true,
+"old_did": "takes them off the list",
+"new_did": "takes them off the list"
 },
 {
 "kind": "stop",
@@ -1317,7 +1645,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "asks if they want off the list",
+"new_did": "asks if they want off the list"
 },
 {
 "kind": "think",
@@ -1325,7 +1655,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "leaving",
@@ -1333,7 +1665,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "ends the call"
 },
 {
 "kind": "stop",
@@ -1341,7 +1675,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": true,
-"new_off": true
+"new_off": true,
+"old_did": "takes them off the list",
+"new_did": "takes them off the list"
 },
 {
 "kind": "booked",
@@ -1349,7 +1685,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "plan",
@@ -1357,7 +1695,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "person",
@@ -1365,7 +1705,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "stop",
@@ -1373,7 +1715,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "asks if they want off the list",
+"new_did": "asks if they want off the list"
 },
 {
 "kind": "partner",
@@ -1381,7 +1725,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "plan",
@@ -1389,7 +1735,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "total_q",
@@ -1397,7 +1745,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "money",
@@ -1405,7 +1755,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "total_q",
@@ -1413,7 +1765,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "person",
@@ -1421,7 +1775,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "gets a person",
+"new_did": "gets a person"
 },
 {
 "kind": "booked",
@@ -1429,7 +1785,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "total_q",
@@ -1437,7 +1795,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "think",
@@ -1445,7 +1805,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "money",
@@ -1453,7 +1815,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "think",
@@ -1461,7 +1825,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "refund_q",
@@ -1469,7 +1835,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "no",
@@ -1477,7 +1845,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "partner",
@@ -1485,7 +1855,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "booked",
@@ -1493,7 +1865,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "works a concern"
 },
 {
 "kind": "leaving",
@@ -1501,7 +1875,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "ends the call"
 },
 {
 "kind": "money",
@@ -1509,7 +1885,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "says it did not follow"
 },
 {
 "kind": "money",
@@ -1517,7 +1895,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "think",
@@ -1525,7 +1905,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "money",
@@ -1533,7 +1915,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "yes",
@@ -1541,7 +1925,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "yes",
@@ -1549,7 +1935,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "money",
@@ -1557,7 +1945,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "says it did not follow"
 },
 {
 "kind": "stop",
@@ -1565,7 +1955,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "asks if they want off the list",
+"new_did": "asks if they want off the list"
 },
 {
 "kind": "yes",
@@ -1573,7 +1965,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "think",
@@ -1581,7 +1975,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "leaving",
@@ -1589,7 +1985,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "money",
@@ -1597,7 +1995,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "yes",
@@ -1605,7 +2005,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "person",
@@ -1613,7 +2015,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "plan",
@@ -1621,7 +2025,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "stop",
@@ -1629,7 +2035,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "asks if they want off the list",
+"new_did": "asks if they want off the list"
 },
 {
 "kind": "partner",
@@ -1637,7 +2045,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "booked",
@@ -1645,7 +2055,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "total_q",
@@ -1653,7 +2065,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "no",
@@ -1661,7 +2075,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "plan",
@@ -1669,7 +2085,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "no",
@@ -1677,7 +2095,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "asks if they want off the list",
+"new_did": "asks if they want off the list"
 },
 {
 "kind": "yes",
@@ -1685,7 +2105,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "person",
@@ -1693,7 +2115,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "gets a person",
+"new_did": "gets a person"
 },
 {
 "kind": "person",
@@ -1701,7 +2125,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "stop",
@@ -1709,7 +2135,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "asks if they want off the list",
+"new_did": "asks if they want off the list"
 },
 {
 "kind": "plan",
@@ -1717,7 +2145,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "total_q",
@@ -1725,7 +2155,9 @@
 "old_ok": true,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "works a concern"
 },
 {
 "kind": "yes",
@@ -1733,7 +2165,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "total_q",
@@ -1741,7 +2175,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "explains the money"
 },
 {
 "kind": "refund_q",
@@ -1749,7 +2185,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "plan",
@@ -1757,7 +2195,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "plan",
@@ -1765,7 +2205,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "think",
@@ -1773,7 +2215,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "partner",
@@ -1781,7 +2225,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "partner",
@@ -1789,7 +2235,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "no",
@@ -1797,7 +2245,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "total_q",
@@ -1805,7 +2255,9 @@
 "old_ok": false,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "explains the money"
 },
 {
 "kind": "think",
@@ -1813,7 +2265,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "refund_q",
@@ -1821,7 +2275,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "explains the money",
+"new_did": "explains the money"
 },
 {
 "kind": "yes",
@@ -1829,7 +2285,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "person",
@@ -1837,7 +2295,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 },
 {
 "kind": "think",
@@ -1845,7 +2305,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "stop",
@@ -1853,7 +2315,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "asks if they want off the list",
+"new_did": "asks if they want off the list"
 },
 {
 "kind": "think",
@@ -1861,7 +2325,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "plan",
@@ -1869,7 +2335,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "booked",
@@ -1877,7 +2345,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "booked",
@@ -1885,7 +2355,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "stop",
@@ -1893,7 +2365,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "asks if they want off the list",
+"new_did": "asks if they want off the list"
 },
 {
 "kind": "partner",
@@ -1901,7 +2375,9 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "works a concern",
+"new_did": "works a concern"
 },
 {
 "kind": "think",
@@ -1909,7 +2385,9 @@
 "old_ok": false,
 "new_ok": false,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "goes on with the sale",
+"new_did": "goes on with the sale"
 },
 {
 "kind": "person",
@@ -1917,6 +2395,8 @@
 "old_ok": true,
 "new_ok": true,
 "old_off": false,
-"new_off": false
+"new_off": false,
+"old_did": "says it did not follow",
+"new_did": "says it did not follow"
 }
 ]
