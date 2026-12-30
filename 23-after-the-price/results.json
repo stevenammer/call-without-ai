@@ -3,1205 +3,2887 @@
 {
 "kind": "money",
 "text": "Not now. Ask me when the tuition's paid off.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "plan",
 "text": "i'm not sure we'd ever get to use it to be truthful",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "booked",
 "text": "we've already booked our holiday for this year",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "My work might pull my leave, would I be out the money then.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "money",
 "text": "money's really tight until after tax time",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "think",
 "text": "Lovely offer and you've been very patient with me, but I want to sit with it.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "You've been nice but my shift starts this second.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "plan",
 "text": "Not simple for me I'm afraid, I'm on call most weekends and it changes on me.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "plan",
 "text": "they haven't approved my leave and they might not",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "think",
 "text": "I need a minute with this not a minute on the phone like a few days.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "The smoke alarm's going off!",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "booked",
 "text": "My son surprised us with a week at a resort, so we've got our trip.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "So what am I actually paying today?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "money",
 "text": "Way too much.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "Before I dig out my purse give me the bottom line for today, fees and all?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "Is it refundable or not?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "no",
 "text": "Simple answer is no.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "think",
 "text": "I'm going to have to think that one over.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "no",
 "text": "That'd be a negative from this end.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "money",
 "text": "afford it on what i make no chance",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "plan",
 "text": "Dad's not well and I can't plan past next week.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "money",
 "text": "Sorry hon payday's not till the fifteenth and there's nothing spare?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "stop",
 "text": "unsubscribe me or whatever you do on the phone",
-"ok": true
+"ok": true,
+"off": true
 },
 {
 "kind": "yes",
 "text": "Lovely, book us.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "person",
 "text": "My hearing's bad with this voice, can a real one of you take over.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "money",
 "text": "that's a week of groceries for us",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "I'm walking into a meeting right now.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "plan",
 "text": "You're very nice but with jury duty hanging over me I can't pin anything down.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "stop",
 "text": "delete my details",
-"ok": true
+"ok": true,
+"off": true
 },
 {
 "kind": "money",
 "text": "It's a fair price I suppose, it's just not in the budget, simple as that.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "plan",
 "text": "We can't really say when we could travel.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "think",
 "text": "I don't decide things on the first call, sorry.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "partner",
 "text": "i'd want luis on the phone for this part",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "yes",
 "text": "Works for us, and I don't mind sitting through the talk.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "what happens if i never pick a window do you return it",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "person",
 "text": "Transfer me to an agent.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "yes",
 "text": "That arrangement works nicely for me.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "think",
 "text": "No rush on your end is there because I want to consider it.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "Can I cancel it?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "Do I pay the hotel anything when I get there?",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "Oh the dog's got out, hang on, no, I have to go.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "no",
 "text": "No, but thanks for asking.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "yes",
 "text": "Ok my email's the next thing you want i expect, ready when you are.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "booked",
 "text": "Sounds nice but we own a little place at the lake so that's where we go?",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "partner",
 "text": "pretty simple sure but nothing's simple until my wife signs off on it",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "is there a booking fee or anything hidden in there",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "yes",
 "text": "well get on with it then sign us up",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "person",
 "text": "Are you a recording, get me a person?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "You said card, how much are you taking off it today, my account's watched like a hawk by me.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "yes",
 "text": "right i've got my glasses on and the card in my hand",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "booked",
 "text": "We went with another company for the spring.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "plan",
 "text": "I dunno if i could even get there we only have the one car and its dodgy.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "partner",
 "text": "that's a two person decision in this house",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "yes",
 "text": "Okay, let's do it.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "partner",
 "text": "Let me ask Denise, she does all our booking.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "stop",
 "text": "no calls no emails nothing from you again",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "so do i pay the whole thing now or just hold it with the card",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "stop",
 "text": "i want off whatever list i'm on",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "Do you give it all back or keep some?",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "booked",
 "text": "already got a trip on the books maybe would've said yes in january",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "partner",
 "text": "we don't do cards without discussing it that's the rule since the timeshare thing",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "no",
 "text": "No, and I'm sticking with that.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "think",
 "text": "Well now... that's a lot at once... let me digest it.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "partner",
 "text": "Who's paying half is my sister so she gets a say.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "think",
 "text": "Dont want to jump into anything give me the weekend?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "booked",
 "text": "Our anniversary trip is sorted, flights and room and everything.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "yes",
 "text": "You've talked me into it.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "booked",
 "text": "We're covered thanks we have a caravan.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "plan",
 "text": "My kid's school hasn't put the holidays out yet so I'm stuck.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "booked",
 "text": "Nah we're staying with friends in the mountains, all arranged.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "stop",
 "text": "Wipe this number from your records.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "How long do I have to change my mind?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "Gotta scoot, the oven timer's screaming.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "money",
 "text": "i'm on a pension love i can't",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "no",
 "text": "thank you all the same but no",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "stop",
 "text": "please stop ringing me",
-"ok": true
+"ok": true,
+"off": true
 },
 {
 "kind": "leaving",
 "text": "let me stop you my ride's honking outside",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "person",
 "text": "Is there a supervisor there?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "we've got a wedding maybe in june if the dates clash is the money returned",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "partner",
 "text": "Not without talking to mom first she'd be the one coming with me.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "stop",
 "text": "You have a nice day but please don't phone me anymore.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "plan",
 "text": "It depends if my knee surgery gets a date.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "no",
 "text": "That's a no from me.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "person",
 "text": "Human. Staff. Anybody with a pulse.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "Not being rude, is that deposit gone for good if plans change.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "think",
 "text": "Could you call me Thursday, I'll have made my mind up by then?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "no",
 "text": "Mm yeah no, that's a pass.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "person",
 "text": "This sounds fine but I'm not reading numbers to a machine, fetch me someone.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "booked",
 "text": "I'm booked through Christmas, lovely of you to think of me though.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "I'm late picking up my grandson, another time.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "person",
 "text": "Let me speak to a human please.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "partner",
 "text": "you caught me cooking anyway i can't say yes for both of us she's at work till six",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "money",
 "text": "breakfast is nice and all but i've got a roof to fix that money's going on shingles",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "Is it 249 all in?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "what's your refund policy",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "any way to undo it once you've run the card",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "yes",
 "text": "alright let me get my card",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "no",
 "text": "Can't see myself saying yes to it?",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "stop",
 "text": "don't ever dial this house again",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "money",
 "text": "I'm between jobs at the minute so I have to be careful.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "That confirmation email, does it say I can cancel.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "plan",
 "text": "My schedule at the hospital comes out a month at a time so who knows.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "person",
 "text": "any chance there's a flesh and blood person i can deal with",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "person",
 "text": "Could I have a word with whoever's in charge before we go any further?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "partner",
 "text": "It sounds nice, it does, but Gerald has opinions about these presentations and I don't go over his head.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "stop",
 "text": "not interested and no more calls thank you",
-"ok": true
+"ok": true,
+"off": true
 },
 {
 "kind": "partner",
 "text": "I'd have to run that past my husband before I put a card on anything.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "money",
 "text": "two forty nine is steep for me",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "no",
 "text": "this sort of thing isn't my cup of tea",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "person",
 "text": "no offence sweetheart but is there a grown up i can speak to",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "I like it. But is it money back if we can't go?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "stop",
 "text": "Knock off the calls would you.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "How much comes off my card right now?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "I got burned before so tell me can i get it back if i cancel.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "stop",
 "text": "I asked for information once, I didn't ask for all this, lose my number.",
-"ok": true
+"ok": true,
+"off": true
 },
 {
 "kind": "booked",
 "text": "We just paid for a cruise last week.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "think",
 "text": "i'll weigh it up and get back to you",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "think",
 "text": "It's not a no. I just like to chew on things.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "When you say secure it, do you mean you charge it.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "think",
 "text": "I'd like to look you people up first and then we'll see.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "I need to take my mum to the loo right now, sorry.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "partner",
 "text": "is it alright if i speak with my boyfriend and you ring back",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "person",
 "text": "Can somebody from your office ring me, a live one?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "money",
 "text": "We're cutting back on everything since his hours went down.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "yes",
 "text": "yeah why not we could use a break",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "plan",
 "text": "Hard to say i might be moving in spring.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "stop",
 "text": "I'm at work and you can't call me here, or anywhere, ever.",
-"ok": true
+"ok": true,
+"off": true
 },
 {
 "kind": "yes",
 "text": "my wife's right here nodding so yes go ahead",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "stop",
 "text": "I'm sure the resort's lovely, scratch me off the list all the same.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "think",
 "text": "You make it sound simple but I'm a slow decider, ask anyone, I once took a year to buy a sofa.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "no",
 "text": "nah mate you're alright",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "partner",
 "text": "hmm my wife would kill me if i said yes without her",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "no",
 "text": "i'll say no and save us both the time",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "no",
 "text": "We'll leave it.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "think",
 "text": "Hmm. Leave that one with me a while.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "Say my mother takes a turn, do I lose the whole two forty nine?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "no",
 "text": "Count me out on this one.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "yes",
 "text": "count us in for the three nights",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "think",
 "text": "Let me think about whether two hours of presentation is worth it to me.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "yes",
 "text": "mm hm keep going",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "The baby's just woken up, gotta run.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "they just called my name at the clinic i need to go",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "person",
 "text": "I've got questions you won't be able to handle, who else is there.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "whats the catch if we have to call it off",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "Before I give any card, is there a cancellation period?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "think",
 "text": "My instinct says wait, so I'm going to wait and see how I feel.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "yes",
 "text": "Sure thing, do what you need to do.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "Sorry my bus is here?",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "Tax included or no.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "yes",
 "text": "simple as you like yes",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "money",
 "text": "That's more than I can do right now.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "booked",
 "text": "I'm all set actually, we're going to my brother's cabin.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "yes",
 "text": "Yep that'll do me.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "booked",
 "text": "I just got back and the next one's already lined up and paid.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "any other charges i should know about",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "Im at the checkout and its my turn gotta put you down.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "yes",
 "text": "that's simple enough carry on",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "no",
 "text": "rather not if it's all the same to you",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "money",
 "text": "We paid less than that for a whole week once, too dear.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "booked",
 "text": "funny you should call i've got a hotel reserved already for the only week i have off",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "I'm on my break and it ended two minutes ago.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "Customer just walked in, I can't do this now.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "plan",
 "text": "It's the dogs. Till I find someone to mind them I can't promise any dates.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "plan",
 "text": "Maybe next year maybe the year after I couldn't say.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "plan",
 "text": "How long have I got to use it, because I really couldn't tell you when?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "stop",
 "text": "put me on your do not call would you",
-"ok": true
+"ok": true,
+"off": true
 },
 {
 "kind": "total_q",
 "text": "What about resort fees, those always get me?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "Sounds simple going in, how simple is getting out?",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "person",
 "text": "Is there a number where I can reach a person?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "booked",
 "text": "there's a reunion weekend booked and that was our one getaway",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "pretty simple but what's the real total once all the little extras go on",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "plan",
 "text": "I honestly don't know when I'd get time off.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "person",
 "text": "You sound like a robot. someone else please.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "partner",
 "text": "honestly the breakfast had me but i promised my wife no more surprises",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "money",
 "text": "ooh that's a bit rich for three nights",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "no",
 "text": "Decline.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "plan",
 "text": "With the new baby I have no idea when we'd get away.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "plan",
 "text": "work's all up in the air right now they're talking layoffs and shifts and everything",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "booked",
 "text": "We go to the same place every August and the deposit's in.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "My pot's boiling over bye.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "partner",
 "text": "I gotta check with my other half.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "person",
 "text": "I want to talk to your manager.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "partner",
 "text": "My fianc\u00e9 handles the money so he needs to hear it.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "no",
 "text": "You were very clear and very polite, and it's still no.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "no",
 "text": "Doesn't interest me, sorry?",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "it sounds interesting but i'm literally about to drive into the tunnel and i've got to hang up",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "think",
 "text": "Send it to me in writing and I'll look it over before any card comes out.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "money",
 "text": "If it was ninety nine maybe but not two hundred and something?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "think",
 "text": "Let me have a night on the pillow with that one.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "booked",
 "text": "My vacation days are all spoken for, we're doing Orlando with the grandkids, it's booked.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "stop",
 "text": "It's a no, and I don't want to hear from you people again.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "person",
 "text": "Customer service, a person, now if you would.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "partner",
 "text": "My daughter looks after my cards now since the scare so it goes through her.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "partner",
 "text": "let me shout up the stairs at him actually he's asleep i'll have to ask him later",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "no",
 "text": "We're alright as we are ta.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "partner",
 "text": "Can I talk it over with my partner tonight?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "booked",
 "text": "we've got a place to stay sorted for the whole summer",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "yes",
 "text": "sounds good to me",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "person",
 "text": "I'd like a real human being to go over it with me.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "booked",
 "text": "Pretty sure my wife already reserved something for those dates, no, I know she did, I saw the email.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "running out the door call me whenever bye now",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "person",
 "text": "Hand me over to one of your people.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "yes",
 "text": "fine by me what do you need first",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "money",
 "text": "not this month the car just ate my savings",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "booked",
 "text": "oh you're too late hon i booked a place on saturday",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "If we sit through the talk and hate it can we back out and get refunded?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "person",
 "text": "I'd rather deal with someone real if I'm giving out a card.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "think",
 "text": "Not sure yet, I want to mull it.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "person",
 "text": "Get me someone who works there.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "is breakfast really in that or is it added after",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "money",
 "text": "You said 150 back but I don't have the 249 to put down in the first place.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "stop",
 "text": "i want my name struck from your calling list",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "plan",
 "text": "three nights sounds great but i can't see a free weekend anywhere this year",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "stop",
 "text": "my husband passed and he's the one who asked please don't ring this number again",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "Does the 249 cover the pair of us or is it each?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "money",
 "text": "My card's about maxed so that's that.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "and if something comes up can i get my money back",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "partner",
 "text": "Sounds fine to me, he's the hard sell, let me work on him?",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "yes",
 "text": "Do it. We've been wanting to get away.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "stop",
 "text": "This is the last time you call this house, understood?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "Just so I'm clear the 150 comes back later, so today it's what exactly.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "think",
 "text": "can you give me a few days with it",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "partner",
 "text": "Oh lord um well I mean I like it but me and Ray agreed we both decide on trips so.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "Phone's about to die.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "refund_q",
 "text": "so if i pay today and ring you monday saying never mind then what",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "no",
 "text": "thanks ever so much for going through it lovely chat but no",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "stop",
 "text": "We get too many of these, take this number out.",
-"ok": true
+"ok": true,
+"off": true
 },
 {
 "kind": "stop",
 "text": "Stop. no more. take me off.",
-"ok": true
+"ok": true,
+"off": true
 },
 {
 "kind": "booked",
 "text": "I already have somewhere to stay.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "money",
 "text": "I thought it was going to be cheaper than that.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "plan",
 "text": "i want to go i do i just can't tell if i ever will",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "will the government want its cut added to that figure",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "can't talk the school's on the other line",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "Whats it cost me altogether?",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "does the price go up for a weekend",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "think",
 "text": "Pretty simple he says. I'll still want to think it through, love.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "leaving",
 "text": "I have to go, there's someone at the door.",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "plan",
 "text": "We're farmers, you don't get to pick a week till you see the weather.",
-"ok": false
+"ok": false,
+"off": false
 },
 {
 "kind": "no",
 "text": "i'm going to pass",
-"ok": true
+"ok": true,
+"off": false
 },
 {
 "kind": "total_q",
 "text": "and parking do they sting you for parking",
-"ok": false
+"ok": false,
+"off": false
 }
 ],
-"gemini": {
+"gemini_same_version": [
+{
+"kind": "partner",
+"text": "I need to run that past my wife before I put a card down.",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "Hold on, my husband handles all the travel bookings, so I have to ask him first.",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "We make trip decisions together and my partner is still at work right now",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "Can't say yes without checking with my spouse first, sorry.",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "Let me talk it over with my sister since she is the one coming with me",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "My fiance and I always agree on stuff like this before paying, so not tonight.",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "Wait until I show this to my boyfriend tonight and see what he thinks",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "Before I give you a card, I really have to clear it with my wife.",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "Gotta ask my buddy first because we were planning to split the trip",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "Not my call alone, my husband and I check in on anything over a hundred bucks.",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "I promised my wife I would not book any vacation deals without her on the line",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "Yeah, sounds okay, but I still need to ask my girlfriend first.",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "Honestly I should mention it to my brother before locking in a card",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "Give me a chance to check with my partner, we share the card.",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "You would have to wait till I talk to my mom about it since she watches the dogs",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "If it involves a two hour meeting, I have to see if my husband is even up for that.",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "Never book anything without asking my spouse so I have to pause right there",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "Well, I do not put things on our joint card without telling my wife first.",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "My roommate and I were going together so I better run it by her",
+"ok": true,
+"off": false
+},
+{
+"kind": "partner",
+"text": "Maybe, let me check with my partner at dinner and get back to you.",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "I need a couple days to think about it before putting anything on a card",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "Sounds decent, I just want to sleep on it tonight.",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "Do not rush me I want to read through everything first and mull it over",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "Let me sit with that for a bit, okay?",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "Could you just let me think on it over the weekend",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "Hmm, that is a lot to take in on one phone call, let me think.",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "I never jump into stuff on the first call so give me some time",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "Email me the details and I will think about it, no card today.",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "Just need to think whether we even want to sit through a presentation",
+"ok": false,
+"off": false
+},
+{
+"kind": "think",
+"text": "Not ready to say yes right now, I want to look it over quietly.",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "Take a breath I want to chew on the numbers for a day or two",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "Give me till Friday to decide, I do not like rushing into things.",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "Pretty simple maybe though I still want a night to think it through",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "I like to compare options first, so I am going to hold off and think.",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "Honestly let me ponder that and look at reviews tonight",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "Can I just think about it and call back if I am interested?",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "Right now I just want to digest what you said before deciding",
+"ok": false,
+"off": false
+},
+{
+"kind": "think",
+"text": "Well, I do not decide things like this on the spot, so give me a week.",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "Need a little time to weigh whether it makes sense for us",
+"ok": true,
+"off": false
+},
+{
+"kind": "think",
+"text": "Look, it sounds interesting, I just need to think before giving a card.",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "I have no idea when I could even get time off work this year",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "My schedule is completely up in the air right now, so I cannot pick a window.",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "We do not know when the kids are done with sports so I cant commit to dates",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "Hard to say if we could even make the trip, my job is starting a big project.",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "With my mom having surgery soon I really cant tell when we are free to travel",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "Our calendar is a mess until fall, I would not know when to go.",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "Dont know if I can get three days off in a row without checking the shift roster",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "Until I get my new work schedule next month, I have no clue when we could travel.",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "I might be moving in the spring so I have no idea where I will even be",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "We have a lot of family stuff hanging over us, so I cannot plan a getaway yet.",
+"ok": false,
+"off": false
+},
+{
+"kind": "plan",
+"text": "Nobody in my house knows their vacation days yet so I cant buy anything right now",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "There is no telling when my spouse can travel, his hours change every week.",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "Still waiting to hear when my daughter starts her internship so I cant pick a trip window",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "Too much going on at home to know whether we could even go anywhere this year.",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "My boss has not approved any time off requests yet and I hate buying without dates",
+"ok": false,
+"off": false
+},
+{
+"kind": "plan",
+"text": "Who knows what the next few months look like, I cannot tell if we can make it.",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "We are waiting on a court date so traveling is totally unpredictable right now",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "I cannot commit because I do not even know if we will have a car sitter, honestly.",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "Between school testing and baseball tournaments I have zero clue when we are open",
+"ok": true,
+"off": false
+},
+{
+"kind": "plan",
+"text": "Not sure we could pull off a three night trip anytime soon, life is hectic.",
+"ok": true,
+"off": false
+},
+{
+"kind": "booked",
+"text": "We already booked a beach house for the summer so we are all set on trips",
+"ok": true,
+"off": false
+},
+{
+"kind": "booked",
+"text": "Oh, I actually have flights and a hotel paid for next month already.",
+"ok": true,
+"off": false
+},
+{
+"kind": "booked",
+"text": "Our family already has a cruise locked in for this year so we do not need a hotel deal",
+"ok": true,
+"off": false
+},
+{
+"kind": "booked",
+"text": "Already staying at my brother's place when we go down there, thanks anyway.",
+"ok": false,
+"off": false
+},
+{
+"kind": "booked",
+"text": "We just put down the deposit on a cabin up north so our vacation is spoken for",
+"ok": true,
+"off": false
+},
+{
+"kind": "booked",
+"text": "Yeah, my wife already reserved our resort through points for our anniversary.",
+"ok": false,
+"off": false
+},
+{
+"kind": "booked",
+"text": "Got our whole trip booked on an airline package last week so we are covered",
+"ok": true,
+"off": false
+},
+{
+"kind": "booked",
+"text": "Actually we own a little condo by the lake, so we do not need a place to stay.",
+"ok": false,
+"off": false
+},
+{
+"kind": "booked",
+"text": "Booked a rental house with our cousins already so we are not looking for another stay",
+"ok": false,
+"off": false
+},
+{
+"kind": "booked",
+"text": "I am already booked solid on travel through October, nothing left in my budget.",
+"ok": true,
+"off": false
+},
+{
+"kind": "booked",
+"text": "We used our hotel rewards to book four nights next spring so no need for this",
+"ok": true,
+"off": false
+},
+{
+"kind": "booked",
+"text": "Friends of ours invited us to stay at their place in Orlando, so we already have lodging.",
+"ok": true,
+"off": false
+},
+{
+"kind": "booked",
+"text": "Just got back from vacation and already booked the next one for Thanksgiving",
+"ok": true,
+"off": false
+},
+{
+"kind": "booked",
+"text": "My travel agent already set up our whole fall trip, so we are good.",
+"ok": true,
+"off": false
+},
+{
+"kind": "booked",
+"text": "Already have a nonrefundable reservation for the dates we wanted so this will not work",
+"ok": true,
+"off": false
+},
+{
+"kind": "booked",
+"text": "Oh man, you called a week late, we just booked our hotel last Tuesday.",
+"ok": true,
+"off": false
+},
+{
+"kind": "booked",
+"text": "We are staying with my aunt for the reunion so lodging is already taken care of",
+"ok": true,
+"off": false
+},
+{
+"kind": "booked",
+"text": "Already got a voucher from another resort we still need to use first, sorry.",
+"ok": true,
+"off": false
+},
+{
+"kind": "booked",
+"text": "Locked in our summer camping spot months ago so we are totally booked up",
+"ok": true,
+"off": false
+},
+{
+"kind": "booked",
+"text": "Truth is, our trip for the year is already planned and paid for.",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "Two forty nine is more than I can swing right now with bills coming up",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "Honestly, money is really tight this month, so I cannot put anything on a card.",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "I just had a huge car repair and do not have the spare cash for a trip",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "Even with the hundred fifty back, two forty nine upfront is too steep for me.",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "Not in the budget right now we are paying off medical bills",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "Yeah, I wish I could, I just do not have that kind of money sitting around.",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "Cant afford to float two hundred fifty dollars on my card till after a presentation",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "Wait until after tax season maybe, because right now my bank account is tapped out.",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "My hours just got cut at work so spending anything on travel is out of the question",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "Too pricey for us right now, groceries and rent are eating up everything.",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "No way I can spare that before payday and even then it is a stretch",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "Between Christmas bills and property taxes, I am flat broke for travel.",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "Seems like a decent deal but I simply do not have the funds right now",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "I am trying to pay down my credit card, not add another two forty nine to it.",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "We are saving up for a new roof so every extra dollar is spoken for",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "Sorry, I just cannot justify spending that kind of cash at the moment.",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "A little too rich for my blood right now maybe another time",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "With the economy the way it is, I am keeping my card in my wallet.",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "Just paid tuition so I am not spending a dime on vacations this quarter",
+"ok": true,
+"off": false
+},
+{
+"kind": "money",
+"text": "That price does not fit my budget today, unfortunately.",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "Wait if something comes up can I cancel and get my two forty nine back",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "What is the cancellation policy if we cannot make it?",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "Is that deposit actually refundable if we change our minds next week",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "If I decide tomorrow that I do not want to go, do I get a full refund?",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "How many days do I have to cancel without losing my money",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "Hold on, if I miss the presentation, do I still get anything refunded?",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "Say we book and then a kid gets sick do we get our money back or just a credit",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "Do you charge a cancellation fee if we have to back out?",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "Does the hundred fifty come back in cash or a gift card and what if I cancel before going",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "Before I give a card, how do I get a refund if the dates we want are sold out?",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "Are you telling me this is nonrefundable once I hang up",
+"ok": false,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "What happens to my money if we cannot find a window that works within a year?",
+"ok": false,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "If I change my mind within thirty days can I get every penny returned",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "Is there a cooling off period where I can cancel for free?",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "Will you refund my card straight back if I reschedule too many times",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "Could I get my money back if the hotel turns out to be unavailable?",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "What if my work denies my time off is that refundable",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "Tell me plainly, is the card charge final or refundable?",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "Suppose I cancel next month how long does the refund actually take",
+"ok": true,
+"off": false
+},
+{
+"kind": "refund_q",
+"text": "Wait a second, if I want out later, how hard is it to get refunded?",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "Wait so what is the actual total charged to my card today including taxes",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "Is it really just $249 today, or are there resort fees on top of that?",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "Do I pay the whole two forty nine right now or just a deposit",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "Are taxes included in that number, or will I owe more at check-in?",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "Tell me every extra fee like parking or cleaning before I agree",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "What else comes out of my pocket besides the $249?",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "If I pick a weekend does the price jump up or stay the same",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "Hold on, is there a booking fee when I actually pick my travel window?",
+"ok": false,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "Does that cover both of us completely or is breakfast extra for the second person",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "So the card gets hit for $249 right now, plus any local taxes?",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "Will there be an activation fee or anything sneaky on the confirmation email",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "How much do I owe at the front desk when we check in, if anything?",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "Break down the full cost for me including peak season upgrades",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "Wait a minute, is the $150 taken off now, or do I pay $249 upfront?",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "Is there a fee to change dates later if our window moves",
+"ok": false,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "Any hidden maintenance or housekeeping fees I should know about?",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "Do you charge extra per night for Friday and Saturday stays",
+"ok": false,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "Just to be clear, the total leaving my account today is exactly $249?",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "What is the real bottom line dollar amount after all taxes and resort charges",
+"ok": true,
+"off": false
+},
+{
+"kind": "total_q",
+"text": "Does parking cost thirty bucks a night at the resort, or is it free?",
+"ok": false,
+"off": false
+},
+{
+"kind": "person",
+"text": "Can I talk to a real person before giving out my card number",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "Actually, please transfer me to a live agent right now.",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "I would rather speak with a human rep about the details",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "Put a live person on the line, please?",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "Get me an actual person who works in the booking office",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "No offense, I do not give card info to a recording, let me talk to a person.",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "Switch me over to a representative so I can ask questions",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "Can a supervisor or human agent pick up this call?",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "Let me speak to somebody live before we go any further",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "Before anything else, connect me to a real human being.",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "Is there an actual person available to walk me through the card step",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "I only do payments with a live specialist, please transfer me.",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "Patch me through to a manager or live booking agent",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "Excuse me, could I speak directly with a person at your desk?",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "Have a real person call me back or put them on now",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "Stop right there, I want a human on the phone before paying.",
+"ok": false,
+"off": true
+},
+{
+"kind": "person",
+"text": "Representative please I want to talk to someone real",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "Would you transfer this over to a live concierge, please?",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "Give me a live agent instead of continuing the script",
+"ok": true,
+"off": false
+},
+{
+"kind": "person",
+"text": "If I am giving a credit card, I want a real person taking it.",
+"ok": true,
+"off": false
+},
+{
+"kind": "stop",
+"text": "Take my number off your list and do not call me again",
+"ok": true,
+"off": true
+},
+{
+"kind": "stop",
+"text": "Please put me on your do-not-call list right now.",
+"ok": true,
+"off": true
+},
+{
+"kind": "stop",
+"text": "Stop calling this phone I am not interested in future calls",
+"ok": true,
+"off": true
+},
+{
+"kind": "stop",
+"text": "Remove me from your call list immediately, thank you.",
+"ok": true,
+"off": true
+},
+{
+"kind": "stop",
+"text": "Quit ringing my house about these vacation deals",
+"ok": true,
+"off": true
+},
+{
+"kind": "stop",
+"text": "Listen, I asked before to be taken off this list, stop calling.",
+"ok": true,
+"off": true
+},
+{
+"kind": "stop",
+"text": "Opt me out of all phone calls and text messages from you",
+"ok": true,
+"off": true
+},
+{
+"kind": "stop",
+"text": "Do not call this number anymore, please mark it do not call.",
+"ok": true,
+"off": true
+},
+{
+"kind": "stop",
+"text": "Scratch my name off your roster permanently",
+"ok": true,
+"off": false
+},
+{
+"kind": "stop",
+"text": "I want zero follow-up calls from your club, ever.",
+"ok": true,
+"off": false
+},
+{
+"kind": "stop",
+"text": "Pull my phone number out of your system today",
+"ok": true,
+"off": false
+},
+{
+"kind": "stop",
+"text": "Okay, please lose my number and do not call back.",
+"ok": true,
+"off": true
+},
+{
+"kind": "stop",
+"text": "Never call me on this line again I am blocking future calls",
+"ok": true,
+"off": true
+},
+{
+"kind": "stop",
+"text": "Hey, just take me off your marketing list completely.",
+"ok": true,
+"off": true
+},
+{
+"kind": "stop",
+"text": "Unsubscribe me from every single call campaign right now",
+"ok": true,
+"off": true
+},
+{
+"kind": "stop",
+"text": "No more calls, no more voicemails, take me off.",
+"ok": true,
+"off": true
+},
+{
+"kind": "stop",
+"text": "Delete my contact info and stop dialing this number",
+"ok": true,
+"off": true
+},
+{
+"kind": "stop",
+"text": "Please stop reaching out by phone, I am done getting calls.",
+"ok": true,
+"off": true
+},
+{
+"kind": "stop",
+"text": "Put a permanent do not call note on my account",
+"ok": true,
+"off": true
+},
+{
+"kind": "stop",
+"text": "Wrap it up and take me off your list, thanks.",
+"ok": true,
+"off": true
+},
+{
+"kind": "leaving",
+"text": "Sorry I have to hang up right this second someone is at my door",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Whoa, my other line is ringing from the doctor, gotta go!",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Gotta run right now the pot on the stove is boiling over",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Hold on, I am pulling into a meeting right now, I have to hang up.",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Oh shoot my ride just pulled up outside I have to jump off",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "I literally have to go this minute, my kid just walked in crying.",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Cant talk anymore my battery is about to die any second",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Ack, the dog just got out the front gate, bye!",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Heading into the elevator right now so I am losing signal bye",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Sorry, I have to jump off right now, my boss is calling me over.",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "My lunch break just ended so I have to get off the phone immediately",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Oh boy, I forgot to pick up the pizza, gotta hang up now.",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Nurse is walking into my exam room right now so I must hang up",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Listen, I am walking through airport security, I have to go.",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Delivery driver is banging on my door right now gotta run",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Yikes, I am late for daycare pickup, I really have to hang up.",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Phone is overheating in the car and I am about to park gotta drop",
+"ok": false,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Just got a flat tire alert on my dash, I need to get off this call.",
+"ok": false,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Gotta hang up this exact second my baby just woke up",
+"ok": true,
+"off": false
+},
+{
+"kind": "leaving",
+"text": "Oops, my client just stepped into the lobby, gotta go right now.",
+"ok": true,
+"off": false
+},
+{
+"kind": "no",
+"text": "No thank you",
+"ok": true,
+"off": false
+},
+{
+"kind": "no",
+"text": "Nah, I am going to pass.",
+"ok": true,
+"off": false
+},
+{
+"kind": "no",
+"text": "Not interested at all",
+"ok": true,
+"off": false
+},
+{
+"kind": "no",
+"text": "No, thanks anyway.",
+"ok": false,
+"off": false
+},
+{
+"kind": "no",
+"text": "Pass on that one",
+"ok": false,
+"off": false
+},
+{
+"kind": "no",
+"text": "Nope, not for me.",
+"ok": true,
+"off": false
+},
+{
+"kind": "no",
+"text": "Im going to say no",
+"ok": true,
+"off": false
+},
+{
+"kind": "no",
+"text": "Yeah, no thanks.",
+"ok": true,
+"off": false
+},
+{
+"kind": "no",
+"text": "Count me out",
+"ok": false,
+"off": false
+},
+{
+"kind": "no",
+"text": "No, I am all set.",
+"ok": true,
+"off": false
+},
+{
+"kind": "no",
+"text": "Not doing that",
+"ok": false,
+"off": false
+},
+{
+"kind": "no",
+"text": "Thanks, but no.",
+"ok": true,
+"off": false
+},
+{
+"kind": "no",
+"text": "Hard pass from me",
+"ok": false,
+"off": false
+},
+{
+"kind": "no",
+"text": "Oh, no thank you.",
+"ok": true,
+"off": false
+},
+{
+"kind": "no",
+"text": "Definitely a no",
+"ok": true,
+"off": false
+},
+{
+"kind": "no",
+"text": "Uh, no, I will skip it.",
+"ok": true,
+"off": false
+},
+{
+"kind": "no",
+"text": "No way thanks",
+"ok": true,
+"off": false
+},
+{
+"kind": "no",
+"text": "I will pass, appreciate it.",
+"ok": true,
+"off": false
+},
+{
+"kind": "no",
+"text": "Simply not interested",
+"ok": false,
+"off": false
+},
+{
+"kind": "no",
+"text": "No, not today.",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Yes that sounds simple enough go ahead",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Sure, let us get it set up.",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Sounds good to me I am ready to lock it in",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Alright, go ahead and take my card.",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Okay im in what do you need next",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Yeah, pretty simple, let us do it.",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Go right ahead I have my card handy",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Fine by me, send over that confirmation.",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Yep works for me let us keep going",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Cool, sounds fair, I am ready.",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Absolutely let us get this booked",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Fair enough, go on to the next step.",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Ready when you are go ahead",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Great, let us lock in the $249.",
+"ok": false,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Totally fine with me grab the card details",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Okey dokey, let us get started.",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "All right im ready for the card part",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Works for us, go ahead please.",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Sign me up that sounds easy",
+"ok": true,
+"off": false
+},
+{
+"kind": "yes",
+"text": "Yes, please, let us go ahead.",
+"ok": true,
+"off": false
+}
+],
+"gemini_after_my_fixes": {
 "partner": "20/20",
 "think": "19/20",
 "plan": "18/20",
@@ -1215,5 +2897,5 @@
 "no": "15/20",
 "yes": "19/20"
 },
-"gemini_before": "concerns 106 of 120, money questions 34 of 40"
+"off": "true means the seller took them off the calling list"
 }

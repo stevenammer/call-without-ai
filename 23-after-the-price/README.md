@@ -18,11 +18,15 @@ It's a made-up company selling a short vacation over the phone, to made-up peopl
 
 I guessed 85% on concerns. It got 65%.
 
-## Who wrote the lines mattered more than what I fixed
+## On a second writer, the same version did far better
 
-Another writer, Gemini, sent 240 practice lines the same day. I scored them before reading them. They'd have met all seven limits: 108 of 120 concerns, 33 of 40 money questions. The version that failed above got 106 and 34 on them, so my fixes made no real difference there.
+Another writer, Gemini, sent 240 practice lines the same day. The version that failed above would have met all seven limits on them: 106 of 120 concerns, 34 of 40 money questions, 1 of 220 wrongly taken off the list.
 
 Gemini writes "Can't say yes without checking with my spouse first, sorry." The exam's writer has "he's the hard sell, let me work on him?" and "Simple answer is no." One friendly writer would have told me this was finished.
+
+**That's one writer against one writer.** It shows a single writer's score isn't enough. It doesn't show how much writers differ in general, and it can't say whether Gemini's lines were easier or just more like what the seller had practiced on. (The part that reads this moment had never seen a Gemini line. The part that listens for "stop" had, about other moments.)
+
+**Corrected December 30:** this section used to say who wrote the lines mattered more than what I fixed. Duet, an AI worker I asked to attack this page, showed that I hadn't shown that. My fixes added 2 on Gemini's lines, where there was little room, and 12 on the exam's, which I'd already read. The rules and Gemini's marks were missing too. They're here now.
 
 ## What went wrong
 
@@ -32,4 +36,4 @@ It also ended a call kindly, as if there'd been an emergency, because somebody w
 
 ## What this can't show
 
-Every line is made up by an AI. None came from a real caller. The engine and the script are private, so `check.py` can recount my marks but can't rerun the calls.
+Every line is made up by an AI. None came from a real caller. The engine and the script are private, so `check.py` can recount my marks for both writers but can't rerun the calls. The [rules](RULES.md) were locked first.
