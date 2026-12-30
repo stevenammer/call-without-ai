@@ -37,7 +37,7 @@ Instinct and Duet checked this page and found these.
 - **One flat no is still wrongly taken off the list,** before and after.
 - **"Came around" passed without a single yes.** All 4 were handed to a supervisor. None of the 5 said yes to paying.
 - **"Didn't come around" is easy to pass.** A seller that never gets a yes from anybody would pass it.
-- **My script may feed the loop.** It answers "yes, that's right" when a concern is said back, even for people who had only said no.
+- **One worry I could rule out.** Duet suspected my script fed the loop by answering "yes, that's right" for people who had only said no. It doesn't. They say no again, so the loop was the seller's own.
 
 ## What this can't show
 
