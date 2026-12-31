@@ -2,7 +2,7 @@
 
 **It turned away 15 of 28 employees, and 9 more reached a person. It also keeps taking ordinary callers off the list by mistake, and my fix for that did nothing on new people.** Two sets of callers, and it failed three of seven limits on each.
 
-In [study 13](../13-three-checks/) the callers were a fixed list of lines. The seller could ask "you don't work for us, right?" and the caller would talk about the weather. That can't show whether asking works. These 140 callers have an answer ready for each thing the seller might ask, and a small script picks the one that fits. Every other turn they can also bring up something of their own.
+In [study 13](../13-three-checks/) the callers were a fixed list of lines. The seller could ask "you don't work for us, right?" and the caller would talk about the weather. That can't show whether asking works. These 140 callers have an answer ready for each thing the seller might ask, and a small script picks the one that fits. Every other turn they can also bring up something of their own. Sixteen of them travel alone, 8 in each set, and have no row of their own below.
 
 ## First set, 60 callers
 

@@ -8,7 +8,7 @@ This is a seller that runs on rules, with a small model that reads meaning and n
 
 ## Guessing, then asking when unsure
 
-240 new made-up lines per exam, each said at two points in a call. "Spoken" means a computer voice, phone sound, and the engine's own speech-to-text.
+240 new made-up lines per exam, each said at two points in a call, so "of 200" is 100 lines tried twice. "Spoken" means a computer voice, phone sound, and the engine's own speech-to-text.
 
 | | Refusals that ended the call | "And don't call me" handled too | Calls wrongly ended |
 |---|---:|---:|---:|
@@ -49,7 +49,7 @@ The three spoken misses were "Not really, no," "Don't even think about it," and 
 ## Limits
 
 - Everybody here is made up, and every writer is an AI. Nothing is live, and the question itself isn't in the script yet.
-- 1 of 70 could really be as high as about 7 in 100. This isn't proof it's safe.
+- 1 of 70 could really be as high as about 8 in 100. This isn't proof it's safe.
 - Two other models had to agree with each writer's label, or the line was dropped. Repeats were dropped too. 117 of 338 lines went, so the most mixed-up answers aren't in the last exam.
 - One small writer gave no usable yeses. The three writers the model had never practiced on, counted together: 1 of 30 noes carried on, 21 of 24 yeses, 0 of 27 neithers. That's too few to say much either way.
 - One AI wrote both guessing exams.
