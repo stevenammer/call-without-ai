@@ -40,7 +40,7 @@ Eight ordinary callers got handed to a person they hadn't asked for. The seller 
 
 - One AI wrote all 160 callers. I asked it for plain answers, and for about half the employees in the second set to say just "Yes." So 15 of 16 shows the fix works when that happens, not how often real people do it.
 - No caller who doesn't work there ever answered "Yes," so I don't know how the extra question goes for somebody who means "yes, that's right."
-- The extra question is a proposed line. The script's owner hasn't approved it.
+- The extra question is a proposed line. Nobody has approved it for use.
 - The first 80 also compared an older version of the engine with newer small readers. That made almost no difference: 26 then 27 ordinary callers through, everything else in the table the same.
 - 84 of the second set's 1,680 answers also appear in the first, mostly bare ones like "Yes."
 - Typed lines, made-up people. The engine is private, and all of this is switched off in it.

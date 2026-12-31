@@ -16,4 +16,4 @@ December 29, 2026.
 
 **Where it wins and loses.** By meaning and by way of talking, all shown, including the ones it loses.
 
-**Known limits.** Every caller here is made up by an AI. Real callers may be harder. Nothing here uses Steven's calls.
+**Known limits.** Every caller here is made up by an AI. Real callers may be harder. No real calls are used.

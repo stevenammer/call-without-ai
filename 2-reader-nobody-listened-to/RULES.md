@@ -16,4 +16,4 @@ December 29, 2026, 2:30 PM ET. What I'd seen of G12: its label counts and one li
 4. How many calls the engine ends before the caller has said no, stop, or asked for a person.
 **Any** extra stop line the engine sells through, compared with today, blocks turning it on, whatever Exam A says.
 
-**Limits.** AI-written callers, clean text, and Gemini also wrote the first two exams, so this isn't a new author. Nothing here uses Steven's calls.
+**Limits.** AI-written callers, clean text, and Gemini also wrote the first two exams, so this isn't a new author. No real calls are used.
