@@ -4,7 +4,7 @@ More than I expected, but not a call you'd put a real person on. Ordinary code c
 
 | Study | Question | Result | Verdict |
 |---|---|---|---|
-| [1. Understanding](1-understanding/) | Can plain arithmetic tell what a caller means? | 47.3% to 65.8% on one exam, 48.0% to 71.3% on another | **yes**, on made-up callers |
+| [1. Understanding](1-understanding/) | Can plain arithmetic tell what a caller means? | 47.3% to 65.8% on one exam, 48.0% to 71.3% on another | **yes**, on one AI writer's made-up callers |
 | [2. The reader nobody listened to](2-reader-nobody-listened-to/) | Does it help once it's connected to the engine? | Lines right went from 31.5% to 45.3%, but requests for a person got missed more | **yes** for single lines, mixed for whole calls |
 | [3. Answer first](3-answer-first/) | Does answering before the script help? | 22.6% to 33.2% answered, once “I don't know” doesn't count | **yes**, but about a third of the gain I first counted, and three changes were tested together |
 | [4. Stop calling me](4-stop-calling-me/) | Does it hear “don't call again” in unusual words? | From 118 of 200 ignored to 13, on an exam I'd reused. Other lines wrongly questioned or ended went from 14 to 54 of 200 | **not good enough**, see study 8 |
